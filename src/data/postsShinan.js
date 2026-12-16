@@ -1,4 +1,1866 @@
 export const postsShinan = {
+  "s21-shinan-pinecloud-matjip": {
+    "id": "s21-shinan-pinecloud-matjip",
+    "regionId": "shinan",
+    "title": "신안 정원여행, 파인클라우드와 정원주가 추천한 로컬 식당 ‘신안맛집’",
+    "description": "2022 전라남도 예쁜정원 콘테스트 대상에 빛나는 암태도 민간정원 파인클라우드 산책부터 유리온실·동물농장 체험, 정원주가 직접 추천한 현지 맛집 ‘신안맛집’의 뜨끈한 동태탕까지 완성도 높은 신안 드라이브 코스를 소개합니다.",
+    "keywords": "남도예술정원, 신안가볼만한곳, 신안정원, 파인클라우드, 암태도가볼만한곳, 신안드라이브, 신안데이트, 신안맛집, 가을여행, 전남여행",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-28.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold tracking-wide">
+            🌲 신안군 제1호 민간정원 &amp; 로컬 미식 | 전남 신안군 암태면
+          </div>
+          <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">청명한 가을바람을 따라 떠나는 신안 드라이브의 첫 목적지로 암태면 민간정원 ‘파인클라우드(Pine Cloud)’를 찾았습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">소나무와 자연석, 잔잔한 물길이 어우러진 한국적 정원을 거닐고, 정원주가 추천한 현지 식당 ‘신안맛집’에서 따뜻한 한 끼로 하루를 마무리하는 완벽한 신안 정원·미식 코스입니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌿 소나무와 물길이 반기는 파인클라우드 정원 산책</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-22.webp" alt="파인클라우드 정원으로 들어서는 입구 전경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 파인클라우드 정원으로 들어서는 입구 전경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-10.webp" alt="2022 전라남도 예쁜정원 콘테스트 대상 현판" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 2022 전라남도 예쁜정원 콘테스트 대상 현판</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">신안군 암태면 중부로 2113에 자리한 파인클라우드는 ‘2022 전라남도 예쁜정원 콘테스트’에서 대상을 수상한 신안군 대표 민간정원입니다. 드라이브 도로를 따라 도착하면 서늘한 가을 공기와 함께 싱그러운 초록빛 소나무 정원이 방문객을 가장 먼저 반겨줍니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-28.webp" alt="소나무와 자연석, 잘 다듬어진 산책로가 조화를 이루는 파인클라우드 내부 풍경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 소나무와 자연석, 잘 다듬어진 산책로가 조화를 이루는 파인클라우드 내부 풍경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">단아하게 뻗은 소나무와 묵직한 자연석, 청량한 소리를 내며 흐르는 물길과 쌍분수가 어우러져 한국적인 정원의 깊은 미감을 고스란히 느낄 수 있습니다.</p>
+        <figure class="space-y-2.5 my-7">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-200/80 bg-neutral-950">
+            <video src="/videos/shinan-pinecloud/pinecloud-fountain-waterwheel.mp4" controls playsinline muted loop preload="metadata" class="w-full max-h-[540px] object-cover"></video>
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">🎬 파인클라우드 정원의 분수와 물레방아가 어우러진 생생한 현장 영상</figcaption>
+        </figure>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🐇 동물농장과 춘향이 그네, 그리고 사계절 유리온실 식물원</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">파인클라우드의 가장 큰 매력은 동선을 따라 발걸음을 옮길 때마다 전혀 다른 장면이 펼쳐진다는 점입니다. 소나무 산책로에서 이어지는 동물농장과 조류사육장, 추억을 남기기 좋은 춘향이 그네, 그리고 사계절 푸르름을 간직한 유리온실 식물원까지 볼거리가 다채롭게 이어집니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-11.webp" alt="아이와 함께 둘러보기 좋은 파인클라우드 동물농장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이와 함께 둘러보기 좋은 파인클라우드 동물농장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-30.webp" alt="다양한 새들을 가까이에서 만나는 조류사육장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 새들을 가까이에서 만나는 조류사육장</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-17.webp" alt="시원한 물줄기가 어우러진 정원 속 쌍분수" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시원한 물줄기가 어우러진 정원 속 쌍분수</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-33.webp" alt="여행의 즐거움을 더하는 포토존 ‘춘향이 그네’" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 여행의 즐거움을 더하는 포토존 ‘춘향이 그네’</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정자(송운정) 방향으로 걸음을 옮기면 숲속에 숨어 쉬고 있는 토끼를 마주치는 반가운 순간도 찾아옵니다. 정교하게 가꿔진 분수와 작은 조형물, 귀여운 동물들이 어우러져 연인들의 드라이브 데이트는 물론 아이와 부모님을 동반한 가족 나들이에도 더없이 알맞은 공간입니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-15.webp" alt="송운정 인근에서 마주한 파인클라우드의 토끼" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 송운정 인근에서 마주한 파인클라우드의 토끼</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-20.webp" alt="계절에 관계없이 초록 식물을 감상하는 유리온실 식물원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 계절에 관계없이 초록 식물을 감상하는 유리온실 식물원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-19.webp" alt="온실 내부에 자리한 이국적인 관엽·다육 식물 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 온실 내부에 자리한 이국적인 관엽·다육 식물 풍경</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">유리온실 안으로 들어서면 바깥 정원과는 또 다른 아늑한 식물 세계가 펼쳐집니다. 날씨가 다소 서늘하거나 바람이 부는 날에도 온실과 정원 내 2층 카페에서 창밖 풍경을 바라보며 여유롭게 휴식하기 좋습니다.</p>
+        <figure class="space-y-2.5 my-7">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-200/80 bg-neutral-950">
+            <video src="/videos/shinan-pinecloud/pinecloud-cafe-2f.mp4" controls playsinline muted loop preload="metadata" class="w-full max-h-[540px] object-cover"></video>
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">🎬 정원 전경이 한눈에 내려다보이는 파인클라우드 카페 2층 내부</figcaption>
+        </figure>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🍲 정원주가 직접 추천한 현지 식당 ‘신안맛집’</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 산책을 충분히 즐긴 뒤에는 파인클라우드 정원주가 직접 추천한 로컬 식당 ‘신안맛집’으로 발걸음을 옮겼습니다. 지역에 오래 머물며 맛을 아는 현지인의 추천답게 식사 시간에는 이미 많은 손님들로 활기가 넘쳤습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-09.webp" alt="현지인 추천으로 찾은 신안맛집 외관" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 현지인 추천으로 찾은 신안맛집 외관</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-01.webp" alt="백반·탕·생선요리 등 다양한 향토 메뉴판" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 백반·탕·생선요리 등 다양한 향토 메뉴판</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이날 선택한 메뉴는 쌀쌀한 가을 여행에 제격인 뜨끈한 동태탕입니다. 과하게 자극적이지 않으면서도 깊고 깔끔하게 떨어지는 국물 맛이 일품이었고, 정갈하게 차려진 밑반찬 역시 손이 멈추지 않을 만큼 동태탕과 훌륭한 조화를 이루었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-05.webp" alt="시원하고 깊은 국물 맛이 돋보이는 신안맛집 동태탕" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시원하고 깊은 국물 맛이 돋보이는 신안맛집 동태탕</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-pinecloud-matjip/shinan-pinecloud-matjip-08.webp" alt="남도 손맛이 살아있는 정갈한 밑반찬 한 상" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도 손맛이 살아있는 정갈한 밑반찬 한 상</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 민간정원에서 자연의 숨결을 느끼고, 현지인이 신뢰하는 식당에서 따뜻한 남도의 밥상으로 마무리하는 일정은 암태도 가을 드라이브의 매력을 가장 알차게 누리는 방법입니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-emerald-50/90 to-teal-50/40 border-emerald-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-emerald-950 tracking-[-0.03em]">📍 파인클라우드 &amp; 신안맛집 방문 가이드</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>파인클라우드 위치: 전라남도 신안군 암태면 중부로 2113 (신안군 제1호 민간정원)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>주요 관람 포인트: 소나무 산책로, 쌍분수·물레방아, 유리온실 식물원, 동물농장·춘향이 그네, 2층 정원 뷰 카페</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>연계 미식 추천: 정원주 추천 ‘신안맛집’ (동태탕·백반정식·생선요리 전문)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>추천 동선: 천사대교 드라이브 → 파인클라우드 정원 산책 및 카페 → 신안맛집 식사</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#파인클라우드</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#암태도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안드라이브</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안데이트</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#가을여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#전남여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s22-shinan-purple-island": {
+    "id": "s22-shinan-purple-island",
+    "regionId": "shinan",
+    "title": "신안 퍼플섬 가볼만한 곳, 보랏빛 퍼플교 산책부터 기념품샵까지",
+    "description": "안좌도 반월도와 박지도를 보라색 해상보행교로 잇는 신안 퍼플섬! 보라색 의상 착용 시 무료입장 꿀팁부터 한적한 퍼플교 산책, 보랏빛 포토존·퍼플박스, 농수특산물판매장과 기념품샵 쇼핑까지 알차게 담았습니다.",
+    "keywords": "남도예술정원, 신안퍼플섬, 퍼플섬, 신안가볼만한곳, 퍼플교, 반월도, 박지도, 신안여행, 신안데이트, 전남가볼만한곳",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/shinan-purple-island/shinan-purple-island-13.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/10 text-purple-800 text-xs font-bold tracking-wide">
+            💜 세계 최우수 관광마을 보랏빛 섬 | 전남 신안군 안좌면
+          </div>
+          <div class="bg-[#f9f5ff] border-purple-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">푸른 다도해 위로 선명한 보랏빛 다리가 펼쳐지는 신안 안좌도의 반월도와 박지도, 일명 ‘퍼플섬’은 몇 번을 다시 찾아도 매번 새로운 설렘을 안겨주는 신안의 대표 명소입니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">보라색 의상 무료입장 혜택부터 여유로운 퍼플교 바다 산책, 보랏빛 감성을 그대로 담은 기념품샵 탐방까지 퍼플섬을 온전히 즐기는 가이드를 소개합니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">💜 보라색 의상으로 시작하는 특별한 입장, 퍼플섬의 첫인상</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-purple-island/shinan-purple-island-13.webp" alt="푸른 신안 바다와 선명한 대비를 이루는 보랏빛 퍼플교 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 푸른 신안 바다와 선명한 대비를 이루는 보랏빛 퍼플교 전경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">퍼플섬은 안좌도의 반월도와 박지도를 보라색 해상보행교로 연결해 조성한 독창적인 컬러 테마 여행지입니다. 다리는 물론 마을 지붕과 벤치, 안내 시설물까지 모두 보라색으로 통일되어 있어 멀리서 바라보기만 해도 강렬한 정체성이 느껴집니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳만의 유쾌한 관람 문화는 바로 ‘보라색 드레스코드’입니다. 보라색 의류나 규정상 인정되는 보라색 소품을 착용하고 방문하면 무료입장이 가능해, 여행 전 보라색 가디건이나 스카프를 챙겨가면 입장 순간부터 여행의 즐거움이 배가됩니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-14.webp" alt="보라색 테마로 꾸며진 퍼플섬 매표소 전경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 보라색 테마로 꾸며진 퍼플섬 매표소 전경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-16.webp" alt="반월도와 박지도 동선을 한눈에 확인하는 퍼플섬 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 반월도와 박지도 동선을 한눈에 확인하는 퍼플섬 안내도</figcaption>
+          </figure>
+        </div>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌉 한적한 바닷바람과 함께 걷는 퍼플교 &amp; 보랏빛 포토존</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매표소를 지나 안내도에서 코스를 확인한 뒤 본격적으로 퍼플교에 발을 디디면, 바다 위로 길게 뻗은 보라색 다리와 청량한 쪽빛 바다가 선명한 색채 대비를 이룹니다. 인파가 붐비지 않는 시간대에 찾으면 다리 위와 보라색 벤치에서 바닷바람을 맞으며 한결 여유롭게 풍경을 감상하고 인생 사진을 남길 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-12.webp" alt="바다 위로 시원하게 이어지는 퍼플교 해상 산책로" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바다 위로 시원하게 이어지는 퍼플교 해상 산책로</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-15.webp" alt="바다를 배경으로 쉬어가며 사진을 남기기 좋은 보랏빛 벤치" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바다를 배경으로 쉬어가며 사진을 남기기 좋은 보랏빛 벤치</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">퍼플섬은 다리 산책에 그치지 않고 섬 곳곳에 아기자기한 포토존과 카페, 쉼터, 그리고 미디어아트 공간인 ‘퍼플박스’까지 다채롭게 구성되어 있습니다. 햇빛의 각도와 바다 빛깔에 따라 미묘하게 달라지는 보라색 풍경은 보라색 의상과 어우러져 어느 곳에서 셔터를 눌러도 화보 같은 장면을 완성해 줍니다. (※ 퍼플박스 미디어아트 등 실내 전시 운영 여부는 방문 당일 현장 안내 확인 권장)</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-purple-island/shinan-purple-island-11.webp" alt="퍼플섬의 또 다른 문화 공간, 퍼플박스 미디어아트 외관" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 퍼플섬의 또 다른 문화 공간, 퍼플박스 미디어아트 외관</figcaption>
+        </figure>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎁 보랏빛 여운을 간직하는 기념품샵 &amp; 농수특산물판매장</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여유로운 바다 산책을 마친 뒤에는 입구 인근의 퍼플섬 기념품샵과 농수특산물판매장을 둘러보는 재미를 놓칠 수 없습니다. 내부에는 퍼플섬의 시그니처 컬러를 담은 아기자기한 소품과 굿즈, 신안의 청정 농수특산물이 알차게 진열되어 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-06.webp" alt="보랏빛 소품이 가득한 퍼플섬 기념품샵 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 보랏빛 소품이 가득한 퍼플섬 기념품샵 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-04.webp" alt="여행의 추억을 오래 간직할 수 있는 다채로운 보라색 굿즈" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 여행의 추억을 오래 간직할 수 있는 다채로운 보라색 굿즈</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-07.webp" alt="의류·모자·액세서리 등 드레스코드 소품 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 의류·모자·액세서리 등 드레스코드 소품 코너</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-purple-island/shinan-purple-island-08.webp" alt="신안 로컬 특산물을 만날 수 있는 농수특산물판매장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 신안 로컬 특산물을 만날 수 있는 농수특산물판매장</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">만약 미리 보라색 의상이나 소품을 준비하지 못했더라도 입장 전 기념품샵에서 여행 분위기에 어울리는 아이템을 구매해 바로 활용할 수 있어 실용적입니다. 연인과의 이색 데이트는 물론 가족과 함께 걷는 바다 산책 코스로 신안 퍼플섬과 기념품샵 일정을 추천합니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-purple-50/90 to-fuchsia-50/40 border-purple-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-purple-950 tracking-[-0.03em]">📍 신안 퍼플섬(반월·박지도) 방문 가이드</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>위치: 전라남도 신안군 안좌면 소곡두리길 257-35 일원 (반월도·박지도)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>무료입장 혜택: 보라색·연보라색 의류 또는 지정 소품(모자·스카프·우산·신발·가방 등) 착용 시 무료입장</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>관람 팁: 입장 전 매표소 인근 기념품샵에서 보라색 소품 구매 가능 / 퍼플박스 운영 시간은 현장 확인 권장</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>추천 대상: 커플 이색 데이트, 가족 바다 산책, 컬러 테마 사진 여행객</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안퍼플섬</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#퍼플섬</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#퍼플교</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#반월도</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#박지도</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안데이트</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#전남가볼만한곳</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s23-shinan-cheonsa-bridge-drive": {
+    "id": "s23-shinan-cheonsa-bridge-drive",
+    "regionId": "shinan",
+    "title": "천사대교 건너 떠나는 신안 드라이브, 다도해 풍광부터 기동삼거리 동백 파마머리 벽화까지",
+    "description": "압해도와 암태도를 잇는 웅장한 7.2km 해상 교량 천사대교 드라이브와, 암태도 기동삼거리의 유쾌한 동백나무 파마머리 벽화·무궁화 벽화까지 바다와 정겨운 섬 마을을 함께 만나는 신안 대표 드라이브 코스입니다.",
+    "keywords": "남도예술정원, 신안드라이브, 천사대교, 기동삼거리, 동백파마머리벽화, 암태도가볼만한곳, 신안가볼만한곳, 신안여행코스, 전남드라이브",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-11.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 text-sky-800 text-xs font-bold tracking-wide">
+            🌉 바다 위 7.2km 해상 교량 &amp; 마을 벽화 | 전남 신안군 압해읍·암태면
+          </div>
+          <div class="bg-[#f3f9fc] border-sky-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">신안 섬 여행의 서막은 압해도와 암태도를 잇는 웅장한 해상 교량 ‘천사대교’를 건너는 순간부터 시작됩니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">차창 밖으로 끝없이 펼쳐지는 다도해의 푸른 물결을 지나 암태도 기동삼거리의 따뜻한 동백 파마머리 벽화까지, 이동하는 길 자체가 한 편의 풍경화가 되는 신안 드라이브 코스를 따라가 보았습니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-sky-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌉 1004개의 섬을 여는 관문, 천사대교 해상 드라이브</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-11.webp" alt="다도해 위로 웅장하게 솟아 신안 여행의 시작을 알리는 천사대교 주탑" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 다도해 위로 웅장하게 솟아 신안 여행의 시작을 알리는 천사대교 주탑</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">멀리서부터 하늘을 향해 높게 솟은 주탑이 시야에 들어오면 비로소 신안 섬 여행이 본격적으로 시작되었다는 설렘이 밀려옵니다. 바다 위 교량 구간만 약 7.2km에 이르는 천사대교는 1,004개의 섬을 품은 신안의 상징성을 이름에 그대로 담아낸 대한민국 대표 해상 교량입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-07.webp" alt="바다를 가로질러 시원하게 뻗은 천사대교 주행 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바다를 가로질러 시원하게 뻗은 천사대교 주행 풍경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-08.webp" alt="달리는 위치마다 다채로운 조형미를 보여주는 사장교와 현수교 구간" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달리는 위치마다 다채로운 조형미를 보여주는 사장교와 현수교 구간</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">길게 이어지는 교량을 달리는 동안 양옆으로는 다도해의 잔잔한 바다가 시원하게 펼쳐집니다. 달리는 지점에 따라 주탑과 케이블의 기하학적 선이 시시각각 다른 표정을 보여주어, 단순한 이동 통로를 넘어 그 자체로 훌륭한 드라이브 명소가 됩니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-09.webp" alt="교량 위에서 감상하는 웅장한 교각과 하늘의 조화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 교량 위에서 감상하는 웅장한 교각과 하늘의 조화</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-10.webp" alt="가을 햇살을 머금고 잔잔하게 빛나는 신안 앞바다" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 가을 햇살을 머금고 잔잔하게 빛나는 신안 앞바다</figcaption>
+          </figure>
+        </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-12.webp" alt="구름 사이 햇빛과 섬 능선이 어우러진 천사대교 너머 다도해 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 구름 사이 햇빛과 섬 능선이 어우러진 천사대교 너머 다도해 전경</figcaption>
+        </figure>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-sky-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌺 암태도 기동삼거리, 자연과 일상이 빚어낸 동백 파마머리 벽화</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">천사대교를 건너 암태도 안쪽으로 접어들면 소박하고 정겨운 마을 풍경 속에 자리한 ‘기동삼거리’를 만나게 됩니다. 도로변 작은 삼거리에 도착하자마자 여행객들의 발길을 멈추게 하는 곳은 바로 신안의 대표 포토 명소인 ‘동백나무 파마머리 벽화’입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-06.webp" alt="암태도의 소박한 섬 마을 정취가 느껴지는 기동삼거리 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 암태도의 소박한 섬 마을 정취가 느껴지는 기동삼거리 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-05.webp" alt="정겨운 시골길과 어우러진 기동삼거리 주변 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 정겨운 시골길과 어우러진 기동삼거리 주변 풍경</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-03.webp" alt="담장 너머 실제 동백나무를 파마머리로 완성한 노부부 벽화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 담장 너머 실제 동백나무를 파마머리로 완성한 노부부 벽화</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-01.webp" alt="환하게 미소 짓는 문병일·손석심 노부부의 얼굴이 담긴 벽화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 환하게 미소 짓는 문병일·손석심 노부부의 얼굴이 담긴 벽화</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">실제 마을 담장에 그려진 인자한 노부부의 얼굴 위로 풍성하게 자란 실제 동백나무가 둥글게 이어져 마치 커다란 파마머리처럼 보이는 재치 있는 발상이 인상적입니다. 계절에 따라 동백꽃이 붉게 피어나는 시기에는 꽃핀을 꽂은 듯 한층 더 화사한 장면을 연출합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-02.webp" alt="따뜻한 마을 감성과 함께 기념사진을 남기는 동백 벽화 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 따뜻한 마을 감성과 함께 기념사진을 남기는 동백 벽화 포토존</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-cheonsa-bridge-drive/shinan-cheonsa-bridge-drive-04.webp" alt="기동삼거리 일대를 화사하게 채우는 무궁화 벽화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 기동삼거리 일대를 화사하게 채우는 무궁화 벽화</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 실제 마을 주민들이 생활하는 공간이자 차량이 오가는 삼거리 도로변이므로, 기념사진을 촬영할 때는 도로 위 차량 안전을 살피고 주민들의 일상을 배려하며 조용히 관람하는 에티켓이 필요합니다. 인근 무궁화 벽화까지 천천히 둘러보면, 웅장한 천사대교의 개방감과 섬 마을의 온기를 한 번에 품는 신안 드라이브가 완성됩니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-sky-50/90 to-blue-50/40 border-sky-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-sky-950 tracking-[-0.03em]">📍 천사대교 &amp; 기동삼거리 드라이브 가이드</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>천사대교 구간: 전라남도 신안군 압해읍 송공항 ↔ 암태면 오도항 (해상 교량 구간 약 7.2km)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>기동삼거리 벽화 위치: 전라남도 신안군 암태면 기동리 일원 (천사대교 통과 후 차량 약 10분)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>관람 에티켓: 실제 주민 거주 공간 및 도로변 위치 — 차량 통행 주의, 정숙 관람 필수</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>연계 추천 코스: 천사대교 → 기동삼거리 벽화 → 파인클라우드 민간정원 → 퍼플섬</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안드라이브</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#천사대교</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#기동삼거리</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#동백파마머리벽화</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#암태도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안여행코스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#전남드라이브</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s24-shinan-fossil-mineral-museum": {
+    "id": "s24-shinan-fossil-mineral-museum",
+    "regionId": "shinan",
+    "title": "신안 아이와 가볼만한 곳, 폐교가 살아 숨 쉬는 ‘세계화석광물박물관’ 관람 가이드",
+    "description": "폐교된 안창초등학교를 재탄생시킨 안좌도 세계화석광물박물관! 약 4천 점의 진귀한 세계 광물과 지질시대 화석 전시부터 아이들이 열광하는 기념품 판매장, 운영시간·휴관일 정보까지 가족 실내 여행 코스로 정리했습니다.",
+    "keywords": "남도예술정원, 신안아이와가볼만한곳, 세계화석광물박물관, 안좌도가볼만한곳, 신안실내여행, 신안가족여행, 전남박물관, 신안여행코스",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-22.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold tracking-wide">
+            🦴 가족 실내 자연과학 체험 명소 | 전남 신안군 안좌면
+          </div>
+          <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">신안 여행 중 날씨에 구애받지 않고 아이와 함께 흥미로운 자연과학 체험을 즐길 수 있는 실내 명소를 찾는다면, 안좌도에 자리한 ‘세계화석광물박물관’이 제격입니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">정겨운 옛 학교 공간에 전 세계 약 4천 점의 화석과 광물을 채워 넣은 이곳에서 지구의 오랜 역사를 가까이에서 만나보았습니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🏫 폐교의 따뜻한 재탄생, 세계화석광물박물관 첫걸음</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-22.webp" alt="옛 안창초등학교를 리모델링해 문을 연 신안 세계화석광물박물관 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 옛 안창초등학교를 리모델링해 문을 연 신안 세계화석광물박물관 전경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">세계화석광물박물관은 폐교된 안창초등학교 건물을 활용해 새롭게 조성된 공간입니다. 학교 특유의 친숙하고 아늑한 분위기가 전문 전시 공간과 자연스럽게 어우러지며, 옛 운동장은 파크골프장으로 탈바꿈해 지역 어르신들이 활기차게 여가를 즐기는 모습까지 인상적인 풍경을 자아냅니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-24.webp" alt="입구에서부터 호기심을 자극하는 공룡·화석 테마 조형물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 입구에서부터 호기심을 자극하는 공룡·화석 테마 조형물</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-21.webp" alt="아이와 가족 방문객을 맞이하는 박물관 진입 동선" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이와 가족 방문객을 맞이하는 박물관 진입 동선</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">입구에서부터 공룡과 광물을 연상시키는 요소들이 시선을 사로잡아 아이들의 탐구심을 자연스럽게 끌어올립니다. 야외 섬 여행 도중 잠시 쉬어가며 알찬 교육적 즐거움을 더하기에도 훌륭한 실내 코스입니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">💎 자연이 빚은 보석의 향연, 알록달록 신기한 광물관</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시관 내부에는 신안 출신 수집가가 평생에 걸쳐 모아 기증한 약 4천 점의 귀중한 화석과 광물 자료가 체계적으로 분류·전시되어 있습니다. 각기 다른 색채와 결정 구조를 지닌 광물들을 나란히 비교해 보면, 대자연이 억겁의 시간 동안 빚어낸 경이로운 조형미에 절로 감탄하게 됩니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-19.webp" alt="세계 각국의 다채로운 광물 표본이 전시된 광물관 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 세계 각국의 다채로운 광물 표본이 전시된 광물관 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-13.webp" alt="영롱한 색감과 독특한 결정 형태가 돋보이는 희귀 광물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 영롱한 색감과 독특한 결정 형태가 돋보이는 희귀 광물</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-15.webp" alt="교과서 속 광물의 실제 크기와 질감을 관찰할 수 있는 전시 케이스" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 교과서 속 광물의 실제 크기와 질감을 관찰할 수 있는 전시 케이스</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-17.webp" alt="아이와 함께 마음에 드는 색과 모양의 광물을 찾아보는 관찰의 즐거움" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이와 함께 마음에 드는 색과 모양의 광물을 찾아보는 관찰의 즐거움</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">책이나 영상 화면으로만 접하던 광물의 실제 크기와 광택, 질감을 눈앞에서 관찰할 수 있어 아이들에게는 살아 있는 자연과학 수업의 현장이 됩니다. 전시 동선을 따라 걸으며 각자 가장 좋아하는 색과 결정 모양의 광물을 찾아보는 놀이처럼 즐겨보는 것도 좋습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🐚 지질시대의 타임캡슐, 생명의 흔적이 담긴 화석관</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">화석관으로 발걸음을 옮기면 한눈에 정리된 지질시대 연표와 함께 고생대부터 신생대에 이르는 고생물, 식물, 어패류 등의 다채로운 화석들이 관람객을 맞이합니다. 단단한 암석 속에 고스란히 봉인된 고대 생명체의 흔적은 마치 시간 여행을 떠난 듯한 경외감을 선사합니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-33.webp" alt="지질시대의 흐름과 고대 생물의 흔적을 한눈에 살피는 화석관 전시" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 지질시대의 흐름과 고대 생물의 흔적을 한눈에 살피는 화석관 전시</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-26.webp" alt="돌 속에 선명하게 남아 있는 고대 생물·어패류 화석 표본" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 돌 속에 선명하게 남아 있는 고대 생물·어패류 화석 표본</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-30.webp" alt="옛 교실 구조를 살려 어린아이도 부담 없이 둘러보는 쾌적한 전시실" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 옛 교실 구조를 살려 어린아이도 부담 없이 둘러보는 쾌적한 전시실</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">“이 화석은 어떤 생물이었을까?” 서로 질문을 주고받으며 화석 하나하나에 담긴 오랜 세월을 상상해 보는 시간은 가족 여행의 깊이를 더해줍니다. 옛 교실처럼 친숙한 구조 덕분에 유아부터 초등학생까지 지루해하지 않고 관심 분야에 따라 흥미롭게 관람할 수 있습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎁 관람의 여운을 이어가는 기념품 판매장</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시 관람을 마친 뒤에는 박물관 내부에 마련된 기념품 판매장으로 자연스럽게 동선이 이어집니다. 방금 전 전시실에서 보았던 광물과 화석을 떠올리게 하는 다양한 과학·자연 테마 기념품이 진열되어 있어, 아이가 직접 작은 보물을 고르는 설레는 마무리 시간이 됩니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-10.webp" alt="전시 관람 후 들르기 좋은 세계화석광물박물관 기념품 판매장 입구" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 전시 관람 후 들르기 좋은 세계화석광물박물관 기념품 판매장 입구</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-03.webp" alt="광물·화석 테마의 아기자기한 기념품과 체험 굿즈 진열대" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 광물·화석 테마의 아기자기한 기념품과 체험 굿즈 진열대</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-fossil-mineral-museum/shinan-fossil-mineral-museum-07.webp" alt="아이들이 직접 고르는 재미가 있는 박물관 기념품 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이들이 직접 고르는 재미가 있는 박물관 기념품 코너</figcaption>
+          </figure>
+        </div>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-amber-50/90 to-orange-50/40 border-amber-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-amber-950 tracking-[-0.03em]">📍 세계화석광물박물관 관람 안내</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>위치: 전라남도 신안군 안좌면 (구 안창초등학교 리모델링 조성)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>관람 시간: 하절기(3~10월) 09:00 ~ 18:00 / 동절기(11~2월) 09:00 ~ 17:00</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>정기 휴관일: 매주 월요일 (방문 전 최신 운영 여부 확인 권장)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>주요 시설: 세계 광물관, 지질시대 화석관(기증 자료 약 4,000점), 기념품 판매장, 야외 파크골프장</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안아이와가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#세계화석광물박물관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#안좌도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안실내여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안가족여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#전남박물관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s25-shinan-sunset-museum-kkotgil": {
+    "id": "s25-shinan-sunset-museum-kkotgil",
+    "regionId": "shinan",
+    "title": "신안 박물관·카페 실내 여행코스, 기동삼거리부터 저녁노을미술관과 ‘카페꽃길’까지",
+    "description": "가을 홍시와 정겨운 동백머리벽화가 반기는 기동삼거리, 1004섬 분재정원 속 수묵화의 고요한 울림을 품은 저녁노을미술관, 달콤한 수제 양갱과 함께 쉬어가는 암태도 카페꽃길까지 사계절 알찬 신안 감성 코스입니다.",
+    "keywords": "남도예술정원, 신안실내여행, 저녁노을미술관, 카페꽃길, 기동삼거리, 1004섬분재정원, 신안카페추천, 신안여행코스",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-15.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 text-teal-800 text-xs font-bold tracking-wide">
+            🎨 벽화 · 미술관 · 감성 카페 원데이 | 전남 신안군 암태면·압해읍
+          </div>
+          <div class="bg-[#f3faf9] border-teal-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">거리의 정겨운 풍경과 깊이 있는 예술 감상, 그리고 달콤한 휴식까지 하루에 모두 챙길 수 있는 신안의 감성 여행 코스를 소개합니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">기동삼거리의 동백머리벽화에서 시작해 1004섬 분재정원 안 저녁노을미술관의 수묵화 전시를 감상하고, 아기자기한 ‘카페꽃길’에서 여유를 채우는 일정은 날씨에 크게 구애받지 않고 즐기기에 안성맞춤입니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-teal-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌺 계절의 온기가 머무는 기동삼거리 동백머리벽화</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">신안 여행의 첫 정거장은 길가에서도 선명하게 눈에 띄는 명물, 암태도 기동삼거리 동백머리벽화입니다. 이동하는 길목에 잠시 차를 세우고 가족이나 연인과 함께 유쾌한 포즈로 기념사진을 남기는 여행객들의 웃음소리가 끊이지 않는 곳입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-03.webp" alt="암태도 드라이브 길목에서 반갑게 맞이하는 기동삼거리 동백머리벽화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 암태도 드라이브 길목에서 반갑게 맞이하는 기동삼거리 동백머리벽화</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-01.webp" alt="실제 동백나무와 벽화가 어우러진 유쾌한 포토존 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 실제 동백나무와 벽화가 어우러진 유쾌한 포토존 풍경</figcaption>
+          </figure>
+        </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-04.webp" alt="가을 신안 마을의 정겨운 정취를 더하는 담장 너머 주황빛 홍시" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 가을 신안 마을의 정겨운 정취를 더하는 담장 너머 주황빛 홍시</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가을이면 벽화 곁 나뭇가지에 주황빛 홍시가 매달려 섬 마을 특유의 정겨움을 더합니다. 까치밥으로 남겨둔 듯한 붉은 감을 바라보며 화려한 관광지 너머 동네의 소소한 계절 이야기를 발견하는 것이 바로 신안 여행의 숨은 묘미입니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-teal-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎨 바다를 품은 수묵화의 공간, 1004섬 분재정원 저녁노을미술관</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-15.webp" alt="신안의 파도를 형상화한 우아한 외관의 저녁노을미술관" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 신안의 파도를 형상화한 우아한 외관의 저녁노을미술관</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">다음 목적지는 1004섬 분재정원 내부에 자리한 ‘저녁노을미술관’입니다. 정원을 산책하다가 자연스럽게 동선이 이어져 야외 정원 감상과 실내 전시 관람을 한 번에 누릴 수 있습니다. 신안의 파도를 닮은 유려한 건축 외관과 탁 트인 바다 조망이 어우러져, 흐린 날에는 아늑한 쉼터로, 맑은 날에는 빼어난 전망 명소로 빛을 발합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-09.webp" alt="우암 박용규 화백의 기증으로 건립된 저녁노을미술관 전시 공간" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 우암 박용규 화백의 기증으로 건립된 저녁노을미술관 전시 공간</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-10.webp" alt="시기별 기획전(1층)과 상설전(2층)이 이어지는 차분한 관람 동선" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시기별 기획전(1층)과 상설전(2층)이 이어지는 차분한 관람 동선</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저녁노을미술관은 우암 박용규 화백이 대표 작품을 신안군에 기증한 것을 계기로 건립되었습니다. 1층에서는 계절과 주제에 따라 달라지는 기획전을, 2층에서는 박용규 화백의 작품 세계를 중심으로 한 상설전을 선보이고 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-11.webp" alt="먹의 농담과 여백의 미가 깊은 울림을 주는 수묵화 전시" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 먹의 농담과 여백의 미가 깊은 울림을 주는 수묵화 전시</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-12.webp" alt="그림과 분재가 어우러져 정원과 예술이 하나로 이어지는 공간 연출" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 그림과 분재가 어우러져 정원과 예술이 하나로 이어지는 공간 연출</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">수묵화의 유려한 선과 먹의 농담을 따라 시선을 옮기다 보면 걸음도 자연스레 느려집니다. 화려하게 채우지 않고도 깊은 여운을 남기는 화폭 곁에 오랜 세월 정성껏 가꾼 분재가 나란히 놓여 있어, 미술관 관람과 정원 여행이 하나의 서사로 부드럽게 이어집니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-teal-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">☕ 달콤한 양갱과 함께 여운을 나누는 ‘카페꽃길’</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미술관에서 얻은 잔잔한 감동을 대화로 이어가기에 좋은 마지막 코스는 ‘카페꽃길’입니다. 입구에서부터 아기자기하고 따뜻한 감성이 묻어나며, 아늑한 실내 공간에서 취향에 맞는 음료와 디저트를 곁들이며 여행의 피로를 풀 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-21.webp" alt="따뜻하고 아기자기한 분위기로 맞이하는 카페꽃길 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 따뜻하고 아기자기한 분위기로 맞이하는 카페꽃길 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-17.webp" alt="다양한 커피와 수제 음료가 준비된 카페꽃길 메뉴판" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 커피와 수제 음료가 준비된 카페꽃길 메뉴판</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-18.webp" alt="부담스럽지 않은 달콤함으로 인기 높은 카페꽃길 수제 양갱" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 부담스럽지 않은 달콤함으로 인기 높은 카페꽃길 수제 양갱</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-sunset-museum-kkotgil/shinan-sunset-museum-kkotgil-16.webp" alt="여행의 기억을 차분히 정리하기 좋은 편안한 실내 좌석" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 여행의 기억을 차분히 정리하기 좋은 편안한 실내 좌석</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 음료와 곁들이기 좋은 수제 양갱은 지나치게 달지 않고 깔끔해 여행 간식이나 가벼운 선물로도 손색이 없습니다. 기동삼거리 벽화, 저녁노을미술관, 카페꽃길을 잇는 코스는 계절과 날씨에 관계없이 신안의 다채로운 매력을 온전히 경험할 수 있는 추천 일정입니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-teal-50/90 to-cyan-50/40 border-teal-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-teal-950 tracking-[-0.03em]">📍 신안 예술·카페 원데이 코스 안내</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-teal-700 flex-shrink-0"></span><span>추천 순서: 암태도 기동삼거리 동백머리벽화 → 압해도 1004섬 분재정원 저녁노을미술관 → 암태도 카페꽃길</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-teal-700 flex-shrink-0"></span><span>저녁노을미술관: 전라남도 신안군 압해읍 무지개길 330 (1004섬 분재정원 내 / 매주 월요일 휴관, 전시 일정 사전 확인 권장)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-teal-700 flex-shrink-0"></span><span>카페꽃길: 신안군 암태면 농협 로컬푸드 맞은편 (수제 음료 및 수제 양갱 판매 / 당일 영업시간 확인 권장)</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#신안실내여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#저녁노을미술관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#카페꽃길</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#기동삼거리</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#1004섬분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#신안카페추천</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#신안여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s26-shinan-amtaedo-history": {
+    "id": "s26-shinan-amtaedo-history",
+    "regionId": "shinan",
+    "title": "신안 역사 여행, 암태도 소작쟁의 기념 전시관(서용선 미술관)과 소작인항쟁기념탑",
+    "description": "1923~1924년 일제강점기 전국 농민항일운동의 도화선이 된 암태도 소작쟁의의 현장을 찾았습니다. 옛 농협창고를 개조해 서용선 화백의 압도적 역사 벽화를 품은 기념 전시관과 높이 6.74m 소작인항쟁기념탑을 생생하게 기록했습니다.",
+    "keywords": "남도예술정원, 신안역사여행, 암태도소작쟁의, 암태도소작인항쟁기념탑, 서용선미술관, 암태도가볼만한곳, 신안가볼만한곳, 전남역사탐방",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "7분",
+    "image": "/images/shinan-amtaedo-history/shinan-amtaedo-history-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 text-indigo-800 text-xs font-bold tracking-wide">
+            🏛️ 한국 농민항일운동의 성지 &amp; 역사 미술관 | 전남 신안군 암태면
+          </div>
+          <div class="bg-[#f5f6ff] border-indigo-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">아름다운 바다와 정원으로 사랑받는 신안 암태도에는 대한민국 근현대사에서 결코 잊어서는 안 될 뜨거운 역사의 기억이 살아 숨 쉬고 있습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">1923년부터 1924년까지 혹독한 수탈에 맞서 섬 주민 전체가 연대해 승리를 일궈낸 ‘암태도 소작쟁의’의 현장—옛 농협창고를 예술로 되살린 소작쟁의 기념 전시관(암태도 서용선 미술관)과 숭고한 정신을 기리는 소작인항쟁기념탑을 걸어보았습니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-indigo-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🏛️ 파란 지붕 옛 농협창고의 변신, 암태도 소작쟁의 기념 전시관</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-27.webp" alt="암태면 도로변에 자리한 파란 지붕의 소작쟁의 기념 전시관(암태도 서용선 미술관)과 주차장 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 암태면 도로변에 자리한 파란 지붕의 소작쟁의 기념 전시관(암태도 서용선 미술관)과 주차장 전경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">암태도 단고리 도로변에 들어서면 선명한 파란 지붕과 하얀 외벽이 어우러진 건물이 시선을 사로잡습니다. 과거 지역 농산물을 보관하던 옛 암태농협 창고를 리모델링해 암태도 소작쟁의 100주년을 기념하는 ‘소작쟁의 기념 전시관(암태도 서용선 미술관)’으로 재탄생시킨 공간입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-09.webp" alt="외벽 벽화와 푸른 간판이 돋보이는 암태도 서용선 미술관 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 외벽 벽화와 푸른 간판이 돋보이는 암태도 서용선 미술관 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-07.webp" alt="농민들의 단단한 눈빛을 담은 전시관 외벽 대표 작품" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 농민들의 단단한 눈빛을 담은 전시관 외벽 대표 작품</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">입구 앞 넉넉한 주차 공간에 차를 세우고 외벽에 그려진 황금빛 들판과 소작농의 그림을 마주하는 순간, 100년 전 이 땅을 일구던 암태도 사람들의 숨결이 고스란히 전해집니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-indigo-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎨 거친 창고 벽면을 채운 서용선 화백의 압도적 역사 벽화</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-18.webp" alt="옛 창고의 목조 트러스 천장 아래 벽면 가득 펼쳐진 서용선 화백의 대형 역사 벽화" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 옛 창고의 목조 트러스 천장 아래 벽면 가득 펼쳐진 서용선 화백의 대형 역사 벽화</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시관 내부에 발을 들이면 높은 목조 트러스 천장과 옛 농협창고의 투박한 시멘트 벽면이 그대로 살아 있어 묘한 울림을 줍니다. 한국 현대미술의 거장 서용선 화백은 캔버스가 아닌 이 거친 창고 벽면 전체를 화폭 삼아 1923~1924년 암태도 소작쟁의의 치열했던 1년을 강렬한 필치로 그려냈습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-10.webp" alt="일제 경찰의 무장 탄압과 부당함에 항의하는 장면을 기록한 대형 벽화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 일제 경찰의 무장 탄압과 부당함에 항의하는 장면을 기록한 대형 벽화</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-26.webp" alt="1924년 6월 면민대회와 400여 명 목포 석방운동을 새긴 벽면 기록" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 1924년 6월 면민대회와 400여 명 목포 석방운동을 새긴 벽면 기록</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">당시 악덕 지주의 6~8할에 달하는 가혹한 소작료 수탈에 맞서 서태석을 중심으로 조직된 ‘암태소작인회’는 소작료 인하와 납부 거부 투쟁을 전개했습니다. 지주 측과 일제 경찰의 탄압으로 50여 명이 구속되자, 1924년 6월 암태청년회와 부인회를 포함한 400~600여 명의 섬 주민들이 풍선을 타고 거친 파도를 건너 목포 법원 앞에서 혈서와 단식 농성을 벌이며 항쟁을 전국적인 항일 민중운동으로 확산시켰습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-12.webp" alt="항쟁에 참여한 섬 주민들의 표정과 연대를 생동감 있게 담아낸 전시 벽면" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 항쟁에 참여한 섬 주민들의 표정과 연대를 생동감 있게 담아낸 전시 벽면</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-20.webp" alt="시대의 아픔과 불굴의 의지를 표현한 강렬한 색채의 회화 작품" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시대의 아픔과 불굴의 의지를 표현한 강렬한 색채의 회화 작품</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-25.webp" alt="서용선 화백의 2022년 벽화 제작 과정을 상영하는 전시관 대형 스크린" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 서용선 화백의 2022년 벽화 제작 과정을 상영하는 전시관 대형 스크린</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-15.webp" alt="서용선 화백의 주요 화집과 역사 아카이브 도서가 비치된 서가" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 서용선 화백의 주요 화집과 역사 아카이브 도서가 비치된 서가</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시관 안쪽에서는 2022년 서용선 화백이 직접 창고 벽면에 그림을 그려 내려가던 생생한 제작 과정 다큐멘터리 영상이 상영되고 있으며, 한쪽 서가에는 화백의 화집과 전시 도록이 정갈하게 정리되어 있어 역사와 예술을 깊이 있게 함께 음미할 수 있습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-indigo-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🗽 6.74m의 숭고한 기억, 암태도 소작인항쟁기념탑</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-01.webp" alt="암태도 농민들의 불굴의 항일 투쟁을 기리는 높이 6.74m의 암태도 소작인항쟁기념탑" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 암태도 농민들의 불굴의 항일 투쟁을 기리는 높이 6.74m의 암태도 소작인항쟁기념탑</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시관 관람을 마친 뒤에는 인근에 우뚝 서 있는 ‘암태도 소작인항쟁기념탑’(신안군 향토유적 제30호, 국가보훈부 현충시설)을 찾았습니다. 1998년 지역민들의 뜻을 모아 세운 높이 6.74m의 기념탑은 하늘을 향해 곧게 뻗어 당시 소작인들의 꺾이지 않았던 기개를 상징합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-03.webp" alt="기념탑 하단에 새겨진 서태석·박복영·고백화 등 항쟁에 앞장섰던 선열들의 이름" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 기념탑 하단에 새겨진 서태석·박복영·고백화 등 항쟁에 앞장섰던 선열들의 이름</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-05.webp" alt="암태도 소작인 항쟁의 전개와 역사적 의의를 담은 공식 안내비" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 암태도 소작인 항쟁의 전개와 역사적 의의를 담은 공식 안내비</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">기념탑 정면의 힘찬 제자(題字)는 서예가 우하 김정재 선생의 글씨로 새겨졌고, 좌우면의 비문은 암태도 소작쟁의를 다룬 대하소설 『암태도』의 작가 송기숙 선생이 직접 집필했습니다. 결국 일제와 지주 측으로부터 소작료 4할 인하와 고소 취하라는 값진 승리를 이끌어낸 선열들의 이름이 새겨진 비석 앞에 서면 절로 숙연한 마음이 듭니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-02.webp" alt="송기숙 작가가 집필한 비문과 정갈하게 정비된 기념탑 경내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 송기숙 작가가 집필한 비문과 정갈하게 정비된 기념탑 경내</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-amtaedo-history/shinan-amtaedo-history-04.webp" alt="암태도의 고요한 산세를 배경으로 서 있는 소작인항쟁기념탑 전경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 암태도의 고요한 산세를 배경으로 서 있는 소작인항쟁기념탑 전경</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">신안 암태도는 단순한 휴양 섬을 넘어, 스스로의 권리와 존엄을 지켜낸 한국 민중사의 위대한 무대입니다. 파인클라우드 정원이나 기동삼거리 벽화를 둘러보는 암태도 일정에 소작쟁의 기념 전시관과 기념탑을 함께 더한다면, 풍경과 역사가 깊이 어우러지는 뜻깊은 신안 여행이 될 것입니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-indigo-50/90 to-slate-50/40 border-indigo-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-indigo-950 tracking-[-0.03em]">📍 암태도 소작쟁의 기념 전시관 &amp; 소작인항쟁기념탑 방문 가이드</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-700 flex-shrink-0"></span><span>위치: 전라남도 신안군 암태면 단고리 542-1 일원 (구 암태농협창고 및 기념탑 경내)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-700 flex-shrink-0"></span><span>지정 현황: 암태도 소작인항쟁기념탑 — 신안군 향토유적 제30호 · 현충시설 관리번호 53-1-18</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-700 flex-shrink-0"></span><span>관람 안내: 기념탑은 야외 상시 개방 / 소작쟁의 기념 전시관(서용선 미술관)은 방문 전 신안군 문화관광 안내(061-240-8356) 확인 권장</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-700 flex-shrink-0"></span><span>연계 추천 코스: 기동삼거리 동백머리벽화 → 암태도 소작쟁의 기념 전시관 &amp; 기념탑 → 파인클라우드 민간정원</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#신안역사여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#암태도소작쟁의</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#암태도소작인항쟁기념탑</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#서용선미술관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#암태도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-indigo-50 hover:text-indigo-700 transition-colors">#전남역사탐방</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s27-shinan-autumn-parents-tour": {
+    "id": "s27-shinan-autumn-parents-tour",
+    "regionId": "shinan",
+    "title": "부모님과 함께 가기 좋은 신안 가을 여행, 1004섬 분재정원과 ‘신안맛집’ 회덮밥",
+    "description": "단풍이 곱게 물드는 11월, 부모님과 걷기 좋은 압해도 1004섬 분재정원의 여유로운 산책길과 아프리카 쇼나조각·분재원 감상, 산책 후 신선한 회덮밥과 정갈한 남도 반찬을 즐기는 ‘신안맛집’ 코스를 소개합니다.",
+    "keywords": "남도예술정원, 신안가을여행, 부모님과신안여행, 1004섬분재정원, 신안맛집, 압해도가볼만한곳, 신안효도여행, 전남정원여행",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-02.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold tracking-wide">
+            🍁 효도·가족 가을 힐링 코스 | 전남 신안군 압해읍
+          </div>
+          <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">단풍이 은은하게 물드는 늦가을, 부모님과 함께 서두르지 않고 편안하게 걸을 수 있는 여행지를 고민한다면 신안 압해도의 ‘1004섬 분재정원’이 훌륭한 선택입니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">잘 정비된 정원길을 거닐며 수백 년 세월을 품은 분재와 예술 조형물을 감상하고, 산책 후 지역 맛집에서 정갈한 회덮밥 한 그릇으로 마무리하는 효도 가을 하루 코스를 담았습니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌿 느긋한 발걸음으로 시작하는 1004섬 분재정원 가을 산책</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-09.webp" alt="입장 안내와 각종 지역화폐 할인 정보를 확인하는 1004섬 분재정원 매표소" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 입장 안내와 각종 지역화폐 할인 정보를 확인하는 1004섬 분재정원 매표소</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-01.webp" alt="가을빛이 서서히 내려앉은 정원 진입 산책로" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 가을빛이 서서히 내려앉은 정원 진입 산책로</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">신안군 압해읍 무지개길 330에 위치한 1004섬 분재정원에 도착하면 매표소에서 먼저 입장 안내와 당일 행사 정보를 확인하는 것이 좋습니다. 일반 입장료는 10,000원이며, 전남사랑 도민증 할인 가맹점, 자원봉사 할인, 문화누리카드 및 지역화폐 등 다양한 할인 혜택이 마련되어 있어 해당 사항을 미리 챙기면 더욱 알뜰하게 입장할 수 있습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-02.webp" alt="부모님과 담소를 나누며 천천히 걷기 좋은 잘 정돈된 정원 산책길" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 부모님과 담소를 나누며 천천히 걷기 좋은 잘 정돈된 정원 산책길</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 안으로 들어서면 가을빛을 머금은 나무와 완만하게 다듬어진 산책길이 펼쳐집니다. 부모님과 함께하는 여행이라면 넓은 정원을 한 번에 모두 돌아보려 서두르기보다, 풍경이 좋은 쉼터마다 잠시 앉아 계절 공기를 느끼며 천천히 걷는 편이 훨씬 만족스럽습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🪴 작은 화분 속 큰 자연, 분재원과 쇼나조각 산책</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-03.webp" alt="오랜 세월의 기품이 깃든 1004섬 분재정원의 명품 분재" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 오랜 세월의 기품이 깃든 1004섬 분재정원의 명품 분재</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-04.webp" alt="야생화원과 초화원, 미니수목원이 어우러진 다채로운 정원 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 야생화원과 초화원, 미니수목원이 어우러진 다채로운 정원 풍경</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">분재원에서는 장인의 손길로 오랜 시간 다듬어진 나무의 줄기와 가지를 가까이에서 감상할 수 있습니다. 작은 화분 속에 대자연의 웅장한 산수를 축소해 놓은 듯한 분재 작품은 부모님 세대에게 특히 깊은 공감과 감탄을 불러일으킵니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-05.webp" alt="정원 산책길 사이에서 만나는 이국적인 아프리카 쇼나조각" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 정원 산책길 사이에서 만나는 이국적인 아프리카 쇼나조각</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-06.webp" alt="가을 공기를 마시며 잠시 숨을 고르기 좋은 생태연못과 물가 쉼터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 가을 공기를 마시며 잠시 숨을 고르기 좋은 생태연못과 물가 쉼터</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">분재원 외에도 야생화원, 미니수목원, 생태연못, 초화원, 그리고 산책길 사이사이에 배치된 아프리카 쇼나조각까지 자연과 예술이 한데 어우러져 걷는 내내 이야기꽃이 피어납니다. 정원 규모가 넉넉한 편이므로 편안한 운동화를 준비하고 입구 안내도에서 핵심 구간을 미리 정해 이동하는 것을 추천합니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-amber-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🍚 산책 뒤 즐기는 든든한 한 끼, ‘신안맛집’ 회덮밥과 남도 반찬</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여유로운 정원 산책으로 기분 좋은 출출함이 찾아올 때쯤, 백반정식·갯벌낙지·생선요리 전문점으로 단체석까지 완비한 ‘신안맛집’을 찾았습니다. 입구 안쪽 수족관의 싱싱한 해산물과 한쪽에 쌓인 신안 천일염·지역 특산품 판매 코너가 바닷가 신안의 풍요로움을 고스란히 보여줍니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-16.webp" alt="단체석까지 넉넉하게 갖춘 신안맛집 입구 전경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 단체석까지 넉넉하게 갖춘 신안맛집 입구 전경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-12.webp" alt="신선한 해산물이 가득한 식당 입구 수족관" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 신선한 해산물이 가득한 식당 입구 수족관</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-17.webp" alt="신안 천일염 등 지역 특산물을 함께 만나는 식당 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 신안 천일염 등 지역 특산물을 함께 만나는 식당 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-15.webp" alt="깔끔하고 정갈해 부모님 입맛에도 잘 맞는 남도 밑반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 깔끔하고 정갈해 부모님 입맛에도 잘 맞는 남도 밑반찬</figcaption>
+          </figure>
+        </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-autumn-parents-tour/shinan-autumn-parents-tour-14.webp" alt="신선한 회와 아삭한 채소가 푸짐하게 어우러진 신안맛집 회덮밥" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 신선한 회와 아삭한 채소가 푸짐하게 어우러진 신안맛집 회덮밥</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">식탁 위에 오른 정갈한 밑반찬은 깔끔한 손맛 덕분에 어르신들의 입맛에도 딱 맞았습니다. 신선한 회와 채소, 적당한 매콤달콤함의 양념이 어우러진 회덮밥을 든든히 비우고 따뜻한 커피 한 잔으로 여운을 달래니, 부모님과 함께한 완벽한 신안 가을 하루 여행이 완성되었습니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-amber-50/90 to-orange-50/40 border-amber-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-amber-950 tracking-[-0.03em]">📍 부모님과 함께하는 신안 가을 코스 정보</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>1004섬 분재정원 주소: 전라남도 신안군 압해읍 무지개길 330</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>운영시간: 3~10월 09:00~18:00 / 11~2월 09:00~17:00 (입장 마감 폐장 1시간 전 · 매주 월요일 휴무)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>입장료·할인: 일반 10,000원 (전남사랑 도민증·자원봉사·문화누리카드·지역화폐 할인 확인)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0"></span><span>추천 식사: 신안맛집 (백반정식·회덮밥·갯벌낙지·생선요리 / 천일염 등 특산품 구매 가능)</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안가을여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#부모님과신안여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#1004섬분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#압해도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#신안효도여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#전남정원여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s28-shinan-date-kkotgil-purple": {
+    "id": "s28-shinan-date-kkotgil-purple",
+    "regionId": "shinan",
+    "title": "신안 데이트 코스 추천, 감성 수제차 ‘카페꽃길’과 보랏빛 ‘퍼플섬’ 여유롭게 둘러보기",
+    "description": "암태도 농협 로컬푸드 맞은편의 넉넉한 감성 공간 ‘카페꽃길’에서 수제 에이드와 양갱으로 휴식을 즐기고, 무료입장 꿀팁과 보랏빛 전동카트·토촌마을 보라 토끼 포토존까지 누리는 퍼플섬 커플·가족 데이트 코스입니다.",
+    "keywords": "남도예술정원, 신안데이트코스, 카페꽃길, 신안퍼플섬, 퍼플섬무료입장, 안좌도가볼만한곳, 암태도카페, 신안커플여행",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-26.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/10 text-purple-800 text-xs font-bold tracking-wide">
+            💐 감성 카페 &amp; 보랏빛 섬 데이트 | 전남 신안군 암태면·안좌면
+          </div>
+          <div class="bg-[#f9f5ff] border-purple-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">신안에서 식사를 마친 뒤 달콤한 디저트와 커피로 여유를 채우고, 곧장 보랏빛 바다가 펼쳐지는 이색 공간으로 이어지는 코스는 연인 데이트와 가족 나들이 모두에게 사랑받는 조합입니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">암태도의 아늑한 ‘카페꽃길’부터 안좌도 ‘퍼플섬’의 숨은 포토 포인트와 전동카트 이용 팁까지 서두르지 않고 즐기는 신안 데이트 코스를 소개합니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">☕ 식사 후 여유를 채우는 감성 휴식처, 암태도 ‘카페꽃길’</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-04.webp" alt="암태면 농협 로컬푸드 정문 맞은편, 파란 간판이 반기는 카페꽃길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 암태면 농협 로컬푸드 정문 맞은편, 파란 간판이 반기는 카페꽃길</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-05.webp" alt="화사한 꽃 화분이 어우러져 편안한 첫인상을 주는 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 화사한 꽃 화분이 어우러져 편안한 첫인상을 주는 입구</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">신안군 암태면 농협 로컬푸드 정문 맞은편에 자리한 ‘카페꽃길’은 산뜻한 파란 간판과 입구를 장식한 꽃들이 편안한 첫인상을 전합니다. 주변 식당가와 가까워 식사 전후에 들르기 좋으며, 매일 오전 9시부터 오후 10시까지 운영해 여유로운 일정을 잡기에 편리합니다. 입구에서는 1004섬 상품권과 1004섬 신안카드 가맹점 안내도 확인할 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-07.webp" alt="1004섬 상품권·신안카드 지역화폐 사용 가능 안내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 1004섬 상품권·신안카드 지역화폐 사용 가능 안내</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-01.webp" alt="단체 방문도 무리 없을 만큼 넉넉하고 아늑한 실내 좌석" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 단체 방문도 무리 없을 만큼 넉넉하고 아늑한 실내 좌석</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-02.webp" alt="창가 자리와 세심한 인테리어 소품이 돋보이는 포토 스팟" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 창가 자리와 세심한 인테리어 소품이 돋보이는 포토 스팟</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-03.webp" alt="수제 에이드·마 라떼·수제 양갱 등 다채로운 음료와 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 수제 에이드·마 라떼·수제 양갱 등 다채로운 음료와 디저트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아늑한 실내에는 창가석을 비롯해 다양한 형태의 테이블이 넉넉히 배치되어 있어, 연인과 마주 앉아 여행 사진을 정리하거나 가족 단위 여행객이 함께 쉬어가기에 쾌적합니다. 복숭아·자두 에이드, 마 라떼, 유자·망고 에이드, 자몽·백향과 레몬 에이드 등 정성 가득한 수제 음료와 수제 양갱·디저트 메뉴가 풍성해 취향껏 골라 즐기는 재미가 큽니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">💜 길 위에서부터 시작되는 보랏빛 설렘, 퍼플섬 무료입장 &amp; 전동카트 팁</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-25.webp" alt="섬으로 향하는 도로변부터 보랏빛으로 물든 퍼플섬 진입 풍경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 섬으로 향하는 도로변부터 보랏빛으로 물든 퍼플섬 진입 풍경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">카페에서 달콤한 휴식을 취한 뒤 퍼플섬으로 향하면, 도착하기도 전부터 도로 주변 시설물들이 보랏빛으로 이어져 차창 밖을 바라보는 순간부터 데이트 기분이 한껏 살아납니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-21.webp" alt="보라색 착용자 및 무료입장 기준이 안내된 퍼플섬 매표소" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 보라색 착용자 및 무료입장 기준이 안내된 퍼플섬 매표소</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-13.webp" alt="현장에서 보랏빛 드레스코드 소품을 고를 수 있는 입구 기념품샵" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 현장에서 보랏빛 드레스코드 소품을 고를 수 있는 입구 기념품샵</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">퍼플섬 매표소에서는 보라색·연보라색 품목(의류, 모자, 손수건, 머플러, 장갑, 신발, 우산, 양산, 키링, 가방, 토시, 안경, 타올 등) 착용자에게 무료입장 혜택을 제공합니다. 또한 만 65세 이상(신분증 지참), 신안군민, 국가유공자 및 장애인, 자매결연 시·군·구민 역시 무료입장이 가능하며, 소품이 없다면 입구 기념품샵에서 가볍게 구입해 활용할 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-16.webp" alt="모자·스카프·키링 등 보랏빛 여행 아이템 진열 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 모자·스카프·키링 등 보랏빛 여행 아이템 진열 코너</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-23.webp" alt="반월도·박지도 이동 동선을 미리 파악하기 좋은 퍼플섬 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 반월도·박지도 이동 동선을 미리 파악하기 좋은 퍼플섬 안내도</figcaption>
+          </figure>
+        </div>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-purple-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🐰 보랏빛 전동카트와 토촌마을 보라 토끼 포토존</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-24.webp" alt="시원한 바닷바람을 맞으며 섬을 둘러보는 보랏빛 전동카트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시원한 바닷바람을 맞으며 섬을 둘러보는 보랏빛 전동카트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-26.webp" alt="토촌마을 앞에서 반갑게 맞이하는 대형 보라색 토끼 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 토촌마을 앞에서 반갑게 맞이하는 대형 보라색 토끼 포토존</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">걷기 전에 안내도에서 반월도와 박지도의 방향을 먼저 살펴두면 한결 여유롭게 산책할 수 있습니다. 어린아이나 부모님과 동행했다면 4인 이상 탑승 시 약 20분 코스로 운행되는 보랏빛 전동카트를 이용해 시원한 바닷바람을 맞으며 섬을 일주하는 것도 좋은 방법입니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-date-kkotgil-purple/shinan-date-kkotgil-purple-27.webp" alt="섬 곳곳을 안내하는 감각적인 보라색 표지판 풍경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 섬 곳곳을 안내하는 감각적인 보라색 표지판 풍경</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">토촌마을 앞에 자리한 커다란 보라색 토끼 조형물과 보라색 표지판을 따라 걸으며 사진을 남기다 보면 어느새 시간이 훌쩍 지나갑니다. 카페꽃길의 아늑한 휴식과 퍼플섬의 낭만적인 산책을 묶어, 서두르지 않고 즐기는 신안 데이트 코스로 추천합니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-purple-50/90 to-fuchsia-50/40 border-purple-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-purple-950 tracking-[-0.03em]">📍 카페꽃길 &amp; 퍼플섬 데이트 핵심 체크리스트</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>카페꽃길: 전라남도 신안군 암태면 농협 로컬푸드 정문 맞은편 (매일 09:00~22:00 / 1004섬 상품권·신안카드 가맹점)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>퍼플섬 무료입장 기준: ① 보라색·연보라색 의류·소품 착용자 ② 만 65세 이상(신분증) ③ 신안군민·국가유공자·장애인·자매결연 지자체 주민</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>전동카트 팁: 4인 이상 모여 운행 (약 20분 코스) — 가족·시니어 동행 시 추천</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-purple-700 flex-shrink-0"></span><span>포토 스팟: 카페꽃길 창가석, 퍼플교 해상 산책로, 토촌마을 대형 보라 토끼, 보라색 이정표</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안데이트코스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#카페꽃길</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안퍼플섬</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#퍼플섬무료입장</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#안좌도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#암태도카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-purple-50 hover:text-purple-700 transition-colors">#신안커플여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s29-shinan-1004-bonsai-garden": {
+    "id": "s29-shinan-1004-bonsai-garden",
+    "regionId": "shinan",
+    "title": "신안 1004섬 분재정원 가볼만한 곳, 주차·할인 꿀팁부터 관람코스·카멜리아 카페까지",
+    "description": "처음 방문해도 헤매지 않는 1004섬 분재정원 완벽 이용 가이드! 넓은 주차장과 승강장, 디지털 관광주민증 30% 할인 혜택, 약 13만㎡ 규모의 분재원·쇼나조각원·유리온실·저녁노을미술관 동선과 카멜리아 카페까지 총정리했습니다.",
+    "keywords": "남도예술정원, 1004섬분재정원, 신안분재정원, 신안가볼만한곳, 압해도여행, 디지털관광주민증, 애기동백축제, 신안정원투어",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-10.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold tracking-wide">
+            🌳 13만㎡ 명품 분재·동백·예술 정원 | 전남 신안군 압해읍
+          </div>
+          <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">신안에서 대자연의 고요함과 품격 있는 예술을 한자리에서 만날 수 있는 대표 명소, 압해도의 ‘1004섬 분재정원’입니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">약 13만㎡에 이르는 광활한 부지를 처음 찾는 여행객도 어렵지 않게 누릴 수 있도록 주차장 도착부터 입장료 할인 꿀팁, 핵심 관람 코스, 그리고 산책 후 휴식 공간까지 순서대로 정리했습니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🚗 여유로운 주차장부터 승강장·주변 카페까지 첫걸음 안내</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-18.webp" alt="차량 방문객을 위해 넉넉하게 조성된 1004섬 분재정원 주차장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 차량 방문객을 위해 넉넉하게 조성된 1004섬 분재정원 주차장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-14.webp" alt="원내 이동수단 운행 정보를 확인할 수 있는 승강장 안내 표지" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 원내 이동수단 운행 정보를 확인할 수 있는 승강장 안내 표지</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">1004섬 분재정원은 입구 앞쪽에 넓은 주차 공간이 잘 정비되어 있어 자가용으로 접근하기가 매우 편리합니다. 다만 단풍이나 애기동백 축제 등 성수기·행사 기간에는 방문객이 몰릴 수 있으므로 조금 여유 있게 도착하는 것이 좋습니다. 입구 승강장에서는 이동수단 운행 여부를 확인할 수 있으며(당일 운영 시간·대상 현장 확인), 정원 밖 주차장 인근 산티아고 커피를 비롯해 정원 내부에도 카페가 있어 산책 전후로 커피 한 잔의 여유를 챙기기 좋습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-16.webp" alt="주차장 인근에서 기분 전환 커피를 즐길 수 있는 주변 카페 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 주차장 인근에서 기분 전환 커피를 즐길 수 있는 주변 카페 전경</figcaption>
+        </figure>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎫 매표소 관람료와 디지털 관광주민증 30% 할인 꿀팁</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-13.webp" alt="관람 요금 및 무료·할인 대상이 안내된 분재정원 매표소" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 관람 요금 및 무료·할인 대상이 안내된 분재정원 매표소</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-19.webp" alt="디지털 관광주민증 30% 할인 혜택 안내 배너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 디지털 관광주민증 30% 할인 혜택 안내 배너</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매표소 기준 일반 관람료는 10,000원, 20인 이상 단체는 8,000원으로 안내되어 있으며 청소년·어린이 등 무료 관람 대상자도 별도로 지정되어 있으니 신분증과 적용 기준을 미리 챙겨두세요. 특히 매표소 옆 배너에서 확인할 수 있는 ‘디지털 관광주민증’을 활용하면 30% 할인 혜택을 받을 수 있으며(시기별 조건·QR 쿠폰 발급 현장 확인), 각종 지역화폐 할인도 유용합니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-15.webp" alt="관람 동선 계획의 출발점, 1004섬 분재정원 종합 안내판" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 관람 동선 계획의 출발점, 1004섬 분재정원 종합 안내판</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-22.webp" alt="계절 행사 기간 정원 입구를 활기차게 채우는 현장 부스" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 계절 행사 기간 정원 입구를 활기차게 채우는 현장 부스</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-21.webp" alt="쌀쌀한 날씨에 온기를 더해준 계절 행사 간식 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 쌀쌀한 날씨에 온기를 더해준 계절 행사 간식 코너</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">입장 직후에는 안내도를 스마트폰 사진으로 먼저 남겨두어 분재원·야생화원·미니수목원·생태연못·초화원·유리온실 중 보고 싶은 구역을 중심으로 동선을 잡는 것이 요령입니다. 행사 기간에 맞춰 방문하면 따뜻한 어묵 국물 등 소소한 현장 먹거리도 함께 즐길 수 있습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌳 약 13만㎡의 사계절 정원, 분재원·쇼나조각원·애기동백숲길</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-10.webp" alt="차분하고 품격 있게 가꿔진 1004섬 분재정원 핵심 산책로" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 차분하고 품격 있게 가꿔진 1004섬 분재정원 핵심 산책로</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">약 13만㎡ 규모로 펼쳐진 정원은 서둘러 한 바퀴를 돌기보다 천천히 걸으며 시선을 낮출수록 진가가 드러납니다. 특히 분재 앞에서는 눈높이를 낮춰 줄기와 가지가 빚어낸 선의 조화를 들여다보면 작은 화분 속 깊은 산수화가 선명하게 살아납니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-11.webp" alt="세월의 깊이가 느껴지는 정원 내 명품 분재와 조경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 세월의 깊이가 느껴지는 정원 내 명품 분재와 조경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-07.webp" alt="식물원과 야외미술관이 공존하는 쇼나조각원·산책길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 식물원과 야외미술관이 공존하는 쇼나조각원·산책길</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-08.webp" alt="날씨에 구애받지 않고 관람하는 유리온실과 실내 전시 연계 동선" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 날씨에 구애받지 않고 관람하는 유리온실과 실내 전시 연계 동선</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-01.webp" alt="정원 너머로 아득히 펼쳐지는 다도해 신안 바다 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 정원 너머로 아득히 펼쳐지는 다도해 신안 바다 풍경</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">쇼나조각원과 산림욕장, 생태연못에 이어 유리온실과 저녁노을미술관까지 자연스럽게 연결되어 있어 마치 대형 식물원과 야외미술관을 동시에 거니는 기분이 듭니다. 계절 꽃과 나무 너머로 신안의 푸른 바다가 어우러지며, 11월부터 이듬해 2월까지는 붉은 애기동백이 만개해 겨울 정원 여행지로도 손꼽힙니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">☕ 긴 산책의 달콤한 마침표, 원내 카멜리아 카페</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-1004-bonsai-garden/shinan-1004-bonsai-garden-09.webp" alt="정원 산책 후 여유롭게 음료를 즐기는 1004섬 분재정원 내부 카멜리아 카페" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 정원 산책 후 여유롭게 음료를 즐기는 1004섬 분재정원 내부 카멜리아 카페</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">풍성한 정원 관람을 마친 뒤에는 내부에 마련된 ‘카멜리아 카페’에 들러 따뜻한 음료와 함께 다리를 쉬어가기 좋습니다. 편한 신발과 생수를 챙기고, 매주 월요일 휴무와 폐장 1시간 전 입장 마감 시간을 미리 확인한다면 완벽한 1004섬 분재정원 투어가 됩니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-emerald-50/90 to-teal-50/40 border-emerald-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-emerald-950 tracking-[-0.03em]">📍 1004섬 분재정원 이용 총정리</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>주소: 전라남도 신안군 압해읍 무지개길 330 (약 13만㎡ 규모 · 무료 넓은 주차장 완비)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>관람 요금: 일반 10,000원 / 20인 이상 단체 8,000원 (디지털 관광주민증 30% 할인 및 지역화폐 혜택 현장 확인)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>운영시간: 3~10월 09:00~18:00 / 11~2월 09:00~17:00 (입장 마감 폐장 1시간 전 · 매주 월요일 휴무)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>핵심 볼거리: 분재원, 쇼나조각원, 유리온실, 저녁노을미술관, 황해교류박물관, 애기동백숲길(11~2월), 카멜리아 카페</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#1004섬분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#압해도여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#디지털관광주민증</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#애기동백축제</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안정원투어</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s30-shinan-rainy-day-indoor-date": {
+    "id": "s30-shinan-rainy-day-indoor-date",
+    "regionId": "shinan",
+    "title": "비 오는 날 신안 실내 데이트, 저녁노을미술관·황해교류박물관·북카페 원스톱 문화 산책",
+    "description": "비 내리는 흐린 날 오히려 더 깊은 울림을 주는 1004섬 분재정원 내 3대 실내 문화 공간! 우암 박용규 화백의 수묵화 저녁노을미술관, 2025년 개관한 신안선 모티브 황해교류박물관, 5천 권의 서가가 반기는 북카페를 소개합니다.",
+    "keywords": "남도예술정원, 비오는날신안, 신안실내데이트, 저녁노을미술관, 황해교류박물관, 신안북카페, 1004섬분재정원, 신안문화여행",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-54.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 text-sky-800 text-xs font-bold tracking-wide">
+            ☔ 우천·흐린 날 완벽 실내 문화 코스 | 전남 신안군 압해읍
+          </div>
+          <div class="bg-[#f3f9fc] border-sky-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">부슬부슬 비가 내리고 하늘이 낮게 깔린 날의 신안 여행이라면, 야외 일정 대신 깊이 있는 예술과 바다의 역사가 기다리는 실내 문화 데이트가 오히려 더 특별한 기억을 선물합니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">1004섬 분재정원 안에 나란히 자리한 ‘저녁노을미술관’, 2025년 문을 연 ‘황해교류박물관’, 그리고 5천여 권의 책이 채워진 ‘북카페’까지 한 번에 둘러보는 신안 우천 실내 코스를 안내합니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-sky-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🎨 빗소리와 어울리는 수묵화의 여백, 저녁노을미술관</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-17.webp" alt="흐린 날 더욱 운치 있는 1004섬 분재정원 내 저녁노을미술관 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흐린 날 더욱 운치 있는 1004섬 분재정원 내 저녁노을미술관 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-12.webp" alt="기획전과 상설전으로 이어지는 차분한 미술관 내부 동선" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 기획전과 상설전으로 이어지는 차분한 미술관 내부 동선</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 이름만으로도 발걸음을 이끄는 ‘저녁노을미술관’은 우암 박용규 화백의 작품 기증을 계기로 건립된 신안의 대표 예술 공간입니다. 1층에서는 시기별 기획전을, 2층에서는 박용규 화백의 상설전을 감상할 수 있어 천천히 걸으며 작품마다 다른 선과 먹의 결을 음미하기 좋습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-13.webp" alt="여백과 먹의 농담만으로 깊은 서사를 건네는 수묵화 작품" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 여백과 먹의 농담만으로 깊은 서사를 건네는 수묵화 작품</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-14.webp" alt="화려함 대신 절제된 아름다움이 깊은 여운을 남기는 전시실" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 화려함 대신 절제된 아름다움이 깊은 여운을 남기는 전시실</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">평소 수묵화가 낯설었던 방문객이라도 붓질의 농담과 넉넉한 여백이 만들어내는 묵직한 힘 앞에서는 자연스럽게 발걸음을 멈추게 됩니다. 화려한 색채 없이도 시선을 압도하는 절제된 미학과 정성이 고스란히 전해져, 연인 데이트는 물론 부모님과 다시 찾고 싶은 품격 있는 미술관입니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-sky-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🏛️ 신안선 외관에 담긴 바다의 역사, 황해교류박물관</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-54.webp" alt="신안 앞바다에서 발굴된 신안선을 모티브로 건립된 황해교류박물관(2025년 개관)" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 신안 앞바다에서 발굴된 신안선을 모티브로 건립된 황해교류박물관(2025년 개관)</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미술관에 이어 같은 1004섬 분재정원 안에 자리한 ‘황해교류박물관’으로 이동했습니다. 2025년 새롭게 문을 연 이곳은 신안 앞바다에서 발견된 역사적 보물선 ‘신안선’을 떠올리게 하는 독창적인 건축 외관부터 눈길을 사로잡습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-51.webp" alt="황해를 무대로 펼쳐진 교류와 표류의 역사를 조명하는 전시실" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 황해를 무대로 펼쳐진 교류와 표류의 역사를 조명하는 전시실</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-24.webp" alt="최치원과 문순득 등 바다를 건넌 인물들의 서사 전시" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 최치원과 문순득 등 바다를 건넌 인물들의 서사 전시</figcaption>
+          </figure>
+        </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-34.webp" alt="보고 듣고 체험하며 흥미롭게 이해하는 나르발호와 황해 교류 콘텐츠" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 보고 듣고 체험하며 흥미롭게 이해하는 나르발호와 황해 교류 콘텐츠</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전시실은 황해를 사이에 두고 펼쳐진 해상 교류와 표류의 역사를 인물 중심으로 생생하게 풀어냅니다. 황해를 건너 당나라로 유학한 최치원, 표류 경험을 정약전에게 전해 『표해시말』의 토대가 된 우이도 홍어 장수 문순득, 그리고 프랑스 나르발호 선원들과 나주목사의 만남까지—섬 신안이 먼 옛날부터 넓은 세계와 이어져 있었음을 체험형 전시를 통해 흥미롭게 배울 수 있습니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-sky-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">📚 5천 권의 서가에서 여운을 정리하는 저녁노을 북카페</h2>
+          </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">예술과 역사의 여운을 고요하게 곱씹기 좋은 마지막 공간은 약 5천 권의 미술·인문·교양 서적을 갖춘 북카페입니다. 정갈한 서가 사이를 거닐며 관심 있는 책 한 권을 꺼내 들면, 방금 감상한 수묵화와 황해의 이야기가 한층 더 풍성하게 다가옵니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-03.webp" alt="약 5천 권의 미술·교양 도서가 비치된 저녁노을미술관 북카페" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 약 5천 권의 미술·교양 도서가 비치된 저녁노을미술관 북카페</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-04.webp" alt="전시의 여운을 이어가며 조용히 사색하기 좋은 독서 공간" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 전시의 여운을 이어가며 조용히 사색하기 좋은 독서 공간</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-01.webp" alt="비 오는 날 아늑하게 머물며 쉬어가기 좋은 북카페 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 비 오는 날 아늑하게 머물며 쉬어가기 좋은 북카페 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-rainy-day-indoor-date/shinan-rainy-day-indoor-date-02.webp" alt="아이들의 눈높이에 맞춘 어린이 도서와 가족 독서 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이들의 눈높이에 맞춘 어린이 도서와 가족 독서 코너</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">어린이 눈높이에 맞춘 도서와 가족이 나란히 앉아 책을 펼칠 수 있는 공간도 마련되어 있어, 아이와 함께하는 체험 학습 여행이나 부모님과의 여유로운 나들이 모두에 잘 어울립니다. 흐린 날씨 덕분에 오히려 예술과 역사, 책 속으로 더 깊이 머물 수 있는 신안의 특별한 실내 하루 코스입니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-sky-50/90 to-blue-50/40 border-sky-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-sky-950 tracking-[-0.03em]">📍 비 오는 날 신안 3대 실내 문화 코스 안내</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>위치: 전라남도 신안군 압해읍 무지개길 330 (1004섬 분재정원 단지 내 도보 연계)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>원스톱 동선: 저녁노을미술관(1층 기획전·2층 상설전) → 황해교류박물관(2025 개관) → 저녁노을 북카페(도서 약 5,000권)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>운영 안내: 3~10월 09:00~18:00 / 11~2월 09:00~17:00 (매주 월요일 휴관 · 입장 마감 폐장 1시간 전)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-sky-700 flex-shrink-0"></span><span>추천 대상: 우천 시 신안 데이트 커플, 아이 동반 역사·미술 체험 가족, 시니어 문화 나들이</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#비오는날신안</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안실내데이트</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#저녁노을미술관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#황해교류박물관</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안북카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#1004섬분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#신안문화여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "s31-shinan-travel-week-gardens": {
+    "id": "s31-shinan-travel-week-gardens",
+    "regionId": "shinan",
+    "title": "2026 남도예술정원 여행주간, 신안 ‘파인클라우드’와 ‘1004섬 분재정원’ 두 정원 원데이 투어",
+    "description": "남도예술정원 여행주간(11.6~11.20)을 맞아 신안의 두 대표 정원을 하루 코스로 연결했습니다. 자연의 편안함을 품은 민간정원 파인클라우드와 스탬프투어, 그리고 예술과 분재가 어우러진 1004섬 분재정원의 매력을 생생히 비교합니다.",
+    "keywords": "남도예술정원, 남도예술정원여행주간, 파인클라우드, 1004섬분재정원, 신안정원여행, 남도스탬프투어, 신안가볼만한곳, 전남정원투어",
+    "date": "2026. 12. 16",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "6분",
+    "image": "/images/shinan-travel-week-gardens/shinan-travel-week-gardens-26.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-2 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold tracking-wide">
+            🌿 남도예술정원 여행주간 신안 핵심 투어 | 전남 신안군 암태면·압해읍
+          </div>
+          <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+            <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">가을이 가장 깊어지는 계절에 열리는 ‘2026 남도예술정원 여행주간’을 맞아, 신안에서 서로 다른 매력을 뽐내는 두 명품 정원—암태도 ‘파인클라우드’와 압해도 ‘1004섬 분재정원’을 하나의 코스로 연결해 걸었습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">자연스러운 숲의 쉼을 전하는 민간정원과 오랜 세월의 예술이 깃든 공립 분재정원을 나란히 비교하며 즐기는 신안 정원 투어의 모든 것을 소개합니다.</p>
+          </div>
+        </div>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🌲 여행주간의 첫 출발, 자연이 숨 쉬는 민간정원 ‘파인클라우드’</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-17.webp" alt="남도예술정원 신안 핵심 거점, 파인클라우드 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도예술정원 신안 핵심 거점, 파인클라우드 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-13.webp" alt="관람 전 동선을 한눈에 살피기 좋은 정원 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 관람 전 동선을 한눈에 살피기 좋은 정원 안내도</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원 공식 참여 정원인 파인클라우드는 신안 정원 여행주간 코스의 완벽한 출발점입니다. 입구에서 푸른 소나무 숲길을 따라 들어서면 먼저 안내도에서 공간 구성과 동선을 살펴보는 것이 좋습니다. 넓은 정원을 헤매지 않고 자연연못과 유리온실, 동물농장, 카페까지 여유롭게 돌아볼 수 있습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-26.webp" alt="자연스럽게 이어지는 산책길과 푸른 수목이 어우러진 파인클라우드 정원 전경" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 자연스럽게 이어지는 산책길과 푸른 수목이 어우러진 파인클라우드 정원 전경</figcaption>
+        </figure>
+        <figure class="space-y-2.5 my-7">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-200/80 bg-neutral-950">
+            <video src="/videos/shinan-pinecloud/pinecloud-garden-walk.mp4" controls playsinline muted loop preload="metadata" class="w-full max-h-[540px] object-cover"></video>
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">🎬 가을빛과 바람이 스며드는 파인클라우드 정원 산책 현장 영상</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-23.webp" alt="걷는 시간 자체가 온전한 휴식이 되는 숲속 정원길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 걷는 시간 자체가 온전한 휴식이 되는 숲속 정원길</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-18.webp" alt="하늘과 수목이 수면 위로 고요하게 비치는 자연연못" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 하늘과 수목이 수면 위로 고요하게 비치는 자연연못</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">화려한 포토존을 찾아 바삐 움직이기보다, 자연연못 물가에 비친 하늘과 나무를 바라보며 잠시 걸음을 늦출 때 파인클라우드만의 진정한 치유가 시작됩니다. 이어지는 유리온실 식물원에서는 날씨에 상관없이 다양한 식물의 잎과 형태를 가까이 관찰할 수 있으며, 동물농장에서는 동물들이 스트레스를 받지 않도록 현장 관람 규칙을 지키며 가족과 함께 따뜻한 교감을 나눌 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-15.webp" alt="초록빛 생기가 가득한 사계절 유리온실 식물원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 초록빛 생기가 가득한 사계절 유리온실 식물원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-09.webp" alt="아이와 함께 천천히 둘러보는 파인클라우드 동물농장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 아이와 함께 천천히 둘러보는 파인클라우드 동물농장</figcaption>
+          </figure>
+        </div>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">☕ 정원 뷰 카페 휴식 &amp; 남도예술정원 스탬프투어 인증</h2>
+          </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-40.webp" alt="산책 후 휴식을 즐기는 파인클라우드 원내 카페 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산책 후 휴식을 즐기는 파인클라우드 원내 카페 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-37.webp" alt="여유롭고 깔끔한 분위기의 파인클라우드 카페 1층" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 여유롭고 깔끔한 분위기의 파인클라우드 카페 1층</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-39.webp" alt="통창 너머 정원 전경이 한눈에 펼쳐지는 카페 2층 힐링 좌석" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 통창 너머 정원 전경이 한눈에 펼쳐지는 카페 2층 힐링 좌석</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-08.webp" alt="남도예술정원 여행주간 스탬프투어 현장 안내 및 인증" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도예술정원 여행주간 스탬프투어 현장 안내 및 인증</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 산책을 마친 뒤 원내 카페 1·2층에 앉아 통창 너머로 잘 가꿔진 정원을 바라보는 시간은 그 자체로 깊은 힐링이 됩니다. 특히 여행주간 동안에는 남도의 주요 민간정원과 주변 관광지·카페·식당을 연결하는 ‘남도예술정원 스탬프투어’가 함께 운영되어, 해남 포레스트수목원·산이정원, 완도 바하정원, 신안 파인클라우드 등 남도의 정원들을 하나씩 완주하고 인증하는 색다른 즐거움을 더해줍니다.</p>
+        </section>
+
+        <section class="space-y-4 pt-4">
+          <div class="flex items-center gap-3 pb-2 border-b border-neutral-100">
+            <span class="w-1.5 h-6 rounded-full bg-emerald-700 flex-shrink-0"></span>
+            <h2 class="text-xl md:text-2xl font-bold text-neutral-900 tracking-[-0.03em]">🪴 두 번째 정원, 작은 나무 속 큰 풍경 ‘1004섬 분재정원’</h2>
+          </div>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-07.webp" alt="가을 나들이객의 발길이 이어지는 압해도 1004섬 분재정원 입구" class="w-full max-h-[620px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 가을 나들이객의 발길이 이어지는 압해도 1004섬 분재정원 입구</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">파인클라우드가 자연스럽고 편안한 민간정원의 정취를 품고 있다면, 코스의 두 번째 목적지인 ‘1004섬 분재정원’은 오랜 세월 빚어낸 분재 예술과 다채로운 테마 공간이 어우러진 또 다른 차원의 정원입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-01.webp" alt="한 그루마다 세월의 표정이 살아있는 분재정원 산책 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 한 그루마다 세월의 표정이 살아있는 분재정원 산책 풍경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-03.webp" alt="자세를 낮춰 볼수록 섬세한 아름다움이 드러나는 분재 작품" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 자세를 낮춰 볼수록 섬세한 아름다움이 드러나는 분재 작품</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-42.webp" alt="애기동백숲길·분재원·황해교류박물관으로 이어지는 정원 이정표와 조각상" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 애기동백숲길·분재원·황해교류박물관으로 이어지는 정원 이정표와 조각상</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/shinan-travel-week-gardens/shinan-travel-week-gardens-06.webp" alt="따뜻한 커피 한 잔과 함께 계절의 정취를 만끽하는 가을 산책로" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 따뜻한 커피 한 잔과 함께 계절의 정취를 만끽하는 가을 산책로</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">분재원과 생태연못, 야생화원, 쇼나조각원, 저녁노을미술관까지 이어지는 산책길은 커피 한 잔을 손에 들고 여유롭게 거닐기에 더없이 좋습니다. 두 정원이 지닌 서로 다른 결을 하루 코스로 함께 경험하며, 남도예술정원 여행주간이 선사하는 깊은 가을의 여운을 만끽해 보시기 바랍니다.</p>
+        </section>
+
+        <!-- 방문 가이드 -->
+        <div class="bg-gradient-to-br from-emerald-50/90 to-teal-50/40 border-emerald-200/80 p-6 md:p-8 rounded-3xl border shadow-sm space-y-4 mt-10">
+          <h3 class="text-lg md:text-xl font-bold text-emerald-950 tracking-[-0.03em]">📍 남도예술정원 여행주간 신안 투어 가이드</h3>
+          <ul class="space-y-2.5 text-sm md:text-base text-neutral-700 leading-relaxed list-none pl-0">
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>여행주간 기간: 2026년 11월 6일 ~ 11월 20일 (매년 행사 일정·스탬프투어 참여처 및 혜택은 공식 안내 확인)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>코스 1 (암태도): 파인클라우드 (전라남도 신안군 암태면 중부로 2113 / 정원 산책·유리온실·2층 카페·스탬프 인증)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>코스 2 (압해도): 1004섬 분재정원 (전라남도 신안군 압해읍 무지개길 330 / 분재원·쇼나조각원·저녁노을미술관)</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-emerald-700 flex-shrink-0"></span><span>스탬프투어 팁: 신안 파인클라우드와 해남·완도·진도 남도예술정원을 연계해 스탬프를 모으는 광역 정원 투어 추천</span></li>
+          </ul>
+        </div>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#남도예술정원여행주간</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#파인클라우드</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#1004섬분재정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#남도스탬프투어</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#신안가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#전남정원투어</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
   "s20-shinan-stay-best8": {
     title: "🏝️ AI 에디터가 큐레이션한 신안권 숙소 심층 리뷰 BEST 8",
     description: "신안 1004섬 퍼플섬·증도·자은도·압해도 등 섬별 최고 숙소 8선. 리조트·한옥펜션·풀빌라·카라반·힐링캠프까지 페르소나별 완벽 가이드.",

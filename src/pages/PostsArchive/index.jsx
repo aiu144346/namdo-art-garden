@@ -61,6 +61,29 @@ export default function PostsArchive() {
 
       // Priority ordering (Featured first)
       const isFeatured = [
+        's21-shinan-pinecloud-matjip',
+        's22-shinan-purple-island',
+        's23-shinan-cheonsa-bridge-drive',
+        's24-shinan-fossil-mineral-museum',
+        's25-shinan-sunset-museum-kkotgil',
+        's26-shinan-amtaedo-history',
+        's27-shinan-autumn-parents-tour',
+        's28-shinan-date-kkotgil-purple',
+        's29-shinan-1004-bonsai-garden',
+        's30-shinan-rainy-day-indoor-date',
+        's31-shinan-travel-week-gardens',
+        'h29-haenam-sanigarden-story',
+        'h30-haenam-dalkkeut-choco',
+        'h31-haenam-126-oceano-hotel',
+        'h32-haenam-humanities-garden-tour',
+        'h33-haenam-heukseoksan-myeongga',
+        'h34-haenam-wolsong-hanwoochon',
+        'h35-haenam-cheongboribat-boribap',
+        'h36-haenam-duryun-maze-park',
+        'h37-haenam-yeondong-coffee',
+        'h38-haenam-uldolsori-hotel',
+        'h39-haenam-ttangkkeut-hobakdang',
+        'h40-haenam-4est-humanities-garden',
         'j14-jindo-tidal-flat-wetland',
         'j15-jindo-byeokpajin-monument',
         'j16-jindo-yongjangseong-fortress',
@@ -149,22 +172,22 @@ export default function PostsArchive() {
       />
 
       {/* Hero Header */}
-      <section className="max-w-7xl mx-auto px-6 pt-12 pb-16">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-5 sm:pt-12 pb-8 sm:pb-16">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-3 sm:mb-4">
             <Sparkles className="w-3.5 h-3.5" /> AI Editor's Curation Archive
           </div>
-          <h1 className="text-4xl md:text-6xl font-serif font-bold text-neutral-900 tracking-tight leading-tight mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-serif font-bold text-neutral-900 tracking-tight leading-tight mb-4 sm:mb-6">
             남도예술정원<br />
             <span className="text-primary font-sans">AI 에디터 큐레이션 전체보기</span>
           </h1>
-          <p className="text-lg md:text-xl text-neutral-600 font-light leading-relaxed">
+          <p className="text-sm sm:text-lg md:text-xl text-neutral-600 font-light leading-relaxed">
             해남, 완도, 진도, 신안, 목포까지 남도 5개 권역의 8대 명품 정원과 현지 미식, 감성 숙소, 트레킹 코스에 대해 누적 발행된 총 <strong>{allPosts.length}편</strong>의 큐레이션 아티클을 한자리에서 탐색해보세요.
           </p>
         </div>
 
         {/* Search & Filter Bar */}
-        <div className="mt-12 bg-white p-4 md:p-6 rounded-3xl shadow-sm border border-neutral-200/80 space-y-6">
+        <div className="mt-7 sm:mt-12 bg-white p-3.5 sm:p-4 md:p-6 rounded-2xl sm:rounded-3xl shadow-sm border border-neutral-200/80 space-y-4 sm:space-y-6">
           {/* Search Input */}
           <div className="relative">
             <Search className="w-5 h-5 text-neutral-400 absolute left-4 top-1/2 -translate-y-1/2" />
@@ -185,16 +208,16 @@ export default function PostsArchive() {
             )}
           </div>
 
-          {/* Region Tabs */}
-          <div className="flex flex-wrap items-center gap-2 border-t border-neutral-100 pt-4">
-            <span className="text-xs font-bold text-neutral-400 uppercase tracking-wider mr-2 flex items-center gap-1">
+          {/* Region Tabs (Horizontal Scroll on Mobile, Wrap on Desktop) */}
+          <div className="flex items-center gap-2 border-t border-neutral-100 pt-3.5 sm:pt-4 overflow-x-auto no-scrollbar sm:flex-wrap">
+            <span className="text-xs font-bold text-neutral-400 uppercase tracking-wider mr-1 sm:mr-2 flex items-center gap-1 whitespace-nowrap flex-shrink-0">
               <Compass className="w-3.5 h-3.5" /> 권역별
             </span>
             {REGION_TABS.map(tab => (
               <button
                 key={tab.id}
                 onClick={() => setSelectedRegion(tab.id)}
-                className={`px-4 py-2 rounded-xl text-xs md:text-sm font-medium transition-all ${
+                className={`px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs md:text-sm font-medium transition-all whitespace-nowrap flex-shrink-0 ${
                   selectedRegion === tab.id
                     ? 'bg-neutral-900 text-white shadow-sm font-bold'
                     : 'bg-neutral-100 text-neutral-600 hover:bg-neutral-200/70 hover:text-neutral-900'
@@ -205,16 +228,16 @@ export default function PostsArchive() {
             ))}
           </div>
 
-          {/* Category Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2 pt-1">
-            <span className="text-xs font-bold text-neutral-400 uppercase tracking-wider mr-2 flex items-center gap-1">
+          {/* Category Filter Pills (Horizontal Scroll on Mobile, Wrap on Desktop) */}
+          <div className="flex items-center gap-2 pt-0.5 overflow-x-auto no-scrollbar sm:flex-wrap">
+            <span className="text-xs font-bold text-neutral-400 uppercase tracking-wider mr-1 sm:mr-2 flex items-center gap-1 whitespace-nowrap flex-shrink-0">
               <Filter className="w-3.5 h-3.5" /> 테마별
             </span>
             {categories.map(cat => (
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3 py-1.5 rounded-lg text-xs transition-all ${
+                className={`px-3 py-1.5 rounded-lg text-xs transition-all whitespace-nowrap flex-shrink-0 ${
                   selectedCategory === cat
                     ? 'bg-primary text-white font-bold'
                     : 'bg-neutral-50 text-neutral-500 hover:bg-neutral-100 hover:text-neutral-700'
@@ -228,8 +251,8 @@ export default function PostsArchive() {
       </section>
 
       {/* Posts Grid Section */}
-      <section className="max-w-7xl mx-auto px-6">
-        <div className="flex justify-between items-center mb-8 pb-4 border-b border-neutral-200">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="flex justify-between items-center mb-6 sm:mb-8 pb-3 sm:pb-4 border-b border-neutral-200">
           <p className="text-sm font-medium text-neutral-500">
             총 <strong className="text-neutral-900 font-bold">{filteredPosts.length}</strong>편의 AI 에디터 큐레이션이 있습니다
           </p>

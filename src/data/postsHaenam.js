@@ -1,4 +1,2726 @@
 export const postsHaenam = {
+  "h40-haenam-4est-humanities-garden": {
+    "id": "h40-haenam-4est-humanities-garden",
+    "regionId": "haenam",
+    "title": "해남 포레스트수목원 방문기, 김건영 정원주의 꿈이 담긴 인문학 정원",
+    "description": "오늘은 한 사람의 인생 철학과 꿈이 고스란히 담겨 있는 특별한 정원을 소개해 보려고 하는데요. 해남 필수 여행지로 손꼽히는 명소, ‘포레스트(4est)수목원’입니다. 이번 방문에서는 ‘김건영’ 대표님의 설명을 직접 들으면서 정원 조성 과정부터 곳곳에 설치된 독특한 조형물까지 살펴볼...",
+    "keywords": "해남가볼만한곳, 해남여행, 해남여행코스, 해남수목원, 해남포레스트수목원, 포레스트수목원, 포레스트정원, 해남정원, 정원여행, 국내정원여행, 힐링여행",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+            🌳 두륜산 자락 6만 평 인문학 정원 | 전남 해남군 현산면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            해남 포레스트수목원 방문기<br/>
+            <span class="text-emerald-700 font-sans block mt-1">김건영 정원주의 꿈이 담긴 인문학 정원</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 한 사람의 인생 철학과 꿈이 고스란히 담겨 있는 특별한 정원을 소개해 보려고 하는데요.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-01.webp" alt="가을꽃 가득한 포레스트수목원" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 가을꽃 가득한 포레스트수목원</figcaption>
+        </figure>
+        <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 한 사람의 인생 철학과 꿈이 고스란히 담겨 있는 특별한 정원을 소개해 보려고 하는데요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">해남 필수 여행지로 손꼽히는 명소, ‘포레스트(4est)수목원’입니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-02.webp" alt="포레스트수목원 정원주 ‘김건영’ 대표" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 정원주 ‘김건영’ 대표</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-03.webp" alt="포레스트수목원 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 안내도</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 방문에서는 ‘김건영’ 대표님의 설명을 직접 들으면서 정원 조성 과정부터 곳곳에 설치된 독특한 조형물까지 살펴볼 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">수백 권의 책을 읽으며 찾은 인생의 답이 정원이었다는 정원주의 이야기가 인상 깊었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지금부터 대표님께서 들려주신 소중한 이야기를 바탕으로 정원의 탄생 배경과 매력을 천천히 풀어보겠습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-04.webp" alt="포레스트수목원 입구 언덕길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 입구 언덕길</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-05.webp" alt="정원주가 읽은 인문학" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 정원주가 읽은 인문학</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 포레스트수목원’은 두륜산 자락에 자리 잡은 약 6만 평 규모의 수목원으로, 약 1,700종에 달하는 다양한 식물 자원을 보유하고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">2019년 문을 연 해남 최초의 사립수목원으로, 일반적인 수목원과는 조금 다른 특징을 가지고 있습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 정원을 설계할 때부터 사람들이 찾아올 수밖에 없는 특별한 정원을 만들겠다는 계획을 가지고 시작되었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 안에는 약 12개의 작은 정원이 각기 다른 분위기로 조성되어 있었고, 식물뿐 아니라 고전 인문학에서 영감을 얻은 20여 개의 독특한 조형물을 만나볼 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-06.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-07.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">개인적으로 정원이라고 하면 예쁜 꽃과 나무를 심어놓고 산책하는 공간이 떠오르는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’에 담긴 이야기를 듣고 보니, 같은 풍경이 조금 다르게 보이기 시작했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘김건영’ 정원주는 식물과 관련된 전공을 하셨고, 오랫동안 골프장 관련 분야에서 일하셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그러던 어느 날 직장생활을 정리하고 앞으로 어떤 일을 하며 살아가야 할지 고민하는 시간을 갖게 되었다고 합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-08.webp" alt="다양한 의미가 담겨 있는 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 의미가 담겨 있는 시설물</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-09.webp" alt="다양한 의미가 담겨 있는 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 의미가 담겨 있는 시설물</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그 과정에서 도서관을 찾아다니며 수많은 인문학 책을 읽으셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘스스로에게 내가 가장 잘할 수 있는 일은 무엇일까?’, ‘내가 세상을 떠난 뒤에도 최소 100년 정도는 내 이름을 남길 수 있는 일이 무엇일까?’, ‘나 혼자 좋은 것이 아니라 주변 사람들에게도 도움이 되는 일은 무엇일까?’ 라는 질문에 대한 답을 찾다 보니 자연스럽게 정원과 수목원이라는 결론에 도달했다고 합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-10.webp" alt="다양한 작은 정원이 있는 포레스트수목원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 작은 정원이 있는 포레스트수목원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-11.webp" alt="다양한 작은 정원이 있는 포레스트수목원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 작은 정원이 있는 포레스트수목원</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남은 우리나라 남쪽 끝에 위치한 지역이다 보니, 수목원을 조성한다고 했을 때 주변에서 걱정하는 목소리가 많았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그런데도 정원주는 자신의 고향인 해남에 부지를 마련하고 오랜 시간 정원을 조성하기 시작했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이야기를 들으면서 인상 깊었던 부분은 정원을 단순한 사업이 아니라 자신의 인생을 담아내는 공간으로 생각한다는 점이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 구석구석을 살펴보면 자신의 생각과 손길이 닿지 않은 곳이 없기 때문에 정원 자체가 곧 자신이라는 말씀이 무척 와닿았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-12.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-13.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’이라는 이름에는 재미있는 이야기가 숨어 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">영어로 포레스트(Forest)는 숲이라는 뜻이잖아요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그런데 이곳의 이름은 조금 특별하게 숫자 4를 사용한 4est로 여기에는 Star(별), Stone(돌), Story(이야기), Study(배움)이라는 네 가지 의미가 담겨 있다고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">숲에서 별을 바라보고, 자연 속에 놓인 돌을 감상하며, 그 안에 담긴 이야기를 발견하고, 새로운 배움까지 얻어가는 공간을 만들고 싶었다고 하네요.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-14.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-15.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이야기를 듣고 나니, 정원을 통해 전달하고 싶은 철학을 이름에 담았다는 생각이 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’은 정원주가 젊은 시절부터 읽었던 책 가운데 사람들에게 전하고 싶은 문장과 생각들을 골라 조형물로 제작했다고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 곳곳을 걷다 보면 소녀나 젊은이를 형상화한 조형물, 그리고 그 옆에 적혀 있는 문장들을 만날 수 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">꿈과 도전에 관한 메시지가 많아서 젊은 세대뿐 아니라 새로운 시작을 고민하는 분들에게도 의미 있는 공간이 될 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-16.webp" alt="정원주가 읽은 인문학" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 정원주가 읽은 인문학</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-17.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘김건영’ 정원주는 꿈에 대해서도 특별한 생각을 가지고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">현재 내가 처한 상황에서 충분히 할 수 있는 일을 계획하는 것이 아니라, 지금의 나로서는 도저히 할 수 없을 것 같은 일을 해내겠다고 마음먹는 것이 진정한 꿈이라는 말씀을 해주셨습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미리 겁먹고 포기하지 말고, 자신이 원하는 꿈을 확실하게 정하고 도전하라는 메시지였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’은 아름다운 나무와 꽃뿐만 아니라, 마음을 울리는 인생의 문장들까지 함께 감상할 수 있어서 정말 감동적이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-18.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-19.webp" alt="포레스트수목원 정원주 ‘김건영’ 대표" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 정원주 ‘김건영’ 대표</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원주께서는 지금의 정원에 만족하지 않고 앞으로도 계속 변화하고 발전시키겠다는 계획을 가지고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매년 새로운 식물을 들여오고 부족한 부분을 보완하면서 계속 성장하는 정원을 만들고 싶었다고 하셨습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">또한 현재의 식물 중심 정원에서 나아가 동물 자원까지 함께 어우러지는 공간도 구상하고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이런 이야기를 듣고 나니 ‘포레스트수목원’은 앞으로도 계속 달라질 수 있는 살아 있는 정원이라는 생각이 들었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-4est-humanities-garden/haenam-4est-humanities-garden-20.webp" alt="포레스트수목원 포토존" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘김건영’ 정원주의 진심 어린 설명을 듣고 나니, 정원 곳곳에 담긴 소중한 의미와 이야기가 하나씩 보이기 시작했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">꽃을 심는다는 것은 단순히 예쁜 풍경을 만드는 일이 아니라, 미래에 누군가가 찾아와 그 아름다움을 함께 누릴 수 있는 시간을 심는 일이라는 생각이 들었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">100년 뒤에도 누군가가 찾아와 꽃을 감상하고, 정원에 담긴 이야기를 읽으며 새로운 영감을 얻을 수 있는 곳.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한 사람의 꿈에서 시작된 ‘해남 포레스트수목원’이 앞으로도 오랫동안 많은 사람에게 사랑받는 정원으로 남았으면 좋겠습니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행코스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남수목원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남포레스트수목원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#포레스트수목원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#포레스트정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#국내정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#힐링여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h39-haenam-ttangkkeut-hobakdang": {
+    "id": "h39-haenam-ttangkkeut-hobakdang",
+    "regionId": "haenam",
+    "title": "해남 여행 코스! 문가든 방문한 후 다녀온 땅끝호박당 카페",
+    "description": "오늘은 아름다운 정원에서 여유로운 산책을 즐긴 후, 독특한 디저트를 맛볼 수 있는 해남 여행 코스를 소개해 드리려고 합니다. 바로, 이름부터 호기심을 자극하는 ‘땅끝호박당’입니다. 이번 해남 여행의 첫 번째 목적지는 남도예술정원으로 알려진 ‘문가든’인데요.",
+    "keywords": "해남가볼만한곳, 해남맛집, 해남카페, 해남빵집, 땅끝호박당, 해남땅끝호박당, 해남디저트, 문가든, 해남여행, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold uppercase tracking-wider">
+            🎃 문가든 연계 해남 특산물 디저트 카페 | 전남 해남군
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            해남 여행 코스!<br/>
+            <span class="text-amber-700 font-sans block mt-1">문가든 방문한 후 다녀온 땅끝호박당 카페</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 아름다운 정원에서 여유로운 산책을 즐긴 후, 독특한 디저트를 맛볼 수 있는 해남 여행 코스를 소개해 드리려고 합니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-01.webp" alt="땅끝호박당 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 땅끝호박당 입구</figcaption>
+        </figure>
+        <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 아름다운 정원에서 여유로운 산책을 즐긴 후, 독특한 디저트를 맛볼 수 있는 해남 여행 코스를 소개해 드리려고 합니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">바로, 이름부터 호기심을 자극하는 ‘땅끝호박당’입니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-02.webp" alt="다양한 상품권 이용 가능한 땅끝호박당" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 상품권 이용 가능한 땅끝호박당</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-03.webp" alt="땅끝호박당 체험 프로그램" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 체험 프로그램</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 해남 여행의 첫 번째 목적지는 남도예술정원으로 알려진 ‘문가든’인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">단순히 나무와 꽃을 심어놓은 정원이 아니라 가족을 향한 따뜻한 마음과 오랜 시간의 노력이 곳곳에 담겨 있어 인상적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 곳곳에는 다양한 수목과 초화류가 어우러져 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 너머로 펼쳐지는 흑석산과 잔잔한 오류제 저수지의 풍경은 마치 한 폭의 그림을 보는 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-04.webp" alt="밤호박과 초콜릿 효능 안내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 밤호박과 초콜릿 효능 안내</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-05.webp" alt="땅끝호박당 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘문가든’에서 여유롭게 산책을 즐긴 후 다음으로 향한 곳은 바로 해남읍에 위치한 ‘땅끝호박당’인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘문가든’에서 자동차로 약 15분 정도면 도착할 수 있어 함께 여행 코스로 묶어 방문하기 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사실 해남하면 고구마를 가장 먼저 떠올리는 분들이 많으신데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남은 고구마뿐만 아니라 밤호박과 단호박도 유명합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-06.webp" alt="땅끝호박당에서 구입 가능한 다양한 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당에서 구입 가능한 다양한 디저트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-07.webp" alt="땅끝호박당에서 음료 주문 가능한 키오스크" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당에서 음료 주문 가능한 키오스크</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’은 이름 그대로 해남의 특산물인 호박을 활용한 다양한 음료와 디저트, 베이커리 그리고 초콜릿을 판매하는 이색적인 디저트 카페인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">일반 카페와는 달리 해남에서 생산되는 농산물을 활용해서 특별한 먹거리를 선보이는 특별한 곳입니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여행을 하다 보면 독특한 기념품이나 가족이나 친구에게 줄 선물을 구입하고 싶을 때가 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳에서는 해남에서만 만날 수 있는 특별한 먹거리를 구경하고 구입할 수 있어 여행 기념품을 찾는 분들에게 추천하고 싶은 장소였습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-08.webp" alt="땅끝호박당 구입 가능한 다양한 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 구입 가능한 다양한 디저트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-09.webp" alt="땅끝호박당 구입 가능한 다양한 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 구입 가능한 다양한 디저트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’에 도착해서 가장 먼저 눈에 들어온 것은 매장의 따뜻하고 아기자기한 분위기였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 특산물인 호박을 주제로 한 공간답게 전체적으로 호박을 연상시키는 따뜻한 노란색 계열의 인테리어가 돋보였습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">마치 잘 익은 호박의 속살을 그대로 옮겨놓은 것 같았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매장 안으로 들어서자 사장님께서는 친절하게 맞아주셨습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-10.webp" alt="시식 가능한 땅끝호박당" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 시식 가능한 땅끝호박당</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-11.webp" alt="땅끝호박당 테이블" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 테이블</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’ 매장 내부는 크게 베이커리 코너와 초콜릿 코너, 디저트 코너로 나누어져 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한쪽에는 다양한 종류의 빵과 베이커리가 진열되어 있었고, 다른 쪽에서는 예쁜 모양의 수제 초콜릿을 구경할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">음료는 키오스크를 이용해 주문하면 되는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매장 한쪽에는 원형 테이블 3개 정도가 마련되어 있는데, 마침 손님으로는 혼자 밖에 없어서 구입한 디저트들을 여유롭게 즐길 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-12.webp" alt="땅끝호박당 수제초콜릿" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 수제초콜릿</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-13.webp" alt="땅끝호박당 수제초콜릿" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 수제초콜릿</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’의 초콜릿 코너를 살펴볼까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">호박을 활용한 디저트라고 하면 보통, 단호박 빵이나 호박죽 정도를 떠올리기 쉬운데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳에서는 해남의 특산물인 밤호박을 활용해서 만든 다양한 종류의 초콜릿을 만날 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’의 초콜릿은 모양이 귀엽고 색감도 예뻐서 선물용으로 구입하기 참 좋겠다는 생각이 들었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-14.webp" alt="내가 주문한 땅끝호박당 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 내가 주문한 땅끝호박당 디저트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-15.webp" alt="땅끝호박당 아사이볼" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 아사이볼</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’에서 구입한 메뉴는 아사이볼과 밤호박 가나슈 타르트, 단호박 깜바뉴였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">건강한 식재료를 활용한 아사이볼은 보기에도 예쁘고 과일과 다양한 토핑을 함께 즐길 수 있어 인기가 많습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘땅끝호박당’의 아사이볼은 딸기와 바나나가 먹기 좋게 올라가 있었고, 고소한 시리얼까지 더해져서 굉장히 풍성했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아사이 특유의 상큼한 맛과 밤호박의 은은한 달콤함이 어우러져 다양한 맛을 경험할 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-16.webp" alt="땅끝호박당 밤호박 가나슈 타르트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 밤호박 가나슈 타르트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-17.webp" alt="땅끝호박당 밤호박 가나슈 타르트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 밤호박 가나슈 타르트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">’땅끝호박당‘의 밤호박 가나슈 타르트는 이번에 맛본 디저트 중 가장 인상 깊었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한입 먹어보니 호박 특유의 고소하면서도 달콤한 풍미가 먼저 느껴지고, 뒤이어 초콜릿 가나슈의 진한 맛이 입안에 퍼졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">초콜릿이 너무 강하게 느껴지기보다는 밤호박의 은은한 풍미가 함께 살아 있어 고급스러운 디저트를 먹는 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-18.webp" alt="땅끝호박당 단호박 깜바뉴" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 단호박 깜바뉴</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-19.webp" alt="땅끝호박당 단호박 깜바뉴" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 땅끝호박당 단호박 깜바뉴</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">다음은 사장님께 추천받아 구입한 단호박 깜바뉴인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">’땅끝호박당‘에는 단호박을 활용한 다양한 종류의 베이커리가 진열되어 있어서 결국 사장님의 추천을 받게 되었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">’땅끝호박당‘의 단호박 깜바뉴는 해남 단호박의 특별함을 잘 살린 빵이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">씹을수록 단호박 특유의 고소함이 올라왔고, 빵의 쫄깃한 식감까지 더해져 먹는 내내 만족스러웠습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-ttangkkeut-hobakdang/haenam-ttangkkeut-hobakdang-20.webp" alt="땅끝호박당 아사이볼와 밤호박 가나슈 타르트" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 땅끝호박당 아사이볼와 밤호박 가나슈 타르트</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 해남 여행은 남도예술정원 ’문가든‘에서 아름다운 자연을 감상하고, ’땅끝호박당‘에서 달콤하고 특별한 디저트까지 즐길 수 있어서 알찬 시간을 보낼 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">두 곳은 자동차로 약 15분 정도면 이동할 수 있어 하루 여행 코스로 함께 방문하기에도 부담없었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">평소 호박이나 초콜릿을 좋아하거나 해남에서 특별한 여행 기념품을 구입하고 싶은 분들이라면 ’땅끝호박당‘을 꼭 방문해 보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남빵집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#땅끝호박당</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남땅끝호박당</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남디저트</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#문가든</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h38-haenam-uldolsori-hotel": {
+    "id": "h38-haenam-uldolsori-hotel",
+    "regionId": "haenam",
+    "title": "해남 산이정원 근처 숙소, 호텔 울돌소리 프리미어 트윈 후기",
+    "description": "오늘은 해남 여행을 계획하면서 숙소를 고민하시는 분들에게 소개하고 싶은 곳이 있는데요. 해남 ‘산이정원’ 근처에 있는 ‘호텔 울돌소리’입니다. ‘해남 호텔 울돌소리’는 전라남도 해남군 문내면 우수영 관광단지 내에 자리하고 있는데요.",
+    "keywords": "해남가볼만한곳, 해남여행, 해남1박2일, 해남숙소, 해남호텔, 호텔울둘소리, 해남호텔울둘소리, 해남포레스트수목원숙소, 전남광주해남숙소, 해남가족숙소",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 text-sky-800 text-xs font-bold uppercase tracking-wider">
+            🏨 산이정원·우수영 근처 감성 숙소 후기 | 전남 해남군 문내면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            해남 산이정원 근처 숙소<br/>
+            <span class="text-sky-700 font-sans block mt-1">호텔 울돌소리 프리미어 트윈 후기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 해남 여행을 계획하면서 숙소를 고민하시는 분들에게 소개하고 싶은 곳이 있는데요.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-01.webp" alt="호텔 울돌소리 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 호텔 울돌소리 입구</figcaption>
+        </figure>
+        <div class="bg-[#f3f9fc] border-sky-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 해남 여행을 계획하면서 숙소를 고민하시는 분들에게 소개하고 싶은 곳이 있는데요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">해남 ‘산이정원’ 근처에 있는 ‘호텔 울돌소리’입니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-02.webp" alt="우수영 관광단지 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 우수영 관광단지 안내도</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-03.webp" alt="우수영 관광단지" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 우수영 관광단지</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 호텔 울돌소리’는 전라남도 해남군 문내면 우수영 관광단지 내에 자리하고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">근처에 명량대첩의 역사적인 현장인 울돌목과 우수영 관광지가 있어서 함께 둘러보기 좋습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 ‘산이정원’을 방문한 후, 이곳에서 편안하게 하룻밤을 보냈는데요</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’에서 차로 20분 밖에 걸리지 않아 가까웠고, 숙소 바로 앞에 주차장이 잘 마련되어 있어서 편하게 주차할 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-04.webp" alt="호텔 울돌소리 카운터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 카운터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-05.webp" alt="프리미어 트윈 실내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 실내</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘호텔 울돌소리’에서 제가 이용한 객실은 프리미어 트윈이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">일반적인 호텔 객실보다 훨씬 넓었고 다양한 공간을 이용할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">프리미어 트윈은 약 18평, 약 60.8㎡ 규모로 기준 인원 4명에 최대 5명까지 이용할 수 있는 투룸형 객실입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-06.webp" alt="프리미어 트윈 스톤스파 욕조" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 스톤스파 욕조</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-07.webp" alt="프리미어 트윈 스톤스파 욕조와 테이블" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 스톤스파 욕조와 테이블</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">객실 문을 열고 들어가자마자 바로 옆에 대형 스톤스파 욕조가 있어서 신기했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">고급스러운 대리석 느낌의 스톤 소재로 마감되어 있어서 객실 분위기와 잘 어울렸습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여행을 하다 보면 평소보다 많이 걷게 되고 장시간 운전으로 몸이 뻐근해지기도 하잖아요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그럴 때 욕조에 따뜻한 물을 가득 받아놓고 몸을 담그면, 하루 동안 쌓인 여행의 피로를 푸는데 정말 좋을 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-08.webp" alt="프리미어 트윈 거실 테이블" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 거실 테이블</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-09.webp" alt="프리미어 트윈 거실 마루" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 거실 마루</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">욕조 다음으로 눈에 들어왔던 곳은 거실 공간이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">거실 가운데에는 테이블이 놓여 있고, 한쪽에는 마루처럼 구성된 공간이 있어 색다른 분위기를 느낄 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">호텔 객실이라고 하면 보통 침대와 작은 테이블 정도만 생각하기 쉬운데, 이곳은 거실 자체가 하나의 독립된 휴식 공간처럼 구성되어 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-10.webp" alt="프리미어 트윈 퀸사이즈 침대" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 퀸사이즈 침대</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-11.webp" alt="프리미어 트윈 퀸사이즈 침대" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 퀸사이즈 침대</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이제 침실로 이동해볼까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">프리미어 트윈의 침실은 큼직한 퀸사이즈 침대 두 개가 마련되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">침대 크기가 넉넉해서 성인 두 명이 여유롭게 사용하거나 아이들과 함께하는 가족여행을 할 때 딱이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-12.webp" alt="프리미어 트윈 화장실 세면대" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 화장실 세면대</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-13.webp" alt="프리미어 트윈 욕실" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 프리미어 트윈 욕실</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘호텔 울돌소리’의 프리미어 트윈에는 TV와 시스템 에어컨, 냉장고, 소파, 헤어드라이어, 가운, 비데, 전화기 등 기본적인 편의시설도 잘 갖춰져 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">냉장고는 무소음 냉장고로 밤에 잠을 잘 때, 소음이 전혀 들리지 않았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그리고 욕실에는 비누와 샴푸, 컨디셔너, 바디워시가 넉넉하게 준비되어 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-14.webp" alt="호텔 울돌소리 카페-소리" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 카페-소리</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-15.webp" alt="호텔 울돌소리 카페-소리" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 카페-소리</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 호텔 울돌소리’에서 가장 먼저 방문한 시설은 1충에 있는 ‘카페-소리’였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">호텔 내부에 카페가 마련되어 있어서 멀리 나가지 않고도 여유롭게 차 한잔을 즐길 수 있어서 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 로비에 있는 직원분이 오셔서 음료를 만들어주는 방식으로 운영되고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">일정을 마치고 숙소로 돌아와 편안하게 쉬면서 커피를 마시거나, 다음 날 여행 일정을 이야기하기 괜찮은 공간이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-16.webp" alt="호텔 울돌소리 비즈니스센터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 비즈니스센터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-17.webp" alt="호텔 울돌소리 소호룸" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 소호룸</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘호텔 울돌소리’에서 인상 깊었던 시설로는 2층에 있는 ‘비즈니스센터’였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">책상마다 컴퓨터 작업을 편하게 할 수 있도록 모니터가 마련되어 있어, 여행 중 급하게 문서 작업을 하거나 노트북으로 일을 하는데 굉장히 유용했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">제가 방문했을 때는 ‘소호룸’에서는 세미나가 한창 진행되고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">알고 보니 ‘호텔 울돌소리’는 비즈니스센터와 소회의실, 행사 공간들을 골고루 갖추고 있어서 ‘전남 블루워케이션' 사업 대상지로 선정된 곳이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-18.webp" alt="호텔 울돌소리 식당" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 식당</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-19.webp" alt="호텔 울돌소리 조식" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 호텔 울돌소리 조식</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여행에서 빼놓을 수 없는 즐거움 중 하나가 바로 조식인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전체적으로 음식들이 깔끔하게 준비되어 있어서 든든하게 아침 식사를 해결할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">음식들은 전반적으로 자극적이지 않고 정갈해서 부담 없이 식사하기 좋았습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-uldolsori-hotel/haenam-uldolsori-hotel-20.webp" alt="호텔 울돌소리 축구장" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 호텔 울돌소리 축구장</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번에 이용한 ‘해남 호텔 울돌소리’의 프리미어 트윈은 넓은 객실과 편안한 침대, 객실 안에서 즐길 수 있는 스톤스파 욕조까지 갖추고 있어서 굉장히 만족스러웠는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여기에 감성 넘치는 카페와 비즈니스센터, 피트니스센터, 심지어 넓은 축구장까지 다양한 부대시설을 이용할 수 있어서 숙소 안에서 즐길 수 있는 것들이 생각보다 많았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에는 ‘산이정원’을 비롯해서 아름다운 정원과 자연경관을 감상할 수 있는 관광지가 많아 숙소가 굉장히 중요한데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에서 가족 또는 친구들과 함께 머물 수 있는 넉넉한 객실을 찾고 있다면, ‘호텔 울돌소리’를 꼭 방문해보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남1박2일</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남숙소</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남호텔</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#호텔울둘소리</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남호텔울둘소리</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남포레스트수목원숙소</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#전남광주해남숙소</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남가족숙소</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h37-haenam-yeondong-coffee": {
+    "id": "h37-haenam-yeondong-coffee",
+    "regionId": "haenam",
+    "title": "해남 가볼만한 카페, 남도여행주간에 다녀온 연동커피로스터스 후기",
+    "description": "오늘은 남도예술정원 여행주간에 다녀왔던 해남의 분위기 좋은 카페 한 곳을 소개해 드리려고 합니다. 바로 ‘고산 윤선도 유적지’ 인근에 자리 잡은 '연동커피로스터스'입니다. 남도예술정원은 개인이 오랜 시간 정성스럽게 가꿔온 민간정원부터 지역의 특색을 담은 문화공간까지 다양한 장소를...",
+    "keywords": "해남가볼만한곳, 해남카페, 연동커피로스터스, 해남연동커피로스터스, 해남여행, 해남로스터리카페, 해남디저트카페, 해남드라이브, 남도여행주간, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-yeondong-coffee/haenam-yeondong-coffee-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold uppercase tracking-wider">
+            ☕ 남도여행주간 해남 감성 로스터리 카페 | 전남 해남군
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            해남 가볼만한 카페<br/>
+            <span class="text-amber-700 font-sans block mt-1">남도여행주간에 다녀온 연동커피로스터스 후기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 남도예술정원 여행주간에 다녀왔던 해남의 분위기 좋은 카페 한 곳을 소개해 드리려고 합니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-01.webp" alt="연동커피로스터스 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 연동커피로스터스 입구</figcaption>
+        </figure>
+        <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 남도예술정원 여행주간에 다녀왔던 해남의 분위기 좋은 카페 한 곳을 소개해 드리려고 합니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">바로 ‘고산 윤선도 유적지’ 인근에 자리 잡은 '연동커피로스터스'입니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-02.webp" alt="연동커피로스터스 실내 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 실내 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-03.webp" alt="남도예술정원 여행주간" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도예술정원 여행주간</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원은 개인이 오랜 시간 정성스럽게 가꿔온 민간정원부터 지역의 특색을 담은 문화공간까지 다양한 장소를 소개하고, 정원을 중심으로 남도의 매력을 경험할 수 있도록 기획된 사업인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">개인적으로 평소 정원 여행을 좋아하는 편이라 이번 남도여행주간이 반가웠습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번에 다녀온 ‘연동커피로스터스’는 남도예술정원 공식 지역파트너 매장으로 지정된 곳인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지역파트너 혜택으로 지정 메뉴 또는 입장료 10% 할인 받을 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-04.webp" alt="고산 윤선도 유적지" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 고산 윤선도 유적지</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-05.webp" alt="고산 윤선도 박물관" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 고산 윤선도 박물관</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 카페 ‘연동커피로스터스’는 해남군 해남읍 녹우당길에 위치해 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남의 대표적인 역사 문화 관광지인 고산 윤선도 유적지와 가까워서 여행 코스로 함께 방문하기 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 자동차를 타고 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">나중에 알고 보니 ‘고산 윤선도 박물관’에서 걸어서 이동할 수 있는 길이 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-06.webp" alt="연동커피로스터스 주차장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 주차장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-07.webp" alt="연동커피로스터스 야외 테이블" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 야외 테이블</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">제가 ‘연동커피로스터스’를 방문했던 날은 아쉽게도 비가 내렸는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">주말 점심시간이 조금 지난 오후였는데, 날씨가 좋지 않은데도 카페를 찾는 사람들이 상당했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">건물 앞쪽에는 자동차를 주차할 수 있는 공간이 마련되어 있어 편하게 주차할 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">차에서 내려 카페 입구로 이동하는 길 옆에는 작은 정원과 야외 테이블이 마련되어 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-08.webp" alt="연동커피로스터스 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-09.webp" alt="연동커피로스터스 외관" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 외관</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘연동커피로스터스’는 바깥에서 카페 내부가 훤히 보일 정도로 통유리창이 설치되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">문을 열고 들어가니 생각했던 것보다 내부 공간이 넓었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 천장이 높아 답답한 느낌이 전혀 들지 않았고, 전체적으로 개방감이 뛰어났습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-10.webp" alt="연동커피로스터스 카운터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 카운터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-11.webp" alt="연동커피로스터스 실내 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 실내 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 카페 ‘연동커피로스터스’는 테이블이 여러 곳에 배치되어 있어 가족이나 친구들과 함께 방문하기 괜찮아 보였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">단체 손님을 위한 별도의 룸을 갖추고 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">제가 방문했을 때는 단체 룸에도 손님들이 가득 차 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에서 꽤 많은 사람들이 찾는 인기 카페라는 생각이 들었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-12.webp" alt="연동커피로스터스 단체석" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 단체석</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-13.webp" alt="연동커피로스터스 창가 옆 좌석" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 창가 옆 좌석</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘연동커피로스터스’에서 자리를 잡기 위해 매장 안을 둘러봤는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">거의 만석이라 빈자리가 보이자마자 일단 앉았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">다행히 음료와 디저트가 나올 때쯤 창가 옆자리가 생겨서 자리를 옮길 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">역시 카페는 창밖 풍경을 바라볼 수 있는 자리가 가장 좋은 것 같습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-14.webp" alt="다양한 결제가 가능한 연동커피로스터스" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다양한 결제가 가능한 연동커피로스터스</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-15.webp" alt="다채로운 연동커피로스터스 디저트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 다채로운 연동커피로스터스 디저트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘연동커피로스터스’는 이름에서도 알 수 있듯 커피를 전문적으로 다루는 로스터리 카페인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">커피뿐만 아니라 다양한 라떼와 에이드, 차 종류가 준비되어 있어 커피를 좋아하지 않는 사람들과 함께 방문해도 음료를 선택할 수 있는 폭이 넓었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 아메리카노와 연동크림라떼, 디저트로 말렌카 허니 케이크 위드 시나몬과 우유 생크림 케이크를 주문했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-16.webp" alt="연동커피로스터스 아메리카노" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 아메리카노</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-17.webp" alt="연동커피로스터스 연동크림라떼" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 연동크림라떼</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘연동커피로스터스’의 아메리카노는 커피 향이 꽤 진했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">개인적으로 카페인이 필요했는데, 커피 본연의 맛을 제대로 느낄 수 있어서 굉장히 만족스러웠습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">카페 이름이 들어간 연동크림라떼는 커피 위에 독특한 가루가 뿌려져 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">커피 위에 올라간 크림과 가루가 어우러지면서 고소한 풍미가 일품이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-18.webp" alt="연동커피로스터스 말렌카 허니 케이크 위드 시나몬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 말렌카 허니 케이크 위드 시나몬</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-19.webp" alt="연동커피로스터스 우유 생크림 케이크" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 연동커피로스터스 우유 생크림 케이크</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 카페 ‘연동커피로스터스’의 말렌카 허니 케이크 위드 시나몬은 여러 겹의 케이크 시트 사이에 달콤한 크림이 어우러져 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한입 먹어보니 꿀 특유의 진한 단맛이 느껴졌고, 뒤이어 시나몬의 은은한 향이 입안에 남았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">우유 생크림 케이크는 어렸을 때 동네 제과점에서 생크림 케이크를 사 먹었던 기억이 떠올라 주문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">우유가 들어가서 생크림이 고소하게 느껴졌고 뒷맛은 깔끔해서 좋았습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-yeondong-coffee/haenam-yeondong-coffee-20.webp" alt="내가 주문한 연동커피로스터스 메뉴들" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 내가 주문한 연동커피로스터스 메뉴들</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지금까지 남도예술정원 여행주간에 방문했던 해남 카페 ‘연동커피로스터스’ 후기를 소개해보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘고산 윤선도 유적지’ 근처에 위치해 있어 역사문화 여행과 함께 즐기기 좋았고, 맛있는 음료와 디저트를 할인받아 이용할 수 있어서 매력적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에는 ‘산이정원’과 ‘포레스트수목원’, ‘문가든’ 등 가볼만한 곳들이 정말 많은데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘고산 윤선도 유적지’ 근처에서 분위기 좋은 카페를 찾고 있다면 ‘연동커피로스터스’를 꼭 방문해보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#연동커피로스터스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남연동커피로스터스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남로스터리카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남디저트카페</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남드라이브</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#남도여행주간</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h36-haenam-duryun-maze-park": {
+    "id": "h36-haenam-duryun-maze-park",
+    "regionId": "haenam",
+    "title": "해남 4est수목원 근처 가볼만한 곳 두륜미로파크에서 이색 데이트",
+    "description": "오늘은 해남 포레스트수목원 근처 가볼만한 곳으로 ‘두륜미로파크’를 소개해보겠습니다. ‘두륜미로파크’는 이름 그대로 <미로>를 테마로 조성된 체험형 관광지인데요. 미로에 대한 흥미로운 정보들을 배울 수 있는 콘텐츠와 예쁜 포토존이 가득한 전시관과 야외에서 출구를 찾아 직접 미로를 통...",
+    "keywords": "해남가볼만한곳, 해남여행, 해남여행코스, 두륜미로파크, 해남두륜미로파크, 해남당일치기, 해남포레스트수목원, 해남아이와가볼만한곳, 해남실내가볼만한곳, 전남해남가볼만한곳",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-duryun-maze-park/haenam-duryun-maze-park-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 text-teal-800 text-xs font-bold uppercase tracking-wider">
+            🧭 4est수목원 근처 이색 데이트 &amp; 체험 명소 | 전남 해남군 삼산면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            전남 해남 서포터즈 생생 탐방기<br/>
+            <span class="text-teal-700 font-sans block mt-1">해남 4est수목원 근처 가볼만한 곳 두륜미로파크에서 이색 데이트</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 해남 포레스트수목원 근처 가볼만한 곳으로 ‘두륜미로파크’를 소개해보겠습니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-01.webp" alt="두륜미로파크 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 두륜미로파크 입구</figcaption>
+        </figure>
+        <div class="bg-[#f3faf9] border-teal-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 해남 포레스트수목원 근처 가볼만한 곳으로 ‘두륜미로파크’를 소개해보겠습니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-02.webp" alt="두륜미로파크 야외 쉼터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 야외 쉼터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-03.webp" alt="두륜미로파크 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 안내도</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘두륜미로파크’는 이름 그대로 &lt;미로&gt;를 테마로 조성된 체험형 관광지인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미로에 대한 흥미로운 정보들을 배울 수 있는 콘텐츠와 예쁜 포토존이 가득한 전시관과 야외에서 출구를 찾아 직접 미로를 통과해 보는 미로파크로 조성되어 있습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 방문객이 직접 몸으로 참여하고 즐길 수 있어서 더욱 특별하게 느껴졌는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아이들과 함께하는 가족 여행은 물론 색다른 데이트 코스를 찾는 분들에게 딱이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-04.webp" alt="두륜미로파크 실내 카페" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 실내 카페</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-05.webp" alt="두륜미로파크 전시관 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가장 먼저 ‘두륜미로파크 전시관’을 둘러보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">층은 미로의 흥미로운 역사를 한눈에 알아볼 수 있는 역사관과 잠시 쉬어가기 좋은 아늑한 카페로 꾸며져 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">평소 미로라고 하면 그저 복잡하게 얽힌 길을 떠올리곤 했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 방문을 통해 세계 곳곳에 정말 다양하고 신기한 형태의 미로가 존재한다는 사실을 새롭게 알게 되어 흥미로웠습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-06.webp" alt="두륜미로파크 전시관 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-07.webp" alt="두륜미로파크 전시관 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 세계의 미로를 소개하는 코너가 인상적이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">&lt;프랑스 베르사유 궁전&gt;과 &lt;페루의 나스카 라인&gt; 등 미로와 관련된 역사와 흥미로운 이야기를 살펴볼 수 있었고, 평소에는 접하기 어려웠던 내용이라 그런지 더욱 재밌었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-08.webp" alt="두륜미로파크 전시관 2층" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 2층</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-09.webp" alt="두륜미로파크 전시관 거울 미로숲트릭아트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 거울 미로숲트릭아트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘두륜미로파크 전시관’ 2층은 1층과는 또 다른 분위기의 공간이 펼쳐졌는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">거울로 만든 미로숲과 트릭아트 존으로 꾸며져 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">거울을 활용한 공간은 사방으로 확장되는 듯한 느낌을 주어 색다른 재미가 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">거울에 비친 모습이 여러 방향으로 반복되다 보니, 신비로운 숲속에 들어온 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-10.webp" alt="두륜미로파크 전시관 트릭아트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 트릭아트</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-11.webp" alt="두륜미로파크 전시관 트릭아트" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 전시관 트릭아트</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">트릭아트 존 역시 그냥 지나치기 아쉬웠는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">착시를 활용한 재미있는 사진을 남길 수 있어 소중한 추억을 남기기 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">개인적으로는 ‘두륜미로파크 전시관’ 2층은 사진 찍기에 좋은 공간이라는 생각이 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">실내 전시관만 둘러봐도 꽤 알차게 시간을 보낼 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-12.webp" alt="두륜미로파크 외부 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 외부 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-13.webp" alt="두륜미로파크 외부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 외부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이제 ‘두륜미로파크’의 하이라이트인 야외 미로를 체험하러 이동해 볼까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 정교하고 복잡하게 얽힌 대형 미로 코스가 펼쳐져 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">들어가기 전, 입구에는 전체 구조를 미리 살펴볼 수 있는 미로 안내 지도가 친절하게 마련되어 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-14.webp" alt="두륜미로파크 외부 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 외부 시설물</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-15.webp" alt="두륜미로파크 외부 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 외부 시설물</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미로 체험의 목표는 가운데에 있는 &lt;신비의 집&gt;을 방문한 다음 출구로 빠져나오는 것이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미로 곳곳에는 또롱이, 다롱이, 영롱이, 나롱이, 오롱이까지 다섯 명의 친구들을 만날 수 있었고 중간중간 쉬어갈 수 있는 쉼터도 마련되어 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그런데 막상 미로 안으로 들어가 보니 생각했던 것과는 분위기가 완전히 달랐습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-16.webp" alt="두륜미로파크 미로" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 미로</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-17.webp" alt="두륜미로파크 미로" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 미로</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">미로 안쪽으로 들어갈수록 바깥 풍경이 차단되어 주변이 전혀 보이지 않았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사방이 미로 벽으로 둘러싸여 있으니, 영화나 책에서 보던 미로에 갇힌 것 같았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">마침 제가 방문한 날에는 아이들이 단체로 놀러와 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아이들 모두 출구를 찾느라 정신이 없었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-18.webp" alt="두륜미로파크 신비의 집" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 신비의 집</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-19.webp" alt="두륜미로파크 신비의 집" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 두륜미로파크 신비의 집</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">어떤 아이는 다른 친구들보다 먼저 목적지에 도착해서 종을 치고 있었고, 또 다른 아이는 뒤따라오는 친구들에게 이쪽이라며 길을 알려주기도 했는데요</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그 모습을 보니 자연스럽게 승부욕이 생겼습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사실 저는 미로에 들어가기 전까지만 해도 길 찾는 일이 그리 어렵지 않을 것이라고 자신만만했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">결국 목적지 주변을 빙빙 돌다가 개구멍처럼 보이는 좁은 길을 찾아 겨우 목적지에 도착할 수 있었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-duryun-maze-park/haenam-duryun-maze-park-20.webp" alt="두륜미로파크 신비의 집 종" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 두륜미로파크 신비의 집 종</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음에는 금방 끝날 줄 알았던 미로 체험은, 직접 도전해보니 생각보다 많은 시간과 집중력을 필요했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">주변을 살피고 잘못된 길을 선택하면 다시 돌아가면서 목적지를 찾아가는 과정이 무척 재미있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘두륜미로파크’은 해남 민간정원으로 유명한 포레스트수목원 근처에 위치해 있어서 함께 방문하기 좋은데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 정원과 미로의 매력을 동시에 느낄 수 있기 때문에 해남 여행을 계획하고 있다면 포레스트수목원과 두륜미로파크를 꼭 함께 다녀오시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남여행코스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#두륜미로파크</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남두륜미로파크</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남당일치기</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남포레스트수목원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남아이와가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#해남실내가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#전남해남가볼만한곳</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h35-haenam-cheongboribat-boribap": {
+    "id": "h35-haenam-cheongboribat-boribap",
+    "regionId": "haenam",
+    "title": "포레스트수목원 다녀온 후 방문한 해남 맛집 청보리밭 보리밥정식",
+    "description": "오늘은 ‘포레스트수목원’ 다녀온 후 방문한 해남 맛집 ‘청보리밭’에 다녀온 후기를 소개해보겠습니다. 지금부터 저와 함께 떠나 보실까요? 이번 해남 여행은 남도예술정원 여행주간을 맞아 해남의 대표적인 정원 관광지인 ‘포레스트수목원’을 먼저 방문했는데요.",
+    "keywords": "해남가볼만한곳, 해남맛집, 포레스트수목원맛집, 해남청보리밭, 청보리밭, 해남보리밥, 해남보리밥정식, 해남현지인맛집, 해남여행, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+            🍚 포레스트수목원 근처 건강 한 상 맛집 | 전남 해남군 현산면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            전남 해남 서포터즈 생생 탐방기<br/>
+            <span class="text-emerald-700 font-sans block mt-1">포레스트수목원 다녀온 후 방문한 해남 맛집 청보리밭 보리밥정식</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 ‘포레스트수목원’ 다녀온 후 방문한 해남 맛집 ‘청보리밭’에 다녀온 후기를 소개해보겠습니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-01.webp" alt="청보리밭에서 먹은 돼지불고기 쌈" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 청보리밭에서 먹은 돼지불고기 쌈</figcaption>
+        </figure>
+        <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 ‘포레스트수목원’ 다녀온 후 방문한 해남 맛집 ‘청보리밭’에 다녀온 후기를 소개해보겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">지금부터 저와 함께 떠나 보실까요?</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-02.webp" alt="포레스트수목원 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-03.webp" alt="포레스트수목원 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 해남 여행은 남도예술정원 여행주간을 맞아 해남의 대표적인 정원 관광지인 ‘포레스트수목원’을 먼저 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳은 두륜산 아래 자리 잡은 아름다운 사립수목원으로, 약 6만 평 규모의 숲에 1,700여 종의 다양한 식물이 식재되어 있습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’은 &lt;박하경 여행기&gt; 촬영지로도 유명한데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">봄에는 목향장미, 여름에는 수국, 가을에는 핑크뮬리와 단풍이 어우러지는 모습 등 계절마다 다채로운 매력을 느낄 수 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-04.webp" alt="포레스트수목원 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-05.webp" alt="청보리밭 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 입구</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번에는 해남 맛집으로 유명한 ‘청보리밭’으로 이동해볼까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘청보리밭’은 해남 삼산면에 위치해 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사실 처음에는 해남에서 흔히 볼 수 있는 평범한 보리밥집이라고 생각했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그런데 막상 도착해서 건물을 보니 생각했던 것과는 전혀 달랐는데요.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-06.webp" alt="청보리밭 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 내부 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-07.webp" alt="남도예술정원 여행주간 안내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도예술정원 여행주간 안내</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">통유리로 꾸며진 깔끔한 건물 외관이 눈길을 끌었고, 식당 건물 앞쪽과 옆쪽으로 주차 공간이 마련되어 있어 편하게 주차할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘청보리밭’은 남도예술정원 공식 지역파트너 매장으로 지정된 곳인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원은 해남을 비롯해 완도, 진도, 신안 등 남도의 아름다운 정원과 지역의 문화, 음식, 체험을 연결하는 관광 브랜드입니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘청보리밭’에서는 지정 메뉴 또는 입장료 10% 할인 혜택을 받을 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-08.webp" alt="청보리밭 카운터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 카운터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-09.webp" alt="청보리밭 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 내부 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 맛집 ‘청보리밭’은 수요일부터 월요일까지 운영하며 매주 화요일은 정기휴무인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">영업시간은 오전 11시부터 오후 8시까지이고, 오후 3시부터 5시까지는 브레이크타임이 있으니 방문할 때 참고하시길 바랍니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 점심시간에 사람들이 몰리는 것을 피하고 여유롭게 식사하고 싶어서 오전 11시 오픈 시간에 맞춰 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아직 점심시간이 되지 않았는데 벌써 도착해서 기다리는 사람들이 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-10.webp" alt="청보리밭 보리밥정식 한상 차림" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 보리밥정식 한상 차림</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-11.webp" alt="인기 많았던 청보리밭 조밥" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 인기 많았던 청보리밭 조밥</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매장 안은 외관 만큼 깔끔하게 정돈되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전체적으로 편안하게 식사할 수 있는 분위기였고, 가족끼리 방문하거나 부모님을 모시고 식사하기에도 괜찮아 보였습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘청보리밭’에 가면 꼭 먹어봐야하는 대표 메뉴는 보리밥정식이 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 배가 고파서 추가로 반반만두를 주문했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-12.webp" alt="청보리밭 나물 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 나물 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-13.webp" alt="청보리밭의 속편했던 된장국" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭의 속편했던 된장국</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">자리에 앉아 잠시 기다리니 생각보다 빠르게 음식이 차려지기 시작했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한 상 가득 차려진 음식을 보자마자 입가에 미소가 자연스럽게 지어졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가장 먼저 눈에 들어온 것은 가운데 놓인 빨간 무채와 주변을 둘러싼 형형색색의 나물들이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">비빔밥을 만들어 먹기 좋도록 여러 가지 나물이 정갈하게 담겨 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-14.webp" alt="청보리밭 돼지불고기" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 돼지불고기</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-15.webp" alt="청보리밭 돼지불고기 쌈" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 돼지불고기 쌈</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">평소 보리밥을 먹으러 가면 밥과 나물 위주로 식사하는 경우가 많은데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘청보리밭’은 해남 맛집답게 불고기와 여러 가지 반찬까지 함께 나와 풍성했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">무엇을 먼저 먹어야 할지 고민하다가 가장 먼저 손이 간 음식은 바로 돼지불고기였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">불맛이 제대로였습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-16.webp" alt="청보리밭에서 만들어 먹은 보리밥 비빔밥" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭에서 만들어 먹은 보리밥 비빔밥</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-17.webp" alt="청보리밭에서 만들어 먹은 보리밥 비빔밥" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭에서 만들어 먹은 보리밥 비빔밥</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">상추를 한 장 펼쳐 놓고 돼지불고기를 넉넉하게 올린 다음 쌈을 싸서 먹어봤는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아삭한 채소의 신선함과 고소한 고기, 불향이 어우러져서 정말 맛있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남은 보리밥은 빨간 무채와 여러 가지 나물을 골고루 섞어 비빔밥을 만들어 먹었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">보리밥 특유의 구수한 맛과 여러 나물의 향긋함이 잘 어울렸습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-18.webp" alt="청보리밭 반반만두" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 반반만두</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-19.webp" alt="청보리밭 반반만두 김치만두" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 청보리밭 반반만두 김치만두</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">제가 이날 ‘청보리밭’에서 가장 인상 깊었던 메뉴를 하나 꼽으라면, 보리밥정식이 아닌 반반만두였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음 만두가 나왔을 때부터 치 직접 손으로 하나하나 빚은 듯한 투박하면서도 개성 있는 모습이 매력적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">개인적으로 김치만두도 맛있었지만 고기만두가 마음을 사로잡았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">속이 꽉 차 있어서 입 안에서 느껴지는 풍미가 일품이었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-cheongboribat-boribap/haenam-cheongboribat-boribap-20.webp" alt="청보리밭 반반만두 고기만두" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 청보리밭 반반만두 고기만두</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 해남 여행 중에 방문한 ‘청보리밭’은 남도예술정원 여행주간에 정원주들이 추천하는 지역 맛집으로 알게 된 곳인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">직접 방문해 식사해 보니, 왜 추천하는 맛집이 되었는지 충분히 이유를 알 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 ‘포레스트수목원’에서 자동차로 약 25분이면 이동할 수 있어 정원 관람 전후로 식사하기 좋았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 여행을 계획하고 계신다면 ‘포레스트수목원’에서 아름다운 가을 풍경을 감상하고, ‘청보리밭’에서 맛있는 보리밥정식으로 든든하게 배를 채워보시는 건 어떨까요?</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#포레스트수목원맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남청보리밭</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#청보리밭</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남보리밥</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남보리밥정식</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남현지인맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h34-haenam-wolsong-hanwoochon": {
+    "id": "h34-haenam-wolsong-hanwoochon",
+    "regionId": "haenam",
+    "title": "포레스트수목원 근처 맛집 추천! 해남 월송한우촌 불백 후기",
+    "description": "해남이 한우로 정말 유명하다는 사실, 알고 계셨나요? 오늘은 ‘포레스트수목원’ 근처 맛집으로 맛있는 한우를 먹을 수 있는 ‘월송한우촌’을 소개해보겠습니다. 해남에는 계절마다 색다른 매력을 보여주는 여행지가 많은데요.",
+    "keywords": "해남가볼만한곳, 해남맛집, 포레스트수목원맛집, 월송한우촌, 해남월송한우촌, 월송한우촌불백, 해남한우맛집, 해남소고기, 해남현지인맛집, 해남여행, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold uppercase tracking-wider">
+            🥩 포레스트수목원 근처 해남 한우 불백 맛집 | 전남 해남군 현산면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            포레스트수목원 근처 맛집 추천!<br/>
+            <span class="text-amber-700 font-sans block mt-1">해남 월송한우촌 불백 후기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            해남이 한우로 정말 유명하다는 사실, 알고 계셨나요?
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-01.webp" alt="해남 월송한우촌 생고기" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 해남 월송한우촌 생고기</figcaption>
+        </figure>
+        <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">해남이 한우로 정말 유명하다는 사실, 알고 계셨나요?</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 ‘포레스트수목원’ 근처 맛집으로 맛있는 한우를 먹을 수 있는 ‘월송한우촌’을 소개해보겠습니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-02.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-03.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에는 계절마다 색다른 매력을 보여주는 여행지가 많은데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">얼마 전에는 가을꽃이 아름답게 피어난 남도예술정원 중 한 곳인 ‘포레스트수목원’에 다녀왔습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’은 여름에 크고 다양한 수국을 볼 수 있어 굉장히 유명한데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가을에는 이번에 처음 방문했는데, 핑크뮬리와 다채로운 가을꽃이 어우러져 여름과는 또 다른 매력이 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-04.webp" alt="포레스트수목원 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-05.webp" alt="월송한우촌 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 입구</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’에서 멋진 가을 풍경을 감상한 뒤 찾아간 곳은 오늘 소개해 드릴 ‘해남 월송한우촌’인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 한우를 가성비 좋게 맛볼 수 있어서 여행객들은 물론이고 현지인분들에게도 인기가 많습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저도 예전에 방문했을 때, 음식 맛과 푸짐한 상차림이 마음에 들어 기억하고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번에 남도예술정원 지역 파트너로 참여하게 되어 여행객들에게 더욱 추천하고 싶은 곳이 되었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-06.webp" alt="월송한우촌 기본 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 기본 반찬</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-07.webp" alt="월송한우촌 기본 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 기본 반찬</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원은 남도의 아름다운 정원과 주변의 맛집과 카페, 체험 공간 등 지역의 다양한 관광 콘텐츠를 하나로 연결하는 관광사업인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지역 파트너인 ‘월송한우촌’에서는 불백 또는 입장료 10% 할인 혜택을 받을 수 있습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">예쁜 정원도 구경하고 맛있는 한우 불백 식사까지 알뜰하게 즐길 수 있어서, 여행객 입장에서는 놓치기 아까운 선물입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-08.webp" alt="월송한우촌 기본 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 기본 반찬</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-09.webp" alt="월송한우촌 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’은 ‘포레스트수목원’과 같은 전남 해남군 현산면에 자리하고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">차로 10분 밖에 안 걸리기 때문에 수목원 관람 전·후 식사 장소로 방문하기 좋습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 자동차를 타고 식당을 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">주차는 건물 바로 앞이나 근처 골목을 이용하면 됩니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-10.webp" alt="월송한우촌 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-11.webp" alt="월송한우촌 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">안으로 들어가 보니 ‘해남 월송한우촌’ 내부는 생각보다 넓었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">단체 모임 및 회식을 할 수 있는 별도 룸 같은 공간들이 잘 마련되어 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 평일 점심시간이 조금 지난 시간에 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">계속해서 식사하러 오는 손님들이 꾸준히 있었고 주변에서는 한우를 구워 먹는 분들을 많이 볼 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-12.webp" alt="월송한우촌 정육 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 정육 코너</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-13.webp" alt="월송한우촌 정육 코너" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 정육 코너</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’이라는 이름에서 알 수 있듯이 이곳에 가면 꼭 먹어봐야하는 대표 메뉴로는 한우가 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">한우 구워 먹으실 분들은 입구에 있는 정육 코너에서 내가 원하는 부위를 말하거나 포장된 고기를 가져오면 됩니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그리고 불백과 생고기비빔밥, 애호백찌게 등 점심시간에 부담 없이 식사할 수 있는 메뉴도 다양하게 준비되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 무엇을 먹을까 고민하다가 불백을 주문했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-14.webp" alt="월송한우촌 생고기" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 생고기</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-15.webp" alt="월송한우촌 생고기비빔밥" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 생고기비빔밥</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">예전에 이곳을 방문했을 때는 생고기와 생고기비빔밥을 주문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">생고기는 신선도가 중요한데, ‘월송한우촌’의 생고기는 입안에서 느껴지는 쫀득한 식감이 상당히 매력적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">게다가 생고기비빔밥은 신선한 생고기에 풍성한 채소가 함께 들어가 있어 한 끼 식사로 딱이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">취향에 맞게 양념장을 넣고 비벼 먹으니, 아삭한 채소와 쫀득한 생고기가 어우러져 색다른 맛을 느낄 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-16.webp" alt="월송한우촌 불백 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백 반찬</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-17.webp" alt="월송한우촌 불백 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백 반찬</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">식당에 앉아 주문을 마치고 잠시 기다리니 테이블 위로 하나둘씩 기본 반찬이 차려지기 시작했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전라도 하면 푸짐하고 맛깔스러운 반찬을 빼놓을 수 없잖아요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’ 역시 남도 맛집답게 반찬들을 보니, 집에서 정성스럽게 차려준 밥상처럼 친근하고 편안한 느낌이 들었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-18.webp" alt="월송한우촌 불백" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-19.webp" alt="월송한우촌 불백" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’의 불백은 해남 한우 맛집답게 고기가 상당히 부드러웠는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">씹을수록 고기 특유의 고소한 맛이 은은하게 퍼졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 불백을 더욱 맛있게 먹고 싶어서 양념에 밥을 말아서 먹었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여기에 반찬을 곁들이니 고기의 풍미가 한층 더 살아나는 것 같았습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-wolsong-hanwoochon/haenam-wolsong-hanwoochon-20.webp" alt="월송한우촌 불백" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 월송한우촌 불백</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’은 예전에 방문했을 때도 만족스러웠지만 이번에는 남도예술정원 지역 파트너라는 특별한 의미까지 더해져서 더욱 반가웠는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번에는 불백을 주문해서 먹어보았는데, 한우 전문점답게 고기가 입안에서 살살 녹았고 정갈한 남도식 반찬이 일품이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 ‘포레스트수목원’에 방문할 계획이 있으시거나 현지인들이 찾는 해남 한우 맛집을 찾으신다면, 가성비 좋은 ‘월송한우촌’을 꼭 방문해보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#포레스트수목원맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#월송한우촌</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남월송한우촌</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#월송한우촌불백</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남한우맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남소고기</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남현지인맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h33-haenam-heukseoksan-myeongga": {
+    "id": "h33-haenam-heukseoksan-myeongga",
+    "regionId": "haenam",
+    "title": "카페 문가든 방문한 후 다녀온 해남 맛집 흑석산명가 흑염소 연불고기",
+    "description": "오늘은 남도예술정원 여행주간에 해남의 아름다운 정원 카페 문가든을 방문한 뒤, 저녁 식사를 하기 위해 찾아간 해남 흑염소 맛집 ‘흑석산명가’를 소개해보겠습니다. 지금부터 저와 함께 떠나볼까요? 남도예술정원은 해남, 완도, 진도, 신안 등 남도 지역의 아름다운 정원과 예술, 문화,...",
+    "keywords": "해남가볼만한곳, 해남맛집, 흑석산명가, 해남흑석산명가, 해남흑염소맛집, 흑염소연불고기, 카페문가든, 해남현지인맛집, 해남여행, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold uppercase tracking-wider">
+            🍖 문가든 연계 해남 보양식 맛집 | 전남 해남군 계곡면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            전남 해남 서포터즈 생생 탐방기<br/>
+            <span class="text-amber-700 font-sans block mt-1">카페 문가든 방문한 후 다녀온 해남 맛집 흑석산명가 흑염소 연불고기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 남도예술정원 여행주간에 해남의 아름다운 정원 카페 문가든을 방문한 뒤, 저녁 식사를 하기 위해 찾아간 해남 흑염소 맛집 ‘흑석산명가’를 소개해보겠습니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-01.webp" alt="흑석산명가 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 흑석산명가 입구</figcaption>
+        </figure>
+        <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 남도예술정원 여행주간에 해남의 아름다운 정원 카페 문가든을 방문한 뒤, 저녁 식사를 하기 위해 찾아간 해남 흑염소 맛집 ‘흑석산명가’를 소개해보겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">지금부터 저와 함께 떠나볼까요?</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-02.webp" alt="해남 문가든 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 문가든 정원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-03.webp" alt="해남 문가든 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 문가든 정원</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원은 해남, 완도, 진도, 신안 등 남도 지역의 아름다운 정원과 예술, 문화, 미식 등을 하나로 연결해 여행의 즐거움을 선사하는 프로젝트인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지역의 아름다운 정원을 감상하고, 정원 주변의 맛집과 카페, 체험 공간까지 함께 경험할 수 있습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘문가든’은 해남군 계곡면에 자리한 정원 카페로, 전남 민간정원 제18호이자 해남 제1호 민간정원으로 등록되었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음에는 평범한 밭과 과수원으로 사용되던 공간이었는데, 정원주의 오랜 시간과 정성이 더해지면서 지금은 해남에 가면 꼭 가봐야하는 정원 카페가 되었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-04.webp" alt="해남 문가든 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 문가든 정원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-05.webp" alt="남도예술정원 여행주간 안내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 남도예술정원 여행주간 안내</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘문가든’에서 ‘흑석산명가’까지는 자동차로 약 10분 정도 이동하면 도착할 수 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원 공식 지역파트너 매장으로 선정되어 지정 메뉴 또는 입장료 10% 할인 혜택을 받을 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">자동차 주차는 맞은편에는 별도의 주차 공간이 마련되어 있어서 편하게 주차할 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-06.webp" alt="흑석산명가에서 판매하는 다양한 흑염소 관련 제품" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가에서 판매하는 다양한 흑염소 관련 제품</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-07.webp" alt="흑염소의 효능" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑염소의 효능</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘흑석산명가’는 해남에서 흑염소를 직접 키우는 농장을 운영하는 흑염소 맛집인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">직접 농장에서 자연 방목으로 키운 염소 가운데에서도 우량 흑염소를 선별 사용해서 신선도와 품질이 뛰어난 곳입니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">흑염소 요리는 고기의 품질과 손질, 조리 과정에 따라 맛과 향이 달라질 수 있는 음식입니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-08.webp" alt="흑석산명가 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 내부 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-09.webp" alt="흑석산명가 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 내부 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 흑염소 맛집 ‘흑석산명가’ 내부는 밖에서 봤었던 것보다 상당히 넓었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여러 명이 함께 식사할 수 있는 공간부터 별도의 룸까지 다양하게 구성되어 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가족 외식은 물론이고 직장 회식이나 각종 모임 장소로 이용하기 괜찮아 보였습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-10.webp" alt="흑석산명가 룸 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 룸 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-11.webp" alt="센스 있게 준비되어 있는 앞치마" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 센스 있게 준비되어 있는 앞치마</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘흑석산명가’는 매일 오전 9시부터 오후 9시까지 운영하는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 이날 저녁 일정이 조금 늦어져 8시가 넘어서 도착할 것 같았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">혹시라도 늦은 시간에 방문하면 식사가 어려울 수도 있겠다는 생각에 미리 식당에 전화로 문의한 후 예약한 뒤 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">다행히 사장님과 직원분들이 친절하게 맞아주셔서 기분 좋게 식사를 할 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-12.webp" alt="내가 흑석산 명가에서 주문한 음식들" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 내가 흑석산 명가에서 주문한 음식들</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-13.webp" alt="흑석산 명가 흑염소 연불고기" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산 명가 흑염소 연불고기</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">자, 이제 본격적으로 음식을 주문해 볼까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘흑석산명가’에는 흑염소탕, 염소수육, 염소전골 등 다양한 흑염소 요리가 준비되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그중에서도 제가 선택한 메뉴는 바로 흑염소 연불고기였습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-14.webp" alt="흑석산명가 기본 반찬" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 기본 반찬</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-15.webp" alt="염소 내장 부위" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 염소 내장 부위</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘흑석산명가’는 전라도 음식점답게 기본 반찬부터 하나둘씩 푸짐하게 차려지기 시작했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">보통 식당에서 쉽게 접하기 어려운 흑염소 내장 부위가 기본 반찬으로 나와 신기했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">기본 반찬을 하나씩 맛보면서 기다리고 있으니 서비스로 염소탕이 나왔는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">갈비탕처럼 큼직한 갈비대가 뜨거운 돌솥 위에 걸쳐져 있어서 비주얼이 장난 아니었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-16.webp" alt="흑석산명가 염소탕" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 염소탕</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-17.webp" alt="흑석산명가 염소탕" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산명가 염소탕</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">국물에는 고춧가루가 들어가 있어 얼큰한 색감을 띠고 있었고, 그 안에는 부드러운 흑염소 고기와 연근 등 다양한 재료가 들어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">얼큰하면서도 깊은 맛이 느껴지는 국물이 입안에 퍼지는데, 고기에서 우러난 진한 감칠맛이 매력적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사실, 처음에는 흑염소 특유의 향이 강하게 느껴지지 않을까 걱정했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">흑염소 특유의 냄새가 전혀 느껴지지 않아 부담없이 먹을 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-18.webp" alt="흑석산 명가 흑염소 연불고기" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산 명가 흑염소 연불고기</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-19.webp" alt="흑석산 명가 흑염소 연불고기 쌈" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 흑석산 명가 흑염소 연불고기 쌈</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">드디어 기다리던 메인 음식인 ‘흑석산명가’의 대표 메뉴인 흑염소 연불고기가 등장했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">일반적인 불고기처럼 먹음직스러운 양념에 고기와 다양한 채소가 어우러져 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘흑석산명가’의 흑염소 연불고기는 해남맛집답게 흑염소 특유의 냄새나 향이 거의 느껴지지 않았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">불고기 특유의 달콤한 감칠맛이 흑염소 고기와 잘 어우러져 있었고, 씹을수록 고기의 담백한 맛이 살아났습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-heukseoksan-myeongga/haenam-heukseoksan-myeongga-20.webp" alt="흑석산 명가 흑염소 연불고기" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 흑석산 명가 흑염소 연불고기</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">흑염소 연불고기는 고기가 질기지 않고 부드러워서 좋았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">흑염소 요리를 처음 접하는 분들도 비교적 편하게 도전할 수 있는 메뉴라는 생각이 들었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">흑염소는 기력이 떨어지거나 몸을 든든하게 챙기고 싶을 때, 예로부터 우리나라에서 보양식으로 사랑받아 온 식재료 중 하나인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 여행을 계획하고 계신다면, 카페 ‘문가든’과 함께 ‘흑석산명가’를 꼭 방문해보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#흑석산명가</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남흑석산명가</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남흑염소맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#흑염소연불고기</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#카페문가든</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남현지인맛집</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h32-haenam-humanities-garden-tour": {
+    "id": "h32-haenam-humanities-garden-tour",
+    "regionId": "haenam",
+    "title": "정원에서 만나는 이야기와 사색의 하루, 2026 인문 정원투어 생생 후기",
+    "description": "정원 산책과 인문학 이야기 좋아하시나요? 오늘은 아름다운 정원에서 흥미로운 인문학 이야기를 듣고 사색에 빠질 수 있는 ‘2026 인문 정원투어’에 다녀온 이야기를 소개해보겠습니다. 이번 투어는 지난 10월 18일 일요일에 진행되었는데요.",
+    "keywords": "정원여행, 국내정원여행, 정원가볼만한곳, 인문정원투어, 2026인문정원투어, 정원투어, 가을정원, 예쁜정원, 정원산책, 힐링여행",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 text-teal-800 text-xs font-bold uppercase tracking-wider">
+            🚌 2026 남도 인문 정원투어 생생 후기 | 전남 해남·완도
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            정원에서 만나는 이야기와 사색의 하루<br/>
+            <span class="text-teal-700 font-sans block mt-1">2026 인문 정원투어 생생 후기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            정원 산책과 인문학 이야기 좋아하시나요?
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-01.webp" alt="완도 정도리 구계등 방풍숲 바다 풍경" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 완도 정도리 구계등 방풍숲 바다 풍경</figcaption>
+        </figure>
+        <div class="bg-[#f3faf9] border-teal-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">정원 산책과 인문학 이야기 좋아하시나요?</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 아름다운 정원에서 흥미로운 인문학 이야기를 듣고 사색에 빠질 수 있는 ‘2026 인문 정원투어’에 다녀온 이야기를 소개해보겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">이번 투어는 지난 10월 18일 일요일에 진행되었는데요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">광주에서 출발해서 완도 ‘바하정원’을 먼저 방문한 후, 해남 ‘월송한우촌’에서 점심 식사를 하고 해남 ‘포레스트수목원’과 ‘산이정원’에 다녀오는 힐링 코스로 진행되었습니다.</p>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">[완도] 바하정원: 구계동 길을 걷는 정원 산책</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-02.webp" alt="바하정원 해설자 안내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바하정원 해설자 안내</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-03.webp" alt="완도 정도리 구계등 방풍숲 해안 데크 길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 완도 정도리 구계등 방풍숲 해안 데크 길</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘완도 바하정원’은 찾아가는 길부터 특별했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해설자님의 안내에 따라 &lt;정도리 구계등 방풍숲&gt;을 지나며 본격적인 정원 산책이 시작했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">울창한 숲길을 지나 도착한 곳은 가슴이 시원하게 뻥 뚫리는 바다 풍경이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해안 데크 길을 따라 &lt;구계등 야영장&gt;을 자연스럽게 구경한 후, ‘바하정원’ 입구에 도착했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-04.webp" alt="완도 구계등 야영장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 완도 구계등 야영장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-05.webp" alt="바하정원 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바하정원 입구</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘바하(BAHA)’는 바다와 하늘의 앞 글자를 따서 만든 이름인데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이름처럼 바다와 하늘이 맞닿은 완도의 아름다운 자연을 정원 안에 담아내고자 하는 의미가 느껴졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘바하정원’은 야외 소공연장과 폭포정원, 모래정원 등 다양한 테마 공간이 조성되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">중국 태호석과 일본 정원의 특징을 반영한 조경 요소도 만나볼 수 있어서 인상적이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-06.webp" alt="바하정원 일본 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바하정원 일본 정원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-07.webp" alt="바하정원 정원주와 대화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 바하정원 정원주와 대화</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원을 구경한 후, 카페에 모여 정원주님이 들려주시는 정원 이야기를 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원을 가꾸는 사람의 생각과 그 공간에 담긴 이야기를 직접 들으니. 눈으로 먼저 본 정원과는 또 다른 매력이 느껴졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">누군가에게는 아름다운 풍경으로 보이는 정원이지만, 정원주에게는 오랜 시간과 정성이 쌓인 삶의 공간이라는 생각이 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">첫 번째 정원부터 자연과 사람의 따뜻한 이야기를 들을 수 있어 앞으로 이어질 다음 일정이 기대되었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">[해남] 월송한우촌: 정원주가 추천하는 맛집</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-08.webp" alt="월송한우촌에서 구입할 수 있는 해남 한우" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌에서 구입할 수 있는 해남 한우</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-09.webp" alt="월송한우촌 식당 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 식당 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">점심 식사는 정원주님이 추천해 주신 ‘포레스트수목원’ 근처 맛집에서 진행되었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">별도로 마련된 룸 같은 공간에서 편안하게 식사할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘월송한우촌’에서 먹은 메뉴는 불백이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">뜨끈하게 차려진 불백을 보니, 군침이 돌았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-10.webp" alt="월송한우촌 불백" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-11.webp" alt="월송한우촌 불백" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 월송한우촌 불백</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">불향이 은은하게 느껴지는 고기는 부드럽게 씹히면서 고소한 풍미가 일품이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">달짝지근하면서도 짭조름한 양념이 고기에 잘 배어 있어 밥과 함께 먹기 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 정원에서 자연을 즐긴 뒤 맛있는 음식까지 먹으니, 여행의 즐거움이 한층 더해지는 것 같았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">[해남] 포레스트수목원: 정원 인문산책 및 정원주와의 차담</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-12.webp" alt="포레스트수목원 정원주 설명" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 정원주 설명</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-13.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘포레스트수목원’은 정원주님이 직접 소개해 주시는 코스를 따라 수목원 구석구석을 알차게 둘러보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원 곳곳에는 예쁜 포토존이 마련되어 있어 사진을 찍는 재미가 쏠쏠했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 가을을 맞아 나무와 꽃이 멋지게 옷을 갈아입는 모습을 감상할 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원은 계절의 변화에 따라 새로운 풍경을 만날 수 있어서 정말 매력적이라는 생각이 들었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-14.webp" alt="포레스트수목원 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 포토존</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-15.webp" alt="포레스트수목원 정원주와 대화" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 포레스트수목원 정원주와 대화</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원을 천천히 둘러본 후에는 특별한 시간이 기다리고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">따뜻한 차를 마시며 정원에 관한 진솔한 이야기를 나누는 티타임이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원주님께 직접 정원을 가꾸면서 느꼈던 생각과 경험을 들을 수 있어서 정말 뜻깊었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원은 단순히 식물을 심고 가꾸는 공간이 아니라 사람의 취향과 철학, 시간이 쌓여 만들어지는 하나의 작품이라는 생각이 들었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">[해남] 산이정원: 해남고구마 축제 탐방 및 정원투어</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-16.webp" alt="해남고구마 축제가 열리고 있는 산이정원 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남고구마 축제가 열리고 있는 산이정원 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-17.webp" alt="실내에서 해설자에게 듣는 산이정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 실내에서 해설자에게 듣는 산이정원</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">마지막으로 방문한 곳은 ‘산이정원’으로, 마침 해남고구마 축제가 열리고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지역의 특색 있는 농특산물과 문화를 를 한자리에서 함께 경험할 수 있어서, 정원과 지역축제는 잘 어울린다는 생각이 들었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’은 자연과 정원이 멋지게 어우러진 공간으로, 산책하며 다양한 풍경을 감상할 수 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원에 조성된 공간마다 어떤 특별한 의미가 담겨 있는지, 어떤 방식으로 자연과 조화를 이루도록 만들어졌는지 설명을 들으며 관람할 수 있어서 유익한 시간이 되었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-18.webp" alt="산이정원 언덕" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 언덕</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-19.webp" alt="산이정원 ESG 정원학교" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 ESG 정원학교</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’에서 관심 있게 둘러본 곳은 최근 오픈한 ESG 정원학교 였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원이라는 공간을 통해 환경과 생태, 지속가능한 미래에 관해 생각해 볼 수 있다는 점이 인상적이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원의 여러 공간을 둘러본 뒤에는 마지막으로 정원주님과 이야기를 나누는 시간을 가졌는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">세 곳의 정원을 방문하면서 느낀 점이 있다면, 같은 정원이라도 그 안에 담긴 사람의 생각과 철학에 따라 전혀 다른 매력과 이야기가 담겨 있고 그 자체로 커다란 가치가 있다는 것이었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-humanities-garden-tour/haenam-humanities-garden-tour-20.webp" alt="바하정원 내부" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 바하정원 내부</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 2026 인문 정원투어는 지금까지 경험했던 일반적인 여행과는 조금 색다르고 특별했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원주와의 만남을 통해 정원에 담긴 진솔한 이야기를 듣고, 자연 속에서 나 자신을 차분히 돌아보는 힐링의 시간을 가질 수 있어서 정말 의미 깊었었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원은 하루아침에 만들어지는 공간이 아니라, 나무 한 그루를 심고, 꽃을 가꾸고, 공간을 다듬어가는 오랜 시간 속에 정원주만의 생각과 삶이 녹아들어 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">앞으로 많은 사람들이 정원을 통해 자연과 사람, 그리고 삶의 이야기를 만날 수 있기를 바라며 2026 인문 정원투어 후기를 마칩니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#국내정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#정원가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#인문정원투어</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#2026인문정원투어</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#정원투어</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#가을정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#예쁜정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#정원산책</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-teal-50 hover:text-teal-700 transition-colors">#힐링여행</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h31-haenam-126-oceano-hotel": {
+    "id": "h31-haenam-126-oceano-hotel",
+    "regionId": "haenam",
+    "title": "산이정원 근처 숙박하기 좋은 해남 126 오시아노 호텔 스탠다드 트윈 후기",
+    "description": "해남에는 산이정원, 포레스트수목원, 문가든 등 자연을 즐길 수 있는 여행지가 참 많은데요. 오늘은 오시아노 관광단지에 자리 잡은 ‘해남 126 오시아노 호텔’을 소개해보겠습니다. 지금부터 저와 함께 떠나보실까요?",
+    "keywords": "해남가볼만한곳, 해남여행, 해남1박2일, 해남숙소, 해남호텔, 호텔126, 해남호텔126, 해남126오시아노호텔, 126오시아노호텔, 오시아노호텔, 해남산이정원숙소, 해남가족숙소",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 text-sky-800 text-xs font-bold uppercase tracking-wider">
+            🏨 산이정원 근처 오션뷰 숙소 추천 | 전남 해남군 화원면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            전남 해남 서포터즈 생생 탐방기<br/>
+            <span class="text-sky-700 font-sans block mt-1">산이정원 근처 숙박하기 좋은 해남 126 오시아노 호텔 스탠다드 트윈 후기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            해남에는 산이정원, 포레스트수목원, 문가든 등 자연을 즐길 수 있는 여행지가 참 많은데요.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-01.webp" alt="해남 126 오시아노 호텔 입구" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 입구</figcaption>
+        </figure>
+        <div class="bg-[#f3f9fc] border-sky-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">해남에는 산이정원, 포레스트수목원, 문가든 등 자연을 즐길 수 있는 여행지가 참 많은데요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 오시아노 관광단지에 자리 잡은 ‘해남 126 오시아노 호텔’을 소개해보겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">지금부터 저와 함께 떠나보실까요?</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-02.webp" alt="해남 산이정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 산이정원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-03.webp" alt="해남 산이정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 산이정원</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’은 한국관광공사가 조성한 오시아노 관광단지 안에 자리 잡고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 ‘산이정원’을 방문한 후, 저녁 늦게 ‘해남 126 오시아노 호텔’에 가게 되었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’에서 호텔까지는 자동차로 약 20분 정도밖에 걸리지 않아 이동하기 편했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-04.webp" alt="HAENAM126" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ HAENAM126</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-05.webp" alt="해남 126 오시아노 호텔 산책길" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 산책길</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘HAENAM126’의 이름 속 숫자 ‘126’에는 특별한 의미가 담겨 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남군 화원면에 위치한 오시아노 관광단지의 경도인 동경 126도(126°)에서 가져온 숫자라고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">우리나라 최남단에 위치한 해남은 땅끝마을이라는 상징적인 의미를 지니고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여행의 시작과 끝이 공존하는 특별한 지역이라는 호텔의 메시지가 인상적이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-06.webp" alt="해남 126 오시아노 호텔 저녁 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 저녁 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-07.webp" alt="해남 126 오시아노 호텔 저녁 로비" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 저녁 로비</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">호텔에 도착하자마자 가장 먼저 눈에 들어온 것은 건물 외관이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">높은 지대에 자리 잡고 있어서 오시아노 관광단지의 랜드마크처럼 느껴졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그리고 은은한 황금빛 조명이 건물 외관을 감싸고 있어서 늦은 저녁에도 고급스럽게 보였습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-08.webp" alt="해남 126 오시아노 호텔 승하차 구역" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 승하차 구역</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-09.webp" alt="4성급 해남 126 오시아노 호텔" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 4성급 해남 126 오시아노 호텔</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’은 주차 공간이 넉넉하게 마련되어 있어서 편하게 주차할 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">대형버스를 이용하는 단체 여행객들은 비를 맞지 않고 호텔로 이동할 수 있도록 마련된 야외 로비가 눈에 띄었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’은 해남 최초의 4성급 호텔로, 지하 1층부터 지상 5층 규모에 총 120개의 객실을 갖추고 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-10.webp" alt="해남 126 오시아노 호텔 카운터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 카운터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-11.webp" alt="해남 126 오시아노 호텔 내부 표지판" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 내부 표지판</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">호텔에 도착했을 때는 이미 체크인 시간인 오후 3시를 훌쩍 넘긴 저녁 늦은 시간이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">늦게 도착할 예정이라 살짝 걱정했지만, 다행히 호텔 직원분께서 미리 연락을 주셔서 편안하게 체크인할 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">여행을 하다 보면 예상보다 일정이 늦어지는 경우가 종종 있는데, 먼저 연락을 주셔서 마음이 한결 편했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-12.webp" alt="해남 126 오시아노 호텔 복도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 복도</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-13.webp" alt="스탠다드 트윈 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 스탠다드 트윈 입구</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’에서 제가 이용한 객실은 스탠다드 트윈이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">문을 열고 들어가니 전체적으로 깔끔했고 잘 정돈되어 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 목조 가구를 활용한 인테리어가 마음에 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">나무 특유의 따뜻한 느낌이 더해져 아늑한 분위기를 느낄 수 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-14.webp" alt="스탠다드 편의시설" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 스탠다드 편의시설</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-15.webp" alt="스탠다드 트윈 침대" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 스탠다드 트윈 침대</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’의 스탠다드 트윈은 원룸형으로 2명이 머물기에는 무난했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">침대는 싱글베드 2개가 나란히 배치되어 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">침구는 깔끔하게 정돈되어 있었고 매트리스가 푹신해서 편안하게 꿀잠을 잘 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">침대 주변에는 필요한 물건을 놓아둘 수 있는 공간도 있었고, 객실 한쪽에는 옷장과 냉장고 등 기본적인 편의시설이 잘 마련되어 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-16.webp" alt="스탠다드 트윈 실내" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 스탠다드 트윈 실내</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-17.webp" alt="해남 126 오시아노 호텔 바다뷰" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 해남 126 오시아노 호텔 바다뷰</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’에서 가장 기억에 남았던 순간은 아침 일찍 일어나 커튼을 젖히는 순간이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">전날 저녁에는 객실에 늦게 도착해서 제대로 감상하지 못했던 바다를 아침에 만날 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가만히 바다를 바라보고 있으니 저절로 바다 냄새가 느껴지는 듯했고, 평소와는 다른 여유로운 아침을 맞이할 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">잔잔한 바다 위를 오가는 작은 배를 바라보고 있으니 해안가 마을 특유의 정겨운 분위기가 느껴졌습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-18.webp" alt="오시아노 관광단지" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 오시아노 관광단지</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-19.webp" alt="오시아노 관광단지 대여시설" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 오시아노 관광단지 대여시설</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’에서 하룻밤을 보내고 다음 날에는 근처에 있는 오시아노 관광단지도 둘러보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 바다를 중심으로 호텔과 골프장, 캠핑장, 카라반 등 다양한 휴양시설이 들어서 있어 자연 속에서 여유로운 시간을 보내기 좋았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">관광단지 곳곳에는 캠핑장과 카라반 시설도 마련되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이곳에서는 2인용 자전거도 대여할 수 있어 연인이나 가족끼리 함께 자전거를 타며 관광단지를 둘러볼 수 있었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-126-oceano-hotel/haenam-126-oceano-hotel-20.webp" alt="오시아노 해변" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 오시아노 해변</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 126 오시아노 호텔’ 주변에는 아름다운 해안 경관을 바라보며 라운딩을 즐길 수 있는 ‘파인비치CC’가 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">골프를 좋아하는 분들이라면 이곳에서 1박 2일 골프 여행을 계획해 보는 것도 좋을 것 같습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지금까지 ‘산이정원’ 근처 숙박하기 좋은 곳으로 ‘해남 126 오시아노 호텔’ 후기를 소개해보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아름다운 서해 바다를 바라보며 편안한 휴식을 즐기고 싶다면, 꼭 방문해보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남1박2일</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남숙소</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남호텔</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#호텔126</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남호텔126</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남126오시아노호텔</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#126오시아노호텔</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#오시아노호텔</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남산이정원숙소</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-sky-50 hover:text-sky-700 transition-colors">#해남가족숙소</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h30-haenam-dalkkeut-choco": {
+    "id": "h30-haenam-dalkkeut-choco",
+    "regionId": "haenam",
+    "title": "남도예술정원 지역 파트너, 해남 ‘달끝초코’ 초콜릿 만들기 체험",
+    "description": "해남 여행을 하면서 조금 특별한 추억을 만들어 보고 싶다면 어떤 체험이 좋을까요? 오늘은 남도예술정원 지역 파트너로 함께하고 있는 해남의 이색적인 초콜릿 전문점 ‘달끝초코’를 소개해보겠습니다. 지금부터 저와 함께 여행을 떠나볼까요?",
+    "keywords": "해남가볼만한곳, 해남체험, 달끝초코, 해남달끝초코, 초콜릿만들기체험, 해남아이와가볼만한곳, 해남원데이클래스, 남도예술정원, 해남여행, 해남여행코스",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-800 text-xs font-bold uppercase tracking-wider">
+            🍫 남도예술정원 지역 파트너 &amp; 수제 초콜릿 체험 | 전남 해남군
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            남도예술정원 지역 파트너<br/>
+            <span class="text-amber-700 font-sans block mt-1">해남 ‘달끝초코’ 초콜릿 만들기 체험</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            해남 여행을 하면서 조금 특별한 추억을 만들어 보고 싶다면 어떤 체험이 좋을까요?
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-01.webp" alt="달끝초코에서 내가 만든 초콜릿" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 달끝초코에서 내가 만든 초콜릿</figcaption>
+        </figure>
+        <div class="bg-[#fdfaf5] border-amber-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">해남 여행을 하면서 조금 특별한 추억을 만들어 보고 싶다면 어떤 체험이 좋을까요?</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 남도예술정원 지역 파트너로 함께하고 있는 해남의 이색적인 초콜릿 전문점 ‘달끝초코’를 소개해보겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">지금부터 저와 함께 여행을 떠나볼까요?</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-02.webp" alt="달끝초코 입구" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 입구</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-03.webp" alt="달끝초코 입구 옆 포토존" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 입구 옆 포토존</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘달끝초코’는 해남읍 원도심에 자리하고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">매장을 찾아가는 길에 멀리서부터 한눈에 알아볼 수 있을 정도로 독특한 외관이 눈길을 끌었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">건물 입구 위에는 대형 스크린이 설치되어 있어서 주변을 지나가는 사람들의 시선을 사로잡았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">옆에는 초콜릿을 연상시키는 귀여운 포토존이 마련되어 있어 멋진 기념 사진을 남기기 좋았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-04.webp" alt="달끝초코 1층 카운터" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 1층 카운터</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-05.webp" alt="달끝초코 1층 테이블" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 1층 테이블</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사실, 해남에 초콜릿을 전문으로 판매하는 매장이 있어서 굉장히 흥미로웠는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아이들이나 커플들이 좋아하는 귀여운 외관을 갖추고 있어서 해남 여행 중 잠시 들러보기에도 좋은 장소라는 생각이 들었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 자동차를 타고 ‘달끝초코’를 방문했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">주차는 주변 골목이나 인근 공영주차장을 이용하면 됩니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-06.webp" alt="달끝초코 1층 판매장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 1층 판매장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-07.webp" alt="달끝초코 1층 판매장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 1층 판매장</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">남도예술정원 지역 파트너, 해남 ‘달끝초코’는 1층과 2층으로 구성되어 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">1층은 초콜릿을 구입하고 맛볼 수 있는 판매장이고, 2층은 직접 초콜릿을 만들어 보는 체험 공간으로 운영되고 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">먼저 ‘달끝초코’의 1층 판매장을 둘러봤는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">다양한 종류의 초콜릿이 준비되어 있어서 구경하는 재미가 쏠쏠했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-08.webp" alt="달끝초코 1층 판매장 초콜릿" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 1층 판매장 초콜릿</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-09.webp" alt="무료 시식 가능한 달끝초코 초콜릿" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 무료 시식 가능한 달끝초코 초콜릿</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 ‘달끝초코’에서는 빈투바 초콜릿 외에도 무화과와 대추야자를 활용한 초콜릿, 오랑제뜨, 다양한 종류의 봉봉 쇼콜라 등을 판매하고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">센스 있게 초콜릿을 무료로 시식해 볼 수 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">직접 맛을 보고 취향에 맞는 제품을 고를 수 있어서 굉장히 만족스러웠습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-10.webp" alt="달끝초코 2층 체험장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 2층 체험장</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-11.webp" alt="달끝초코 2층 체험장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 2층 체험장</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">1층 판매장을 둘러본 뒤 본격적으로 초콜릿 만들기 체험을 하기 위해 2층으로 올라갔습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">평소 초콜릿을 좋아해서 이번 체험에 대한 기대가 상당했는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">선생님께서는 체험에 필요한 재료와 도구들을 미리 준비해 놓고 기다리고 계셨습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">테이블에는 초콜릿을 만드는데 필요한 여러 가지 재료와 도구들이 가지런히 놓여 있어 편했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-12.webp" alt="체험을 위해 미리 만들어 놓은 초콜릿" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 체험을 위해 미리 만들어 놓은 초콜릿</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-13.webp" alt="달끝초코 2층 체험장" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 2층 체험장</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">체험을 시작하기 전에는 선생님께서 빈투바 초콜릿에 대한 간단한 설명을 해주셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">초콜릿의 원료가 되는 카카오에 대한 이야기를 듣고, 빈투바 방식으로 초콜릿을 만드는 과정을 배울 수 있어 유익했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">설명을 듣고 나니, 그동안 편하게 먹었던 초콜릿 한 조각에 생각보다 많은 시간과 정성이 들어간다는 사실을 알게 되었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-14.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-15.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘달끝초코’에서 가장 먼저 만들어 본 것은 다양한 모양의 초콜릿이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음에는 간단한 체험이라고 생각했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">하지만 직접 해보니 생각보다 쉽지 않았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">초콜릿을 원하는 모양으로 예쁘게 담는 것도 중요하고, 전체적으로 모양이 잘 잡히도록 세심하게 다뤄야 했습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-16.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-17.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">어느 정도 모양이 잡힌 초콜릿 위에는 다채로운 색감을 가진 재료를 올려보았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">같은 초콜릿을 사용하더라도 어떤 모양을 선택하고 어떤 장식을 올리느냐에 따라 완성된 모습이 달라지는 점이 재미있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">두 번째로 도전한 초콜릿은 동그란 모양이었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">동그란 형태를 잡아가는 과정이 마치 명절에 가족들과 둘러앉아 동그란 완자를 빚는 것 같았습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-18.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-19.webp" alt="달끝초코 초콜릿 만들기 체험" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 달끝초코 초콜릿 만들기 체험</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음에는 손에 익숙하지 않아 모양을 잡는게 어색했지만 선생님들께서 오셔서 친절하게 도와주셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">완성된 초콜릿을 바라보니, 하나의 작품을 완성한 것 같았습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">저는 이번에 만든 초콜릿을 평소 소중하게 생각하는 지인들과 함께 나누어 먹었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">직접 해남에서 체험하고 만든 초콜릿이라고 이야기하니 다들 큰 관심을 보였습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-dalkkeut-choco/haenam-dalkkeut-choco-20.webp" alt="달끝초코에서 내가 만든 초콜릿" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 달끝초코에서 내가 만든 초콜릿</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘달끝초코’의 초콜릿을 맛본 지인들의 반응은 정말 좋았는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">부드럽고 고급스러운 초콜릿 맛은 물론이고, 해남에서 이런 체험을 할 수 있다는 사실에 대해 신기하게 생각했습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남에는 ‘산이정원’과 ‘포레스트수목원’, ‘문가든’ 등 아름다운 정원들이 있고, 주변에는 여행객들의 발길을 기다리는 다양한 지역 파트너 공간들이 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">해남 여행 중 조금 특별한 이색 체험을 찾고 있다면, 사랑하는 가족이나 연인, 친구들과 함께 ‘달끝초코’에서 나만의 초콜릿을 만들어 보시길 바랍니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남체험</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#달끝초코</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남달끝초코</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#초콜릿만들기체험</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남아이와가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남원데이클래스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#남도예술정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-amber-50 hover:text-amber-700 transition-colors">#해남여행코스</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
+  "h29-haenam-sanigarden-story": {
+    "id": "h29-haenam-sanigarden-story",
+    "regionId": "haenam",
+    "title": "“정원은 엄마의 품이다” 해남 산이정원 특별한 이야기",
+    "description": "오늘은 해남 여행지로 특별한 의미를 품고 있는 멋진 정원을 소개해드리겠습니다. 전남광주 해남군 산이면에 자리한 ‘산이정원’입니다. ‘해남 산이정원’은 ‘솔라시도’ 프로젝트의 일환으로 조성되고 있는데요.",
+    "keywords": "해남가볼만한곳, 해남여행, 해남여행코스, 해남산이정원, 산이정원, 해남정원, 솔라시도, 솔라시도가볼만한곳, 해남아이와가볼만한곳, 해남가족여행, 정원여행, 국내여행추천",
+    "date": "2026. 11. 24",
+    "author": "남도예술정원 공식 서포터즈",
+    "readTime": "5분",
+    "image": "/images/haenam-sanigarden-story/haenam-sanigarden-story-01.webp",
+    "content": `
+      <div class="max-w-4xl mx-auto space-y-8 text-neutral-800 leading-relaxed font-sans mt-4 px-2 md:px-0">
+        <!-- Hero Banner -->
+        <div class="space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+            🌿 해남 대표 민간정원 &amp; 치유 산책 | 전남 해남군 산이면
+          </div>
+          <h1 class="text-3xl md:text-5xl font-serif font-bold text-neutral-900 leading-tight">
+            “정원은 엄마의 품이다”<br/>
+            <span class="text-emerald-700 font-sans block mt-1">해남 산이정원 특별한 이야기</span>
+          </h1>
+          <p class="text-base md:text-lg text-neutral-600 font-light leading-relaxed">
+            오늘은 해남 여행지로 특별한 의미를 품고 있는 멋진 정원을 소개해드리겠습니다.
+          </p>
+        </div>
+
+        
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-01.webp" alt="산이정원을 대표하는 시설물 중 하나" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 산이정원을 대표하는 시설물 중 하나</figcaption>
+        </figure>
+        <div class="bg-[#f4faf6] border-emerald-100 p-6 md:p-8 rounded-3xl border shadow-sm space-y-3">
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">안녕하세요.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">오늘은 해남 여행지로 특별한 의미를 품고 있는 멋진 정원을 소개해드리겠습니다.</p>
+          <p class="text-base md:text-lg font-medium text-neutral-800 leading-relaxed">전남광주 해남군 산이면에 자리한 ‘산이정원’입니다.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-02.webp" alt="산이정원 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 내부 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-03.webp" alt="산이정원 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 내부 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 산이정원’은 ‘솔라시도’ 프로젝트의 일환으로 조성되고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음 들었을 때 ‘산이정원’이라는 이름이 제게는 조금 독특하게 느껴졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">나중에 알고 보니, ‘산이정원’은 해남군 산이면이라는 지역명을 그대로 가져온 이름이면서, 동시에 '산이 정원이 된다'라는 의미를 담고 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이름부터 자연과 정원이 하나가 되는 아름다운 모습을 상상하게 만드는 매력적인 곳이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-04.webp" alt="산이정원 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 내부 모습</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-05.webp" alt="산이정원 내부 모습" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 내부 모습</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 산이정원’은 일반적인 수목원이나 식물원과는 조금 다른 방향성을 가지고 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">예쁜 꽃을 심고 나무를 가꾸어 사람들에게 볼거리를 제공하는 것도 중요하지만, 이곳이 추구하는 가장 큰 가치는 미래 세대를 위한 미래 환경을 만드는 것이었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">특히 ‘산이정원’은 ‘솔라시도’라는 친환경 도시 프로젝트와 연결되어 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">산과 길, 땅과 바람, 햇빛 등 이곳이 가진 자연환경을 최대한 활용하면서 지속 가능한 도시와 정원을 만들어가는 과정을 보여주고 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-06.webp" alt="산이정원 안내도" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 안내도</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-07.webp" alt="멀리 보이는 산이갤러리" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 멀리 보이는 산이갤러리</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 산이정원’에는 약 13개의 테마정원이 마련되어 있는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">놀랍게도 각 정원마다 서로 다른 이야기와 주제를 담고 있었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">자연과 예술이 어우러지는 공간은 물론이고 어린이들이 마음껏 뛰어놀 수 있는 공간, 나무와 교감하며 자연의 소중함을 배울 수 있는 공간까지 다양하게 구성되어 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">무엇보다 인상적이었던 것은 이곳이 아직 완성된 정원이 아니라는 사실이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-08.webp" alt="산이정원 호수 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 호수 풍경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-09.webp" alt="산이정원 약속의 숲" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 약속의 숲</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지금 심어놓은 작은 나무들은 시간이 지나면서 울창한 숲이 되고, 아이들이 뛰어놀던 공간에는 새로운 추억이 쌓이게 되는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘해남 산이정원’은 지금의 모습도 아름답지만 앞으로 어떤 모습으로 성장할지 더욱 기대가 되었습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 ‘산이정원’ 방문에서 가장 기억에 남았던 시간은 정원을 조성한 정원지기의 이야기였는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘이병철’ 정원지기님은 약 30년 전 그 유명한 경기도 가평의 ‘아침고요수목원’을 은사님과 함께 만든 분이었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-10.webp" alt="산이정원 외부 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 외부 정원</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-11.webp" alt="산이정원 외부 정원" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 외부 정원</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">처음에 ‘이병철’ 정원지기님은 주변 사람들로부터 산속에서 무슨 일을 하느냐는 이야기를 많이 들었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">하지만 시간이 지나면서 나무가 자라고 꽃이 피고, 정원이 점점 깊어지면서 많은 사람에게 즐거움을 주는 공간으로 성장했다고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그렇게 30년이라는 긴 시간을 정원과 함께 보내면서 화려하고 아름다운 정원의 시절을 경험하게 되었는데요.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-12.webp" alt="산이정원 랜드마크 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 랜드마크 시설물</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-13.webp" alt="산이정원 외부 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 외부 풍경</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">어느 순간 그동안 만들어왔던 정원과는 조금 다른 정원, 그리고 미래 세대에게 의미 있는 공간을 만들어보고 싶다는 새로운 꿈을 갖게 되었고 해남에서 새로운 정원을 만들기로 결심하게 되었다고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘이병철’ 정원지기님은 정원에 대해 이야기하면서 '정원은 엄마의 품이다'라는 말을 하셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">사람에게 가장 행복하고 편안했던 장소를 떠올려보면 많은 사람이 엄마의 품을 생각하잖아요?</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-14.webp" alt="산이갤러리 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이갤러리 내부</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-15.webp" alt="산이갤러리 내부" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이갤러리 내부</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’도 그런 공간이 되었으면 좋겠다는 것이 ‘이병철’ 정원지기님의 바람이라고 합니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">게다가 정원에 찾아오면 누구나 마음의 긴장을 풀고 편안하게 쉴 수 있어야 하고, 자연 속에서 새로운 활력과 희망을 얻어갈 수 있어야 한다고 말씀하셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">‘산이정원’은 그런 자연의 위로를 누구나 경험할 수 있는 공간을 꿈꾸고 있었습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-16.webp" alt="산이정원 호수 풍경" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 호수 풍경</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-17.webp" alt="독특한 산이정원 시설물" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 독특한 산이정원 시설물</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그동안 조경을 공부했던 입장에서 정원을 바라보면 식재 구성이나 공간의 형태, 동선 등 눈에 보이는 부분이 먼저 관심이 갔는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">정원을 만드는 사람의 철학을 먼저 듣고 나니, 나무 한 그루와 공간 하나하나가 조금 다르게 느껴졌습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그리고 정원은 결국 사람이 행복하기 위해 존재하는 공간이라는 사실에 대해 다시 한번 생각하게 됐습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-18.webp" alt="산이정원 놀이 시설" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 놀이 시설</figcaption>
+          </figure>
+          <figure class="space-y-2">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-neutral-100">
+              <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-19.webp" alt="산이정원 놀이 시설" class="w-full h-72 md:h-80 object-cover" loading="lazy" />
+            </div>
+            <figcaption class="text-center text-xs text-neutral-500 font-medium">▲ 산이정원 놀이 시설</figcaption>
+          </figure>
+        </div>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">또한 ‘이병철’ 정원지기님은 정원의 완성은 결국 사람이라고 말씀하셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">그중에서도 특히 아이들이 중요하다고 강조하셨습니다.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">아이들의 웃음소리가 들리고, 아이들이 정원에서 마음껏 뛰어다녀야 비로소 정원에 생명이 있는 것 같다고 하셨는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">제가 방문한 날에는 어린이들이 부모님과 함께 나무를 심고 정원을 누비며 즐거운 시간을 보내고 있었습니다.</p>
+        <figure class="space-y-2.5 my-6">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-neutral-100">
+            <img src="/images/haenam-sanigarden-story/haenam-sanigarden-story-20.webp" alt="산이정원 대나무 숲" class="w-full max-h-[600px] object-cover" loading="lazy" />
+          </div>
+          <figcaption class="text-center text-xs md:text-sm text-neutral-500 font-medium">▲ 산이정원 대나무 숲</figcaption>
+        </figure>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">이번 ‘해남 산이정원’에서는 정원을 만드는 사람의 철학과 자연을 바라보는 시선, 그리고 다음 세대에게 어떤 환경을 물려주어야 할지 생각해 볼 수 있었는데요.</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">지금은 어린아이인 누군가가 어른이 되어 다시 이곳을 찾아왔을 때 자신이 심었던 나무가 커다란 숲을 이루고 있다면 얼마나 뿌듯하고 행복할까요?</p>
+        <p class="text-neutral-700 text-base md:text-lg leading-relaxed">가족과 함께하는 해남 여행이나 특별한 정원 여행을 계획하고 있다면 꼭 한번 방문해 보시길 추천합니다.</p>
+
+        <!-- 해시태그 -->
+        <div class="pt-8 border-t border-neutral-200">
+          <div class="flex flex-wrap gap-2 text-xs font-medium text-neutral-600">
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남여행코스</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남산이정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#산이정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남정원</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#솔라시도</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#솔라시도가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남아이와가볼만한곳</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#해남가족여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#정원여행</span>
+            <span class="bg-surface px-3.5 py-1.5 rounded-full border border-neutral-100 hover:bg-emerald-50 hover:text-emerald-700 transition-colors">#국내여행추천</span>
+          </div>
+        </div>
+      </div>
+    `
+  },
   "h28-haenam-walking-best4": {
     title: "🥾 해남 걷는 행복 — AI 에디터가 큐레이션한 최고의 걷기 탐방 완전 가이드",
     description: "해남 달마고도·두륜산 대흥사·땅끝 해안 산책로·우수영 명량대첩길 등 4대 걷기 코스 심층 분석. 페르소나별 맞춤 동선과 2026 달마고도 힐링걷기 축제 정보까지 완벽 수록.",

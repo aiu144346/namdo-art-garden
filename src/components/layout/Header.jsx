@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import * as NavigationMenu from '@radix-ui/react-navigation-menu';
 import { Link, useLocation } from 'react-router-dom';
@@ -10,10 +10,14 @@ import LanguageSelector from './LanguageSelector';
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const activePillRef = useRef(null);
 
-  // Close mobile menu on route change
+  // Close mobile menu on route change and auto-center active pill
   useEffect(() => {
     setIsOpen(false);
+    if (activePillRef.current) {
+      activePillRef.current.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
   }, [location]);
 
   // Prevent scroll when mobile menu is open
@@ -90,6 +94,7 @@ export default function Header() {
                 <Link
                   key={link.to}
                   to={link.to}
+                  ref={isActive ? activePillRef : null}
                   className={cn(
                     "relative px-3.5 py-1.5 rounded-full text-[13px] font-bold tracking-tight transition-all z-10 whitespace-nowrap flex items-center gap-1",
                     isActive 
@@ -122,7 +127,7 @@ export default function Header() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.2 }}
-              className="md:hidden fixed inset-x-0 top-16 bottom-0 bg-background/98 backdrop-blur-2xl z-[105] border-t border-neutral-200/70 overflow-y-auto px-6 py-7 flex flex-col justify-between shadow-2xl"
+              className="md:hidden fixed inset-x-0 top-16 bottom-0 bg-background/98 backdrop-blur-2xl z-[105] border-t border-neutral-200/70 overflow-y-auto px-6 py-7 pb-[calc(1.75rem+env(safe-area-inset-bottom))] flex flex-col justify-between shadow-2xl"
             >
               <div className="space-y-6">
                 <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-neutral-400 px-2">

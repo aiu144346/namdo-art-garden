@@ -39,17 +39,17 @@ export default function MobileBottomNav() {
             transition={{ duration: 0.2 }}
             onClick={scrollToTop}
             aria-label="맨 위로 이동"
-            className="fixed bottom-16 right-4 md:bottom-8 md:right-8 z-[92] w-11 h-11 rounded-full bg-white/95 hover:bg-neutral-900 text-neutral-800 hover:text-white border border-neutral-200/90 shadow-[0_8px_24px_rgba(0,0,0,0.14)] flex items-center justify-center backdrop-blur-md transition-colors"
+            className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-4 md:bottom-8 md:right-8 z-[92] w-11 h-11 rounded-full bg-white/95 hover:bg-neutral-900 text-neutral-800 hover:text-white border border-neutral-200/90 shadow-[0_8px_24px_rgba(0,0,0,0.14)] flex items-center justify-center backdrop-blur-md transition-colors active:scale-95"
           >
             <ArrowUp className="w-5 h-5" />
           </motion.button>
         )}
       </AnimatePresence>
 
-      {/* Mobile Fixed 5-Tab Bottom Navigation Bar (Thumb Zone) */}
+      {/* Mobile Fixed 5-Tab Bottom Navigation Bar (Thumb Zone + Safe Area) */}
       <nav
         aria-label="모바일 하단 빠른 메뉴"
-        className="md:hidden fixed bottom-0 inset-x-0 z-[98] h-14 bg-white/98 backdrop-blur-xl border-t border-neutral-200/80 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-2"
+        className="md:hidden fixed bottom-0 inset-x-0 z-[98] min-h-14 pb-[env(safe-area-inset-bottom)] bg-white/95 backdrop-blur-xl border-t border-neutral-200/80 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-2"
       >
         <div className="grid grid-cols-5 h-14 items-center max-w-md mx-auto">
           <Link

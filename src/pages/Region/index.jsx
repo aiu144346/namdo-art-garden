@@ -104,7 +104,7 @@ export default function RegionGallery() {
   }, [loadMore, hasMore]);
 
   return (
-    <div className="min-h-screen pt-14 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div className="min-h-screen pt-8 sm:pt-14 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <SEO 
         title={`${currentRegionName} 여행 갤러리 | 남도예술정원`}
         description={`${currentRegionName}의 아름다운 관광지와 추천 명소를 사진과 함께 확인하세요. AI 에디터 큐레이션으로 남도예술정원의 숨겨진 매력을 안내해 드립니다.`}
@@ -121,16 +121,16 @@ export default function RegionGallery() {
           <MapPin size={15} />
           {currentRegionName} 명소 탐방
         </span>
-        <h1 className="text-4xl md:text-5xl font-serif font-bold tracking-tight mb-4 text-neutral-900">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold tracking-tight mb-3 sm:mb-4 text-neutral-900">
           아름다운 {currentRegionName}
         </h1>
-        <p className="text-neutral-500 max-w-2xl mx-auto text-base md:text-lg font-light">
+        <p className="text-neutral-500 max-w-2xl mx-auto text-sm sm:text-base md:text-lg font-light">
           AI 에디터 큐레이션으로 엄선된 {currentRegionName}의 대표적인 정원과 관광 명소를 만나보세요.
         </p>
       </motion.div>
 
       {/* Gallery Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
         {displayedItems.map((item, index) => {
           let imageUrl = item.image;
           if (item.id === 'm1') {

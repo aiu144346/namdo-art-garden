@@ -37,7 +37,7 @@ export default function GardensHub() {
       {/* ─────────────────────────────────────────────────────────────
           1. 시네마틱 헤더 (Cinematic Header)
       ───────────────────────────────────────────────────────────── */}
-      <section className="relative bg-neutral-900 text-white pt-24 pb-20 px-6 md:px-12 overflow-hidden">
+      <section className="relative bg-neutral-900 text-white pt-12 pb-12 sm:pt-24 sm:pb-20 px-4 sm:px-6 md:px-12 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(var(--color-primary),0.25),transparent_60%)] pointer-events-none" />
         <div className="absolute inset-0 bg-[url('/images/gardens/moon/garden-moon-01.webp')] bg-cover bg-center opacity-20 mix-blend-overlay pointer-events-none" />
 
@@ -98,8 +98,8 @@ export default function GardensHub() {
       {/* ─────────────────────────────────────────────────────────────
           2. 권역 필터 탭 (Filter Tabs)
       ───────────────────────────────────────────────────────────── */}
-      <section className="bg-white/95 border-b border-neutral-200/80 sticky top-16 md:top-24 z-30 shadow-sm backdrop-blur-lg">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 py-4 flex items-center justify-between gap-4">
+      <section className="bg-white/95 border-b border-neutral-200/80 sticky top-[113px] md:top-24 z-30 shadow-sm backdrop-blur-lg">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-3 sm:py-4 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
             {regions.map((reg) => (
               <button

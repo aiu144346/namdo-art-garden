@@ -184,6 +184,14 @@ export default function PostDetail() {
     } else if (platform === 'facebook') {
       window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank');
     } else {
+      if (navigator.share && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
+        try {
+          await navigator.share({ title, url });
+          return;
+        } catch (err) {
+          if (err?.name === 'AbortError') return;
+        }
+      }
       try {
         await navigator.clipboard.writeText(url);
         setCopied(true);
@@ -563,7 +571,7 @@ export default function PostDetail() {
         </div>
       </section>
 
-      {/* Lightbox Modal */}
+      {/* Lightbox Modal (z-[120] sits above sticky mobile header & bottom nav) */}
       <AnimatePresence>
         {activeImage && (
           <motion.div
@@ -571,14 +579,14 @@ export default function PostDetail() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setActiveImage(null)}
-            className="fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-4 cursor-zoom-out"
+            className="fixed inset-0 z-[120] bg-black/92 backdrop-blur-sm flex flex-col items-center justify-center p-3 sm:p-4 cursor-zoom-out"
           >
             <motion.div
               initial={{ scale: 0.95 }}
               animate={{ scale: 1 }}
               exit={{ scale: 0.95 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-w-4xl max-h-[85vh] flex flex-col items-center bg-neutral-900 rounded-3xl overflow-hidden shadow-2xl p-4 cursor-default border border-neutral-800"
+              className="relative w-full max-w-4xl max-h-[88vh] flex flex-col items-center bg-neutral-900 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl p-3 sm:p-4 cursor-default border border-neutral-800"
             >
               <div className="w-full flex justify-end mb-2">
                 <button
