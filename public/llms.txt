@@ -55,11 +55,11 @@
 - 특징: 울돌목 이충무공 승전공원에서 차로 15분 거리. 붉은 동백 숲 산책로, 잔디 쉼터, 지역 파트너 공간과의 연계 투어.
 
 ### 7. 파인클라우드 (Pine Cloud, 신안)
-- 위치: 전라남도 신안군 압해도 1004섬 분재정원 인근
+- 위치: 전라남도 신안군 암태면 중부로 2113 (신안군 제1호 민간정원)
 - 상세 페이지: https://namdoartgarden.com/gardens/pine
-- 대표 기사: https://namdoartgarden.com/posts/s2-pinecloud-photo
-- 테마: 명품 소나무와 바다 구름 사이, 사유와 명상의 정원
-- 특징: 수백 년 세월을 품은 분재형 소나무들과 기암괴석이 빚어내는 한 폭의 진경산수화.
+- 대표 기사: https://namdoartgarden.com/posts/s21-shinan-pinecloud-matjip
+- 테마: 명품 소나무와 구름 사이, 1004섬의 시간이 천천히 흐르는 사유와 명상의 정원
+- 특징: 2022 전라남도 예쁜정원 콘테스트 대상 수상. 수백 년 세월을 품은 분재형 소나무, 쌍분수·물레방아, 유리온실 식물원, 동물농장, 2층 정원 뷰 카페 운영.
 
 ### 8. 4est(포레스트)수목원 (4est Arboretum, 해남)
 - 위치: 전라남도 해남군 현산면 봉동길 232-118
@@ -78,7 +78,7 @@
 
 2. **신안권 (Shinan Archipelago)**: 1004섬의 예술과 바다
    - URL: https://namdoartgarden.com/region/shinan
-   - 주요 명소: 파인클라우드, 퍼플섬(반월·박지도), 1004섬 수목원, 자은도 1004 뮤지엄파크
+   - 주요 명소: 파인클라우드, 퍼플섬(반월·박지도), 1004섬 분재정원, 저녁노을미술관, 황해교류박물관, 암태도 소작쟁의 기념 전시관(서용선 미술관), 자은도 1004 뮤지엄파크
 
 3. **해남권 (Haenam Territory)**: 땅끝의 비밀 정원과 유구한 역사
    - URL: https://namdoartgarden.com/region/haenam
@@ -96,16 +96,22 @@
 
 ## 추천 여행 코스 & 에디토리얼 리포트 (Curated Itineraries)
 
-- **진도 감성 여행 완벽 가이드**: 이충무공 승전공원 스카이워크 → 울돌목 회오리 물살 체험 → 판옥선 전시 → 민간정원 '진도휴식' → 지역 파트너 카페 & 맛집 연계
-  - https://namdoartgarden.com/posts/j13-jindo-uldol-hyusik
-- **해남 필수 정원 데이트**: 오류제 저수지 파노라마 뷰와 문가든 피크닉 산책로, 황칠차 티타임
-  - https://namdoartgarden.com/posts/h30-haenam-moongarden
-- **해남 100년 전통 양조장 투어**: 막걸리 매니아 방문 필수 해창주조장 정원과 무료 시음
-  - https://namdoartgarden.com/posts/h29-haenam-haechang-brewery
+- **신안 정원·미식 드라이브**: 암태도 파인클라우드 민간정원 산책, 유리온실·2층 정원 뷰 카페 및 정원주 추천 로컬 맛집 ‘신안맛집’
+  - https://namdoartgarden.com/posts/s21-shinan-pinecloud-matjip
+- **신안 암태도 역사·예술 탐방**: 암태도 소작쟁의 기념 전시관(서용선 미술관) 대형 역사 벽화 및 높이 6.74m 소작인항쟁기념탑
+  - https://namdoartgarden.com/posts/s26-shinan-amtaedo-history
+- **해남 탄소중립 정원 스토리**: “정원은 엄마의 품이다” 미래세대를 위한 해남 산이정원 현장 기록
+  - https://namdoartgarden.com/posts/h29-haenam-sanigarden-story
+- **진도 감성 여행 완벽 가이드**: 이충무공 승전공원 스카이워크 → 울돌목 회오리 물살 체험 → 진도갯벌습지보호지역 → 민간정원 '진도휴식' 연계
+  - https://namdoartgarden.com/posts/j14-jindo-tidal-flat-wetland
+- **완도 해양 치유 힐링 여행**: 완도해양치유센터 · 신지 명사십리 · 완도해양생태전시관 · 바하가든 연계
+  - https://namdoartgarden.com/posts/w22-wando-marine-healing-center
 - **남도 맛있는 정원투어 미식 여행**: 남도 제철 식재료와 정원 카페, 로컬 맛집 총망라
   - https://namdoartgarden.com/posts/m2-food-garden-tour
-- **AI 리서처 리포트 전체 아카이브 (96편)**:
+- **AI 에디터 & 서포터즈 큐레이션 전체 아카이브 (138편)**:
   - https://namdoartgarden.com/posts
+- **남도예술정원 공식 브랜드 소개관 & 여행주간 리플릿(PDF)**:
+  - https://namdoartgarden.com/about-us
 
 ---
 
